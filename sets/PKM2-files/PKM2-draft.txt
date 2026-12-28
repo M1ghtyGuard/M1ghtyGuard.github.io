@@ -1,0 +1,2586 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Chikorita",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Pokémon Plant",
+			"collector_number": "125",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/0.png"
+			}
+		},
+		{
+			"name": "Bayleef",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Pokémon Plant",
+			"collector_number": "123",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/1.png"
+			}
+		},
+		{
+			"name": "Meganium",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}{G}",
+			"type": "Creature — Pokémon Plant",
+			"collector_number": "135",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/2.png"
+			}
+		},
+		{
+			"name": "Mega Meganium",
+			"rarity": "mythic",
+			"mana_cost": "{4}{G}{G}{W}{W}",
+			"type": "Mega Creature — Pokémon Plant Fairy",
+			"collector_number": "170",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/3.png"
+			}
+		},
+		{
+			"name": "Cyndaquil",
+			"rarity": "common",
+			"mana_cost": "{R}{R}",
+			"type": "Creature — Pokémon Mouse",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/4.png"
+			}
+		},
+		{
+			"name": "Quilava",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Pokémon Mouse",
+			"collector_number": "118",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/5.png"
+			}
+		},
+		{
+			"name": "Typhlosion",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}{R}",
+			"type": "Creature — Pokémon Badger",
+			"collector_number": "122",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/6.png"
+			}
+		},
+		{
+			"name": "Hisuian Typhlosion",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}{R}{R}",
+			"type": "Creature — Pokémon Badger Spirit",
+			"collector_number": "161",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/7.png"
+			}
+		},
+		{
+			"name": "Totodile",
+			"rarity": "common",
+			"mana_cost": "{U}{U}",
+			"type": "Creature — Pokémon Crocodile",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/8.png"
+			}
+		},
+		{
+			"name": "Croconaw",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Creature — Pokémon Crocodile",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/9.png"
+			}
+		},
+		{
+			"name": "Feraligatr",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}{U}",
+			"type": "Creature — Pokémon Crocodile",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/10.png"
+			}
+		},
+		{
+			"name": "Mega Feraligatr",
+			"rarity": "mythic",
+			"mana_cost": "{4}{U}{U}{R}{R}",
+			"type": "Mega Creature — Pokémon Crocodile Dragon",
+			"collector_number": "168",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/11.png"
+			}
+		},
+		{
+			"name": "Sentret",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Pokémon Ferret",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/12.png"
+			}
+		},
+		{
+			"name": "Furret",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Pokémon Ferret",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/13.png"
+			}
+		},
+		{
+			"name": "Hoothoot",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Pokémon Bird",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/14.png"
+			}
+		},
+		{
+			"name": "Noctowl",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Pokémon Bird",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/15.png"
+			}
+		},
+		{
+			"name": "Ledyba",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Pokémon Insect",
+			"collector_number": "132",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/16.png"
+			}
+		},
+		{
+			"name": "Ledian",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Pokémon Insect",
+			"collector_number": "131",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/17.png"
+			}
+		},
+		{
+			"name": "Spinarak",
+			"rarity": "common",
+			"mana_cost": "{B}{G}",
+			"type": "Creature — Pokémon Insect Spider",
+			"collector_number": "183",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/18.png"
+			}
+		},
+		{
+			"name": "Ariados",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Creature — Pokémon Insect Spider",
+			"collector_number": "143",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/19.png"
+			}
+		},
+		{
+			"name": "Crobat",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}{B}",
+			"type": "Creature — Pokémon Bat",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/20.png"
+			}
+		},
+		{
+			"name": "Chinchou",
+			"rarity": "common",
+			"mana_cost": "{U}{R}",
+			"type": "Creature — Pokémon Fish",
+			"collector_number": "147",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/21.png"
+			}
+		},
+		{
+			"name": "Lanturn",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}{R}",
+			"type": "Creature — Pokémon Fish",
+			"collector_number": "165",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/22.png"
+			}
+		},
+		{
+			"name": "Pichu",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Pokémon Baby Mouse Squirrel",
+			"collector_number": "117",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/23.png"
+			}
+		},
+		{
+			"name": "Cleffa",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Pokémon Baby Fairy",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/24.png"
+			}
+		},
+		{
+			"name": "Igglybuff",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Pokémon Baby Fairy Balloon",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/25.png"
+			}
+		},
+		{
+			"name": "Togepi",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Pokémon Baby Fairy",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/26.png"
+			}
+		},
+		{
+			"name": "Togetic",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Pokémon Fairy",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/27.png"
+			}
+		},
+		{
+			"name": "Natu",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Bird",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/28.png"
+			}
+		},
+		{
+			"name": "Xatu",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Creature — Pokémon Bird",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/29.png"
+			}
+		},
+		{
+			"name": "Mareep",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Pokémon Sheep",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/30.png"
+			}
+		},
+		{
+			"name": "Flaaffy",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Pokémon Sheep",
+			"collector_number": "111",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/31.png"
+			}
+		},
+		{
+			"name": "Ampharos",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Creature — Pokémon Sheep",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/32.png"
+			}
+		},
+		{
+			"name": "Mega Ampharos",
+			"rarity": "mythic",
+			"mana_cost": "{5}{R}{R}{R}",
+			"type": "Mega Creature — Pokémon Sheep Dragon",
+			"collector_number": "116",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/33.png"
+			}
+		},
+		{
+			"name": "Bellossom",
+			"rarity": "rare",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Pokémon Plant",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/34.png"
+			}
+		},
+		{
+			"name": "Marill",
+			"rarity": "common",
+			"mana_cost": "{W}{U}",
+			"type": "Creature — Pokémon Mouse Fairy",
+			"collector_number": "167",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/35.png"
+			}
+		},
+		{
+			"name": "Azumarill",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Creature — Pokémon Rabbit Fairy",
+			"collector_number": "144",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/36.png"
+			}
+		},
+		{
+			"name": "Sudowoodo",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Pokémon Golem",
+			"collector_number": "121",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/37.png"
+			}
+		},
+		{
+			"name": "Politoed",
+			"rarity": "rare",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Creature — Pokémon Frog",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/38.png"
+			}
+		},
+		{
+			"name": "Hoppip",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Pokémon Plant",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/39.png"
+			}
+		},
+		{
+			"name": "Skiploom",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Pokémon Plant",
+			"collector_number": "138",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/40.png"
+			}
+		},
+		{
+			"name": "Jumpluff",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Pokémon Plant",
+			"collector_number": "130",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/41.png"
+			}
+		},
+		{
+			"name": "Aipom",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Pokémon Monkey",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/42.png"
+			}
+		},
+		{
+			"name": "Sunkern",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Pokémon Plant",
+			"collector_number": "140",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/43.png"
+			}
+		},
+		{
+			"name": "Sunflora",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Pokémon Plant",
+			"collector_number": "139",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/44.png"
+			}
+		},
+		{
+			"name": "Yanma",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Pokémon Insect",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/45.png"
+			}
+		},
+		{
+			"name": "Wooper",
+			"rarity": "common",
+			"mana_cost": "{W}{U}",
+			"type": "Creature — Pokémon Salamander",
+			"collector_number": "186",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/46.png"
+			}
+		},
+		{
+			"name": "Paldean Wooper",
+			"rarity": "common",
+			"mana_cost": "{W}{B}",
+			"type": "Creature — Pokémon Salamander",
+			"collector_number": "172",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/47.png"
+			}
+		},
+		{
+			"name": "Quagsire",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}{U}",
+			"type": "Creature — Pokémon Salamander",
+			"collector_number": "179",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/48.png"
+			}
+		},
+		{
+			"name": "Espeon",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Pokémon Fox",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/49.png"
+			}
+		},
+		{
+			"name": "Umbreon",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Pokémon Fox",
+			"collector_number": "106",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/50.png"
+			}
+		},
+		{
+			"name": "Murkrow",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Creature — Pokémon Bird",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/51.png"
+			}
+		},
+		{
+			"name": "Slowking",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Creature — Pokémon Salamander Crab",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/52.png"
+			}
+		},
+		{
+			"name": "Galarian Slowking",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{B}",
+			"type": "Creature — Pokémon Salamander Crab",
+			"collector_number": "152",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/53.png"
+			}
+		},
+		{
+			"name": "Misdreavus",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Pokémon Spirit",
+			"collector_number": "104",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/54.png"
+			}
+		},
+		{
+			"name": "Unown A",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/55.png"
+			}
+		},
+		{
+			"name": "Unown A",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/56.png"
+			}
+		},
+		{
+			"name": "Unown B",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/57.png"
+			}
+		},
+		{
+			"name": "Unown B",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/58.png"
+			}
+		},
+		{
+			"name": "Unown C",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/59.png"
+			}
+		},
+		{
+			"name": "Unown C",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/60.png"
+			}
+		},
+		{
+			"name": "Unown D",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/61.png"
+			}
+		},
+		{
+			"name": "Unown D",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/62.png"
+			}
+		},
+		{
+			"name": "Unown E",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/63.png"
+			}
+		},
+		{
+			"name": "Unown E",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/64.png"
+			}
+		},
+		{
+			"name": "Unown F",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/65.png"
+			}
+		},
+		{
+			"name": "Unown F",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/66.png"
+			}
+		},
+		{
+			"name": "Unown G",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/67.png"
+			}
+		},
+		{
+			"name": "Unown G",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/68.png"
+			}
+		},
+		{
+			"name": "Unown H",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/69.png"
+			}
+		},
+		{
+			"name": "Unown H",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/70.png"
+			}
+		},
+		{
+			"name": "Unown I",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/71.png"
+			}
+		},
+		{
+			"name": "Unown I",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/72.png"
+			}
+		},
+		{
+			"name": "Unown J",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/73.png"
+			}
+		},
+		{
+			"name": "Unown J",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/74.png"
+			}
+		},
+		{
+			"name": "Unown K",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/75.png"
+			}
+		},
+		{
+			"name": "Unown K",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/76.png"
+			}
+		},
+		{
+			"name": "Unown L",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/77.png"
+			}
+		},
+		{
+			"name": "Unown L",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/78.png"
+			}
+		},
+		{
+			"name": "Unown M",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/79.png"
+			}
+		},
+		{
+			"name": "Unown M",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/80.png"
+			}
+		},
+		{
+			"name": "Unown N",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/81.png"
+			}
+		},
+		{
+			"name": "Unown N",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/82.png"
+			}
+		},
+		{
+			"name": "Unown O",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/83.png"
+			}
+		},
+		{
+			"name": "Unown O",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/84.png"
+			}
+		},
+		{
+			"name": "Unown P",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/85.png"
+			}
+		},
+		{
+			"name": "Unown P",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/86.png"
+			}
+		},
+		{
+			"name": "Unown Q",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/87.png"
+			}
+		},
+		{
+			"name": "Unown Q",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/88.png"
+			}
+		},
+		{
+			"name": "Unown R",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/89.png"
+			}
+		},
+		{
+			"name": "Unown R",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/90.png"
+			}
+		},
+		{
+			"name": "Unown S",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/91.png"
+			}
+		},
+		{
+			"name": "Unown S",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/92.png"
+			}
+		},
+		{
+			"name": "Unown T",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/93.png"
+			}
+		},
+		{
+			"name": "Unown T",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/94.png"
+			}
+		},
+		{
+			"name": "Unown U",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/95.png"
+			}
+		},
+		{
+			"name": "Unown U",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/96.png"
+			}
+		},
+		{
+			"name": "Unown V",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/97.png"
+			}
+		},
+		{
+			"name": "Unown V",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/98.png"
+			}
+		},
+		{
+			"name": "Unown W",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/99.png"
+			}
+		},
+		{
+			"name": "Unown W",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/100.png"
+			}
+		},
+		{
+			"name": "Unown X",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/101.png"
+			}
+		},
+		{
+			"name": "Unown X",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/102.png"
+			}
+		},
+		{
+			"name": "Unown Y",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/103.png"
+			}
+		},
+		{
+			"name": "Unown Y",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/104.png"
+			}
+		},
+		{
+			"name": "Unown Z",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/105.png"
+			}
+		},
+		{
+			"name": "Unown Z",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/106.png"
+			}
+		},
+		{
+			"name": "Unown !",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/107.png"
+			}
+		},
+		{
+			"name": "Unown !",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/108.png"
+			}
+		},
+		{
+			"name": "Unown ?",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/109.png"
+			}
+		},
+		{
+			"name": "Unown ?",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Pokémon Unown",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/110.png"
+			}
+		},
+		{
+			"name": "Wobbuffet",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Pokémon",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/111.png"
+			}
+		},
+		{
+			"name": "Girafarig",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Creature — Pokémon Beast",
+			"collector_number": "153",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/112.png"
+			}
+		},
+		{
+			"name": "Pineco",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Pokémon Insect",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/113.png"
+			}
+		},
+		{
+			"name": "Forretress",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Artifact Creature — Pokémon Insect",
+			"collector_number": "126",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/114.png"
+			}
+		},
+		{
+			"name": "Dunsparce",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Pokémon Snake",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/115.png"
+			}
+		},
+		{
+			"name": "Gligar",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Pokémon Scorpion",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/116.png"
+			}
+		},
+		{
+			"name": "Steelix",
+			"rarity": "rare",
+			"mana_cost": "{4}{W}{W}",
+			"type": "Artifact Creature — Pokémon Snake",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/117.png"
+			}
+		},
+		{
+			"name": "Mega Steelix",
+			"rarity": "mythic",
+			"mana_cost": "{5}{W}{W}{W}",
+			"type": "Mega Artifact Creature — Pokémon Snake",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/118.png"
+			}
+		},
+		{
+			"name": "Snubbull",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Pokémon Dog Fairy",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/119.png"
+			}
+		},
+		{
+			"name": "Granbull",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Pokémon Dog Fairy",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/120.png"
+			}
+		},
+		{
+			"name": "Qwilfish",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Creature — Pokémon Fish",
+			"collector_number": "180",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/121.png"
+			}
+		},
+		{
+			"name": "Hisuian Qwilfish",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Creature — Pokémon Fish",
+			"collector_number": "103",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/122.png"
+			}
+		},
+		{
+			"name": "Scizor",
+			"rarity": "rare",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Artifact Creature — Pokémon Insect",
+			"collector_number": "137",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/123.png"
+			}
+		},
+		{
+			"name": "Mega Scizor",
+			"rarity": "mythic",
+			"mana_cost": "{5}{G}{G}{G}",
+			"type": "Mega Artifact Creature — Pokémon Insect",
+			"collector_number": "134",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/124.png"
+			}
+		},
+		{
+			"name": "Shuckle",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Creature — Pokémon Insect Fungus",
+			"collector_number": "181",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/125.png"
+			}
+		},
+		{
+			"name": "Heracross",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Pokémon Insect",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/126.png"
+			}
+		},
+		{
+			"name": "Mega Heracross",
+			"rarity": "mythic",
+			"mana_cost": "{5}{G}{G}{G}",
+			"type": "Mega Creature — Pokémon Insect",
+			"collector_number": "133",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/127.png"
+			}
+		},
+		{
+			"name": "Sneasel",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Snow Creature — Pokémon Weasel",
+			"collector_number": "182",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/128.png"
+			}
+		},
+		{
+			"name": "Hisuian Sneasel",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Creature — Pokémon Weasel",
+			"collector_number": "160",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/129.png"
+			}
+		},
+		{
+			"name": "Teddiursa",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Pokémon Bear",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/130.png"
+			}
+		},
+		{
+			"name": "Ursaring",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Pokémon Bear",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/131.png"
+			}
+		},
+		{
+			"name": "Slugma",
+			"rarity": "common",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Creature — Pokémon Slug",
+			"collector_number": "120",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/132.png"
+			}
+		},
+		{
+			"name": "Magcargo",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Creature — Pokémon Slug",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/133.png"
+			}
+		},
+		{
+			"name": "Swinub",
+			"rarity": "common",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Snow Creature — Pokémon Pig",
+			"collector_number": "184",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/134.png"
+			}
+		},
+		{
+			"name": "Piloswine",
+			"rarity": "common",
+			"mana_cost": "{3}{W}{U}",
+			"type": "Snow Creature — Pokémon Pig",
+			"collector_number": "173",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/135.png"
+			}
+		},
+		{
+			"name": "Corsola",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Creature — Pokémon Coral",
+			"collector_number": "148",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/136.png"
+			}
+		},
+		{
+			"name": "Galarian Corsola",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Creature — Pokémon Coral Spirit",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/137.png"
+			}
+		},
+		{
+			"name": "Remoraid",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Pokémon Fish",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/138.png"
+			}
+		},
+		{
+			"name": "Octillery",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Creature — Pokémon Octopus",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/139.png"
+			}
+		},
+		{
+			"name": "Delibird",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Snow Creature — Pokémon Bird",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/140.png"
+			}
+		},
+		{
+			"name": "Mantine",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Creature — Pokémon Fish",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/141.png"
+			}
+		},
+		{
+			"name": "Skarmory",
+			"rarity": "rare",
+			"mana_cost": "{5}",
+			"type": "Artifact Creature — Pokémon Bird",
+			"collector_number": "188",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/142.png"
+			}
+		},
+		{
+			"name": "Mega Skarmory",
+			"rarity": "mythic",
+			"mana_cost": "{8}",
+			"type": "Mega Artifact Creature — Pokémon Bird",
+			"collector_number": "187",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/143.png"
+			}
+		},
+		{
+			"name": "Houndour",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Creature — Pokémon Dog",
+			"collector_number": "163",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/144.png"
+			}
+		},
+		{
+			"name": "Houndoom",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{R}",
+			"type": "Creature — Pokémon Dog",
+			"collector_number": "162",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/145.png"
+			}
+		},
+		{
+			"name": "Mega Houndoom",
+			"rarity": "mythic",
+			"mana_cost": "{5}{B}{B}{R}",
+			"type": "Mega Creature — Pokémon Dog",
+			"collector_number": "169",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/146.png"
+			}
+		},
+		{
+			"name": "Kingdra",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}{R}",
+			"type": "Creature — Pokémon Fish Dragon",
+			"collector_number": "164",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/147.png"
+			}
+		},
+		{
+			"name": "Phanpy",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Pokémon Elephant",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/148.png"
+			}
+		},
+		{
+			"name": "Donphan",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Pokémon Elephant",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/149.png"
+			}
+		},
+		{
+			"name": "Porygon2",
+			"rarity": "uncommon",
+			"mana_cost": "{5}",
+			"type": "Creature — Pokémon Construct",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/150.png"
+			}
+		},
+		{
+			"name": "Stantler",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Pokémon Deer",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/151.png"
+			}
+		},
+		{
+			"name": "Smeargle",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Pokémon Dog",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/152.png"
+			}
+		},
+		{
+			"name": "Tyrogue",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Pokémon Baby Fighter",
+			"collector_number": "141",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/153.png"
+			}
+		},
+		{
+			"name": "Hitmontop",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Pokémon Fighter",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/154.png"
+			}
+		},
+		{
+			"name": "Smoochum",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Snow Creature — Pokémon Baby Weird",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/155.png"
+			}
+		},
+		{
+			"name": "Elekid",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Pokémon Baby Elemental",
+			"collector_number": "109",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/156.png"
+			}
+		},
+		{
+			"name": "Magby",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Pokémon Baby Elemental",
+			"collector_number": "113",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/157.png"
+			}
+		},
+		{
+			"name": "Miltank",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Pokémon Cow",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/158.png"
+			}
+		},
+		{
+			"name": "Blissey",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}{W}",
+			"type": "Creature — Pokémon Egg",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/159.png"
+			}
+		},
+		{
+			"name": "Raikou",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Legendary Creature — Pokémon Beast",
+			"collector_number": "119",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/160.png"
+			}
+		},
+		{
+			"name": "Entei",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Legendary Creature — Pokémon Beast",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/161.png"
+			}
+		},
+		{
+			"name": "Suicune",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Legendary Creature — Pokémon Beast",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/162.png"
+			}
+		},
+		{
+			"name": "Larvitar",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{W}",
+			"type": "Creature — Pokémon Dinosaur",
+			"collector_number": "166",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/163.png"
+			}
+		},
+		{
+			"name": "Pupitar",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{W}",
+			"type": "Creature — Pokémon Dinosaur",
+			"collector_number": "178",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/164.png"
+			}
+		},
+		{
+			"name": "Tyranitar",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}{R}{R}",
+			"type": "Creature — Pokémon Dinosaur",
+			"collector_number": "185",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/165.png"
+			}
+		},
+		{
+			"name": "Mega Tyranitar",
+			"rarity": "mythic",
+			"mana_cost": "{5}{B}{R}{R}",
+			"type": "Mega Creature — Pokémon Dinosaur",
+			"collector_number": "171",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/166.png"
+			}
+		},
+		{
+			"name": "Lugia",
+			"rarity": "mythic",
+			"mana_cost": "{4}{U}{U}{U}",
+			"type": "Legendary Creature — Pokémon Dinosaur",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/167.png"
+			}
+		},
+		{
+			"name": "Ho-Oh",
+			"rarity": "mythic",
+			"mana_cost": "{4}{R}{R}{R}",
+			"type": "Legendary Creature — Pokémon Phoenix",
+			"collector_number": "112",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/168.png"
+			}
+		},
+		{
+			"name": "Celebi",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{U}",
+			"type": "Legendary Creature — Pokémon",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/169.png"
+			}
+		},
+		{
+			"name": "Gym Leader Falkner",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/170.png"
+			}
+		},
+		{
+			"name": "Zephyr Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/171.png"
+			}
+		},
+		{
+			"name": "Gym Leader Bugsy",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "154",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/172.png"
+			}
+		},
+		{
+			"name": "Hive Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/173.png"
+			}
+		},
+		{
+			"name": "Gym Leader Whitney",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/174.png"
+			}
+		},
+		{
+			"name": "Plain Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/175.png"
+			}
+		},
+		{
+			"name": "Gym Leader Morty",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/176.png"
+			}
+		},
+		{
+			"name": "Fog Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/177.png"
+			}
+		},
+		{
+			"name": "Gym Leader Chuck",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{U}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "155",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/178.png"
+			}
+		},
+		{
+			"name": "Storm Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/179.png"
+			}
+		},
+		{
+			"name": "Gym Leader Jasmine",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{W}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "158",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/180.png"
+			}
+		},
+		{
+			"name": "Mineral Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/181.png"
+			}
+		},
+		{
+			"name": "Gym Leader Pryce",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{U}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "159",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/182.png"
+			}
+		},
+		{
+			"name": "Glacier Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/183.png"
+			}
+		},
+		{
+			"name": "Gym Leader Clair",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{R}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "156",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/184.png"
+			}
+		},
+		{
+			"name": "Rising Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/185.png"
+			}
+		},
+		{
+			"name": "Gym Leader Janine",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{G}",
+			"type": "Legendary Creature — Human Ninja Trainer",
+			"collector_number": "157",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/186.png"
+			}
+		},
+		{
+			"name": "Soul Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/187.png"
+			}
+		},
+		{
+			"name": "Gym Leader Blue",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/188.png"
+			}
+		},
+		{
+			"name": "Earth Badge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Emblem — Badge",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/189.png"
+			}
+		},
+		{
+			"name": "Elite Four Will",
+			"rarity": "mythic",
+			"mana_cost": "{4}{G}{U}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "151",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/190.png"
+			}
+		},
+		{
+			"name": "Elite Four Koga",
+			"rarity": "mythic",
+			"mana_cost": "{4}{B}{G}",
+			"type": "Legendary Creature — Human Ninja Trainer",
+			"collector_number": "150",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/191.png"
+			}
+		},
+		{
+			"name": "Elite Four Karen",
+			"rarity": "mythic",
+			"mana_cost": "{3}{B}{R}{G}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "149",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/192.png"
+			}
+		},
+		{
+			"name": "Champion Lance",
+			"rarity": "mythic",
+			"mana_cost": "{4}{U}{R}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "146",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/193.png"
+			}
+		},
+		{
+			"name": "Pokémon Trainer Ethan",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R}{G}{W}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "175",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/194.png"
+			}
+		},
+		{
+			"name": "Pokémon Trainer Lyra",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{U}{R}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "177",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/195.png"
+			}
+		},
+		{
+			"name": "Pokémon Trainer Kris",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{R}{W}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "176",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/196.png"
+			}
+		},
+		{
+			"name": "Pokémon Rival Silver",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{B}{R}",
+			"type": "Legendary Creature — Human Trainer",
+			"collector_number": "174",
+			"image_uris": {
+				"en": "https://m1ghtyguard.github.io/sets/PKM2-files/img/197.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Meganium
+	1 Mega Meganium
+	2 Typhlosion
+	2 Hisuian Typhlosion
+	2 Feraligatr
+	1 Mega Feraligatr
+	2 Noctowl
+	2 Crobat
+	2 Lanturn
+	2 Togetic
+	2 Xatu
+	2 Ampharos
+	1 Mega Ampharos
+	2 Bellossom
+	2 Sudowoodo
+	2 Politoed
+	2 Jumpluff
+	2 Sunflora
+	2 Espeon
+	2 Umbreon
+	2 Slowking
+	2 Galarian Slowking
+	2 Unown A
+	2 Unown A
+	2 Unown B
+	2 Unown B
+	2 Unown C
+	2 Unown C
+	2 Unown D
+	2 Unown D
+	2 Unown E
+	2 Unown E
+	2 Unown F
+	2 Unown F
+	2 Unown G
+	2 Unown G
+	2 Unown H
+	2 Unown H
+	2 Unown I
+	2 Unown I
+	2 Unown J
+	2 Unown J
+	2 Unown K
+	2 Unown K
+	2 Unown L
+	2 Unown L
+	2 Unown M
+	2 Unown M
+	2 Unown N
+	2 Unown N
+	2 Unown O
+	2 Unown O
+	2 Unown P
+	2 Unown P
+	2 Unown Q
+	2 Unown Q
+	2 Unown R
+	2 Unown R
+	2 Unown S
+	2 Unown S
+	2 Unown T
+	2 Unown T
+	2 Unown U
+	2 Unown U
+	2 Unown V
+	2 Unown V
+	2 Unown W
+	2 Unown W
+	2 Unown X
+	2 Unown X
+	2 Unown Y
+	2 Unown Y
+	2 Unown Z
+	2 Unown Z
+	2 Unown !
+	2 Unown !
+	2 Unown ?
+	2 Unown ?
+	2 Wobbuffet
+	2 Dunsparce
+	2 Steelix
+	1 Mega Steelix
+	2 Scizor
+	1 Mega Scizor
+	2 Shuckle
+	2 Heracross
+	1 Mega Heracross
+	2 Ursaring
+	2 Magcargo
+	2 Corsola
+	2 Galarian Corsola
+	2 Octillery
+	2 Delibird
+	2 Mantine
+	2 Skarmory
+	1 Mega Skarmory
+	2 Houndoom
+	1 Mega Houndoom
+	2 Kingdra
+	2 Donphan
+	2 Stantler
+	2 Smeargle
+	2 Hitmontop
+	2 Miltank
+	2 Blissey
+	1 Raikou
+	1 Entei
+	1 Suicune
+	2 Pupitar
+	2 Tyranitar
+	1 Mega Tyranitar
+	1 Lugia
+	1 Ho-Oh
+	1 Celebi
+	2 Gym Leader Falkner
+	2 Gym Leader Bugsy
+	2 Gym Leader Whitney
+	2 Gym Leader Morty
+	2 Gym Leader Chuck
+	2 Gym Leader Jasmine
+	2 Gym Leader Pryce
+	2 Gym Leader Clair
+	2 Gym Leader Janine
+	2 Gym Leader Blue
+	1 Elite Four Will
+	1 Elite Four Koga
+	1 Elite Four Karen
+	1 Champion Lance
+	1 Pokémon Trainer Ethan
+	1 Pokémon Trainer Lyra
+	1 Pokémon Trainer Kris
+	1 Pokémon Rival Silver
+[uncommon(3)]
+	4 Bayleef
+	4 Quilava
+	4 Croconaw
+	4 Furret
+	4 Ledian
+	4 Ariados
+	4 Flaaffy
+	4 Azumarill
+	4 Skiploom
+	4 Yanma
+	4 Quagsire
+	4 Murkrow
+	4 Misdreavus
+	4 Girafarig
+	4 Forretress
+	4 Gligar
+	4 Granbull
+	4 Qwilfish
+	4 Hisuian Qwilfish
+	4 Sneasel
+	4 Hisuian Sneasel
+	4 Houndour
+	4 Porygon2
+	4 Larvitar
+[common(6)]
+	8 Chikorita
+	8 Cyndaquil
+	8 Totodile
+	8 Sentret
+	8 Hoothoot
+	8 Ledyba
+	8 Spinarak
+	8 Chinchou
+	8 Pichu
+	8 Cleffa
+	8 Igglybuff
+	8 Togepi
+	8 Natu
+	8 Mareep
+	8 Marill
+	8 Hoppip
+	8 Aipom
+	8 Sunkern
+	8 Wooper
+	8 Paldean Wooper
+	8 Pineco
+	8 Snubbull
+	8 Teddiursa
+	8 Slugma
+	8 Swinub
+	8 Piloswine
+	8 Remoraid
+	8 Phanpy
+	8 Tyrogue
+	8 Smoochum
+	8 Elekid
+	8 Magby
+[common | masterpiece(1)]
+	8 Chikorita
+	8 Cyndaquil
+	8 Totodile
+	8 Sentret
+	8 Hoothoot
+	8 Ledyba
+	8 Spinarak
+	8 Chinchou
+	8 Pichu
+	8 Cleffa
+	8 Igglybuff
+	8 Togepi
+	8 Natu
+	8 Mareep
+	8 Marill
+	8 Hoppip
+	8 Aipom
+	8 Sunkern
+	8 Wooper
+	8 Paldean Wooper
+	8 Pineco
+	8 Snubbull
+	8 Teddiursa
+	8 Slugma
+	8 Swinub
+	8 Piloswine
+	8 Remoraid
+	8 Phanpy
+	8 Tyrogue
+	8 Smoochum
+	8 Elekid
+	8 Magby
+[foil(1)]
+	12 Chikorita
+	6 Bayleef
+	2 Meganium
+	1 Mega Meganium
+	12 Cyndaquil
+	6 Quilava
+	2 Typhlosion
+	2 Hisuian Typhlosion
+	12 Totodile
+	6 Croconaw
+	2 Feraligatr
+	1 Mega Feraligatr
+	12 Sentret
+	6 Furret
+	12 Hoothoot
+	2 Noctowl
+	12 Ledyba
+	6 Ledian
+	12 Spinarak
+	6 Ariados
+	2 Crobat
+	12 Chinchou
+	2 Lanturn
+	12 Pichu
+	12 Cleffa
+	12 Igglybuff
+	12 Togepi
+	2 Togetic
+	12 Natu
+	2 Xatu
+	12 Mareep
+	6 Flaaffy
+	2 Ampharos
+	1 Mega Ampharos
+	2 Bellossom
+	12 Marill
+	6 Azumarill
+	2 Sudowoodo
+	2 Politoed
+	12 Hoppip
+	6 Skiploom
+	2 Jumpluff
+	12 Aipom
+	12 Sunkern
+	2 Sunflora
+	6 Yanma
+	12 Wooper
+	12 Paldean Wooper
+	6 Quagsire
+	2 Espeon
+	2 Umbreon
+	6 Murkrow
+	2 Slowking
+	2 Galarian Slowking
+	6 Misdreavus
+	2 Unown A
+	2 Unown A
+	2 Unown B
+	2 Unown B
+	2 Unown C
+	2 Unown C
+	2 Unown D
+	2 Unown D
+	2 Unown E
+	2 Unown E
+	2 Unown F
+	2 Unown F
+	2 Unown G
+	2 Unown G
+	2 Unown H
+	2 Unown H
+	2 Unown I
+	2 Unown I
+	2 Unown J
+	2 Unown J
+	2 Unown K
+	2 Unown K
+	2 Unown L
+	2 Unown L
+	2 Unown M
+	2 Unown M
+	2 Unown N
+	2 Unown N
+	2 Unown O
+	2 Unown O
+	2 Unown P
+	2 Unown P
+	2 Unown Q
+	2 Unown Q
+	2 Unown R
+	2 Unown R
+	2 Unown S
+	2 Unown S
+	2 Unown T
+	2 Unown T
+	2 Unown U
+	2 Unown U
+	2 Unown V
+	2 Unown V
+	2 Unown W
+	2 Unown W
+	2 Unown X
+	2 Unown X
+	2 Unown Y
+	2 Unown Y
+	2 Unown Z
+	2 Unown Z
+	2 Unown !
+	2 Unown !
+	2 Unown ?
+	2 Unown ?
+	2 Wobbuffet
+	6 Girafarig
+	12 Pineco
+	6 Forretress
+	2 Dunsparce
+	6 Gligar
+	2 Steelix
+	1 Mega Steelix
+	12 Snubbull
+	6 Granbull
+	6 Qwilfish
+	6 Hisuian Qwilfish
+	2 Scizor
+	1 Mega Scizor
+	2 Shuckle
+	2 Heracross
+	1 Mega Heracross
+	6 Sneasel
+	6 Hisuian Sneasel
+	12 Teddiursa
+	2 Ursaring
+	12 Slugma
+	2 Magcargo
+	12 Swinub
+	12 Piloswine
+	2 Corsola
+	2 Galarian Corsola
+	12 Remoraid
+	2 Octillery
+	2 Delibird
+	2 Mantine
+	2 Skarmory
+	1 Mega Skarmory
+	6 Houndour
+	2 Houndoom
+	1 Mega Houndoom
+	2 Kingdra
+	12 Phanpy
+	2 Donphan
+	6 Porygon2
+	2 Stantler
+	2 Smeargle
+	12 Tyrogue
+	2 Hitmontop
+	12 Smoochum
+	12 Elekid
+	12 Magby
+	2 Miltank
+	2 Blissey
+	1 Raikou
+	1 Entei
+	1 Suicune
+	6 Larvitar
+	2 Pupitar
+	2 Tyranitar
+	1 Mega Tyranitar
+	1 Lugia
+	1 Ho-Oh
+	1 Celebi
+	2 Gym Leader Falkner
+	2 Gym Leader Bugsy
+	2 Gym Leader Whitney
+	2 Gym Leader Morty
+	2 Gym Leader Chuck
+	2 Gym Leader Jasmine
+	2 Gym Leader Pryce
+	2 Gym Leader Clair
+	2 Gym Leader Janine
+	2 Gym Leader Blue
+	1 Elite Four Will
+	1 Elite Four Koga
+	1 Elite Four Karen
+	1 Champion Lance
+	1 Pokémon Trainer Ethan
+	1 Pokémon Trainer Lyra
+	1 Pokémon Trainer Kris
+	1 Pokémon Rival Silver
+[wildcard(1)]
+	6 Chikorita
+	15 Bayleef
+	7 Meganium
+	4 Mega Meganium
+	6 Cyndaquil
+	15 Quilava
+	7 Typhlosion
+	7 Hisuian Typhlosion
+	6 Totodile
+	15 Croconaw
+	7 Feraligatr
+	4 Mega Feraligatr
+	6 Sentret
+	15 Furret
+	6 Hoothoot
+	7 Noctowl
+	6 Ledyba
+	15 Ledian
+	6 Spinarak
+	15 Ariados
+	7 Crobat
+	6 Chinchou
+	7 Lanturn
+	6 Pichu
+	6 Cleffa
+	6 Igglybuff
+	6 Togepi
+	7 Togetic
+	6 Natu
+	7 Xatu
+	6 Mareep
+	15 Flaaffy
+	7 Ampharos
+	4 Mega Ampharos
+	7 Bellossom
+	6 Marill
+	15 Azumarill
+	7 Sudowoodo
+	7 Politoed
+	6 Hoppip
+	15 Skiploom
+	7 Jumpluff
+	6 Aipom
+	6 Sunkern
+	7 Sunflora
+	15 Yanma
+	6 Wooper
+	6 Paldean Wooper
+	15 Quagsire
+	7 Espeon
+	7 Umbreon
+	15 Murkrow
+	7 Slowking
+	7 Galarian Slowking
+	15 Misdreavus
+	7 Unown A
+	7 Unown A
+	7 Unown B
+	7 Unown B
+	7 Unown C
+	7 Unown C
+	7 Unown D
+	7 Unown D
+	7 Unown E
+	7 Unown E
+	7 Unown F
+	7 Unown F
+	7 Unown G
+	7 Unown G
+	7 Unown H
+	7 Unown H
+	7 Unown I
+	7 Unown I
+	7 Unown J
+	7 Unown J
+	7 Unown K
+	7 Unown K
+	7 Unown L
+	7 Unown L
+	7 Unown M
+	7 Unown M
+	7 Unown N
+	7 Unown N
+	7 Unown O
+	7 Unown O
+	7 Unown P
+	7 Unown P
+	7 Unown Q
+	7 Unown Q
+	7 Unown R
+	7 Unown R
+	7 Unown S
+	7 Unown S
+	7 Unown T
+	7 Unown T
+	7 Unown U
+	7 Unown U
+	7 Unown V
+	7 Unown V
+	7 Unown W
+	7 Unown W
+	7 Unown X
+	7 Unown X
+	7 Unown Y
+	7 Unown Y
+	7 Unown Z
+	7 Unown Z
+	7 Unown !
+	7 Unown !
+	7 Unown ?
+	7 Unown ?
+	7 Wobbuffet
+	15 Girafarig
+	6 Pineco
+	15 Forretress
+	7 Dunsparce
+	15 Gligar
+	7 Steelix
+	4 Mega Steelix
+	6 Snubbull
+	15 Granbull
+	15 Qwilfish
+	15 Hisuian Qwilfish
+	7 Scizor
+	4 Mega Scizor
+	7 Shuckle
+	7 Heracross
+	4 Mega Heracross
+	15 Sneasel
+	15 Hisuian Sneasel
+	6 Teddiursa
+	7 Ursaring
+	6 Slugma
+	7 Magcargo
+	6 Swinub
+	6 Piloswine
+	7 Corsola
+	7 Galarian Corsola
+	6 Remoraid
+	7 Octillery
+	7 Delibird
+	7 Mantine
+	7 Skarmory
+	4 Mega Skarmory
+	15 Houndour
+	7 Houndoom
+	4 Mega Houndoom
+	7 Kingdra
+	6 Phanpy
+	7 Donphan
+	15 Porygon2
+	7 Stantler
+	7 Smeargle
+	6 Tyrogue
+	7 Hitmontop
+	6 Smoochum
+	6 Elekid
+	6 Magby
+	7 Miltank
+	7 Blissey
+	4 Raikou
+	4 Entei
+	4 Suicune
+	15 Larvitar
+	7 Pupitar
+	7 Tyranitar
+	4 Mega Tyranitar
+	4 Lugia
+	4 Ho-Oh
+	4 Celebi
+	7 Gym Leader Falkner
+	7 Gym Leader Bugsy
+	7 Gym Leader Whitney
+	7 Gym Leader Morty
+	7 Gym Leader Chuck
+	7 Gym Leader Jasmine
+	7 Gym Leader Pryce
+	7 Gym Leader Clair
+	7 Gym Leader Janine
+	7 Gym Leader Blue
+	4 Elite Four Will
+	4 Elite Four Koga
+	4 Elite Four Karen
+	4 Champion Lance
+	4 Pokémon Trainer Ethan
+	4 Pokémon Trainer Lyra
+	4 Pokémon Trainer Kris
+	4 Pokémon Rival Silver

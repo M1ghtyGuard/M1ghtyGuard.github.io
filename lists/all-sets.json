@@ -2,7 +2,12 @@
     "sets": [
         {
             "set_code": "PKM",
-            "set_name": "Pokemon World",
+            "set_name": "Pokemon World: KANTO",
+            "formats": ""
+        },
+        {
+            "set_code": "PKM2",
+            "set_name": "Pokemon World: JOHTO",
             "formats": ""
         }
     ]

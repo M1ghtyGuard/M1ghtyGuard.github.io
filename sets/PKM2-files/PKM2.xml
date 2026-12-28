@@ -1,0 +1,3660 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>PKM2</name>
+			<longname>Pokemon World: JOHTO</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-28</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Chikorita</name>
+			<text>Overgrow — Whenever you cast a green spell, you gain 2 life.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/0.png" num="125">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bayleef</name>
+			<text>Evolution Chikorita {1}{G} (If you cast this spell for its Evolution cost, put it over target creature with Chikorita in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Vigilance
+Whenever Bayleef becomes evolved or attacks, you gain 2 life.
+Whenever you gain life, put a +1/+1 counter on another target Pokémon you control.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/1.png" num="123">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Meganium</name>
+			<text>Evolution Bayleef {2}{G}{G} (If you cast this spell for its Evolution cost, put it over target creature with Bayleef in its name you own. It becomes an evolved creature and gains all abilities under it.)
+At the beginning of your end step, you may return target Pokémon with mana value X or less from your graveyard to your hand, where X is equal to the amount of life you gained this turn. If it is a plant, return it to the battlefield instead.
+{2}{G}: Meganium gains +1/+1 and lifelink until end of turn.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/2.png" num="135">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>3GGG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Meganium</name>
+			<text>Mega Evolution Meganium {3}{G}{W} (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Meganium in it&apos;s name you own. It becomes an evolved creature and gains all abilities under it.)
+Mega Sol — Abilities trigger as if it was sunny.
+Whenever another Pokémon you control enters, you gain life equal to that creature&apos;s power.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/3.png" num="170">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Mega Creature — Pokémon Plant Fairy</type>
+				<maintype>Creature</maintype>
+				<manacost>4GGWW</manacost>
+				<cmc>8</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>6/8</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cyndaquil</name>
+			<text>Blaze — Whenever you cast a red spell, exile the top card of your library. You may play it until the end of your next turn. This ability triggers once per turn.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/4.png" num="108">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Mouse</type>
+				<maintype>Creature</maintype>
+				<manacost>RR</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Quilava</name>
+			<text>Evolution Cyndaquil {R}{R} (If you cast this spell for its Evolution cost, put it over target creature with Cyndaquil in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Haste
+Whenever Quilava becomes evolved, Quilava deals 2 damage to each opponent for each card under Quilava.
+Whenever you cast a spell from exile, Quilava deals 2 damage to up to one target creature. This ability triggers once per turn.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/5.png" num="118">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Mouse</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Typhlosion</name>
+			<text>Evolution Quilava {2}{R}{R} (If you cast this spell for its Evolution cost, put it over target creature with Quilava in its name you own. It becomes an evolved creature and gains all abilities under it.)
+As long as you have three or more cards in exile, Typhlosion has first strike.
+Whenever you cast your first spell from exile each turn, untap Typhlosion. If it is your turn, after this phase, there is an additional combat phase.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/6.png" num="122">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Badger</type>
+				<maintype>Creature</maintype>
+				<manacost>3RRR</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hisuian Typhlosion</name>
+			<text>Evolution Quilava {2}{B}{R} (If you cast this spell for its Evolution cost, put it over target creature with Quilava in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Menace
+Whenever you cast your first spell from exile each turn, each opponent loses 2 life and you gain 2 life.
+At the beginning of your end step, you may put a creature card from your exile into your graveyard. If you do, return another target Pokémon card with lesser mana value from your graveyard to your hand.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/7.png" num="161">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Badger Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2BBRR</manacost>
+				<cmc>6</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Totodile</name>
+			<text>Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Torrent — Whenever you cast a blue spell, Totodile gets +1/+0 until end of turn.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/8.png" num="41">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Crocodile</type>
+				<maintype>Creature</maintype>
+				<manacost>UU</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Croconaw</name>
+			<text>Evolution Totodile {U}{U} (If you cast this spell for its Evolution cost, put it over target creature with Totodile in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Whenever Croconaw enters or becomes evolved, return target creature you don&apos;t control with power 2 or less to its owners hand.
+Whenever Croconaw deals combat damage to a player, draw a card.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/9.png" num="27">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Crocodile</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Feraligatr</name>
+			<text>Evolution Croconaw {2}{U}{U} (If you cast this spell for its Evolution cost, put it over target creature with Croconaw in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+As long as Feraligatr is tapped, creatures your opponents control get -X/-0 where X is equal to 1 plus the number of cards under Feraligatr.
+Whenever Feraligatr becomes evolved or attacks, tap target creature defending player controls and put a stun counter on it.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/10.png" num="30">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Crocodile</type>
+				<maintype>Creature</maintype>
+				<manacost>3UUU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Feraligatr</name>
+			<text>Mega Evolution Feraligatr {3}{U}{R} (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Feraligatr in it&apos;s name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Dragonize — As long as there are one or more cards under Mega Feraligatr, other creatures you control get +1/+1 and are Dragons in addition to their other types.
+Whenever Mega Feraligatr attacks, draw a card for each dragon you control.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/11.png" num="168">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Mega Creature — Pokémon Crocodile Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>4UURR</manacost>
+				<cmc>8</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sentret</name>
+			<text>Run Away — Whenever a creature enters the battlefield under an opponent&apos;s control, you may tap Sentret. If you do, you may look at the top four cards of your library. You may reveal a land or creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/12.png" num="18">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Ferret</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Furret</name>
+			<text>Evolution Sentret {1}{W}{W} (If you cast this spell for its Evolution cost, put it over target creature with Sentret in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Vigilance
+Whenever Furret enters or becomes evolved, you may put a creature card with mana value 2 or less from your hand onto the battlefield tapped. If Furret became evolved, create a token that&apos;s a copy of that creature, except it&apos;s a 1/1.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/13.png" num="7">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Ferret</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hoothoot</name>
+			<text>Flying
+Insomnia — Whenever an opponent casts their first spell each turn, untap Hoothoot. Scry 2.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/14.png" num="12">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Noctowl</name>
+			<text>Evolution Hoothoot {1}{W}{W} (If you cast this spell for its Evolution cost, put it over target creature with Hoothoot in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flash
+Flying
+Whenever Noctowl enters or becomes evolved, exile target attacking or blocking creature until Noctowl leaves the battlefield.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/15.png" num="16">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ledyba</name>
+			<text>Flying
+Swarm — Whenever one or more Insects enter the battlefield under your control, put a +1/+1 counter on another target creature you control. This ability triggers once per turn.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/16.png" num="132">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ledian</name>
+			<text>Evolution Ledyba {G}{G} (If you cast this spell for its Evolution cost, put it over target creature with Ledyba in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+When Ledian becomes evolved, create a copy of a card under Ledian.
+As long as you control three or more insect&apos;s, insects you control have vigilance.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/17.png" num="131">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spinarak</name>
+			<text>Reach
+Swarm — Whenever one or more Insects enter the battlefield under your control, put a -1/-1 counter on target creature you don&apos;t control. This ability triggers once per turn.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/18.png" num="183">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Insect Spider</type>
+				<maintype>Creature</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ariados</name>
+			<text>Evolution Spinarak {B}{G} (If you cast this spell for its Evolution cost, put it over target creature with Spinarak in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Reach
+When Ariados becomes evolved, return target insect with mana value 3 or less from your graveyard to the battlefield.
+Spider-web — Whenever an opponent attacks you, choose target creature attacking you. Put a stun counter on that creature.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/19.png" num="143">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Insect Spider</type>
+				<maintype>Creature</maintype>
+				<manacost>2BG</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Crobat</name>
+			<text>Evolution Golbat {4}{B} (If you cast this spell for its Evolution cost, put it over target creature with Golbat in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+Inner Focus — Whenever Crobat becomes the target of a spell or ability an opponent controls, surveil 1, draw a card.
+As long as there is a card under Crobat, bats you control have lifelink.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/20.png" num="100">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Bat</type>
+				<maintype>Creature</maintype>
+				<manacost>3BBB</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Chinchou</name>
+			<text>Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Whenever you cast a blue or red spell, put a charge counter on Chinchou.
+Remove two charge counters from Chinchou: Add {R} or {U}.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/21.png" num="147">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lanturn</name>
+			<text>Evolution Chinchou {U}{R} (If you cast this spell for its Evolution cost, put it over target creature with Chinchou in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Whenever Lanturn becomes evolved, double the number of charge counters on it.
+At the beginning of each end step, if you removed one or more charge counters from a permanent you control this turn, draw a card.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/22.png" num="165">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>2UUR</manacost>
+				<cmc>5</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pichu</name>
+			<text>Baby Evolution Pikachu (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Pikachu card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Static — Whenever you are attacked by one or more creatures, put a charge counter on Pichu.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/23.png" num="117">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Baby Mouse Squirrel</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cleffa</name>
+			<text>Baby Evolution Clefairy (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Clefairy card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Cute Charm — Whenever Cleffa enters or becomes evolved, goad target creature you don&apos;t control.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/24.png" num="4">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Baby Fairy</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Igglybuff</name>
+			<text>Baby Evolution Jigglypuff (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Jigglypuff card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Cute Charm — Whenever Igglybuff enters or becomes evolved, tap target creature you don&apos;t control.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/25.png" num="13">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Baby Fairy Balloon</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Togepi</name>
+			<text>Baby Evolution Togetic (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Togetic card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Touch of Happiness — Whenever Togepi enters or becomes evolved, scry 1 then each player reveals the top card of their library. Each player who revealed a creature card may add it to their hand.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/26.png" num="24">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Baby Fairy</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Togetic</name>
+			<text>Flying, Vigilance
+Voice of Happiness — Whenever Togetic enters or becomes evolved, each player reveals a card from their hand. For each creature card revealed this way, you gain 2 life. For each noncreature card revealed this way, draw a card.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/27.png" num="25">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fairy</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Natu</name>
+			<text>When Natu enters or becomes evolved, draw a card then discard a card.
+Synchronize — Whenever an opponent draws a card, scry 1.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/28.png" num="34">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Xatu</name>
+			<text>Evolution Natu {U} (If you cast this spell for its Evolution cost, put it over target creature with Natu in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+Whenever you scry, you may reveal the top card of your library. If the revealed card has mana value equal to or less than Xatu&apos;s power, you may cast that spell.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/29.png" num="99">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mareep</name>
+			<text>At the beginning of your upkeep, if Mareep has 2 or less charge counters on it, put a charge counter on Mareep.
+Static — Whenever you are attacked by one or more creatures, Mareep deals damage equal to the number of charge counters on it to the attacking player.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/30.png" num="115">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Sheep</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Flaaffy</name>
+			<text>Evolution Mareep {R} (If you cast this spell for its Evolution cost, put it over target creature with Mareep in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Flaaffy becomes evolved or attacks, put a charge counter on it.
+Remove a charge counter from Flaaffy: Put a charge counter on another target permanent you control.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/31.png" num="111">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Sheep</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ampharos</name>
+			<text>Evolution Flaaffy {1}{R} (If you cast this spell for its Evolution cost, put it over target creature with Flaaffy in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Ampharos enters or becomes evolved, exile the top two cards of your library. Until the end of your next turn, you may play those cards and you may cast spells this way without paying there mana cost if their mana value is less than the number of permanents with charge counters you control.
+At the beginning of your end step, untap all permanents you control with charge counters on them.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/32.png" num="107">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Sheep</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Ampharos</name>
+			<text>Mega Evolution Ampharos {3}{R}{R} (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Ampharos in it&apos;s name you own. It becomes an evolved creature and gains all abilities under it.)
+Mega Voltage — Whenever Mega Ampharos becomes evolved, put a charge counter on each nonland permanent you control.
+Whenever Mega Ampharos attacks, it deals damage to any target equal to the number of permanents you control with charge counters on them.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/33.png" num="116">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Mega Creature — Pokémon Sheep Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>5RRR</manacost>
+				<cmc>8</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bellossom</name>
+			<text>Evolution Gloom {1}{G}{G} (If you cast this spell for its Evolution cost, put it over target creature with Gloom in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Bellossom becomes evolved, it becomes sunny. If it is already sunny, put a +1/+1 counter on each plant you control instead.
+Chlorophyll — As long as it is sunny, untap all plants and forests you control during each other player&apos;s untap step.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/34.png" num="124">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Marill</name>
+			<text>Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Whenever Marill becomes the target of a spell or ability an opponent controls, you gain 2 life and you may pay {WU}, if you do return Marill to its owner&apos;s hand.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/35.png" num="167">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Mouse Fairy</type>
+				<maintype>Creature</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Azumarill</name>
+			<text>Evolution Marill {W}{U} (If you cast this spell for its Evolution cost, put it over target creature with Marill in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf
+Huge Power — Whenever Azumarill attacks, draw a card then if you have more cards in your hand than the defending opponent , put a +1/+1 counter on Azumarill.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/36.png" num="144">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Rabbit Fairy</type>
+				<maintype>Creature</maintype>
+				<manacost>2WU</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sudowoodo</name>
+			<text>Sturdy (This creature enters with a shield counter on it.)
+When Sudowoodo enters, it gains first strike until end of turn.
+If a creature is attacking you and you control a Forest, you may cast this creature by paying {1}{G} and as though it had flash.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/37.png" num="121">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Golem</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Politoed</name>
+			<text>Evolution Poliwhirl {U}{U}{U} (If you cast this spell for its Evolution cost, put it over target creature with Poliwhirl in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf
+Drizzle — Whenever Politoed becomes evolved, it starts to rain.
+Whenever it starts to rain, create a Poliwag and a Poliwhirl token.
+As long as it is raining, frogs and tadpoles you control have hexproof.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/38.png" num="36">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Frog</type>
+				<maintype>Creature</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hoppip</name>
+			<text>Whenever Hoppip attacks, it gains flying until end of turn. If it already has flying create a Hoppip token instead.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/39.png" num="129">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Skiploom</name>
+			<text>Evolution Hoppip {G} (If you cast this spell for its Evolution cost, put it over target creature with Hoppip in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+Whenever Skiploom attacks, put a seed counter on up to one target creature you don&apos;t control.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/40.png" num="138">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Jumpluff</name>
+			<text>Evolution Skiploom {2}{G} (If you cast this spell for its Evolution cost, put it over target creature with Skiploom in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+Whenever a plant enters under your control, put a seed counter on up to one target creature you don&apos;t control.
+Whenever a creature with a seed counter on it dies, create a Hoppip token.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/41.png" num="130">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Aipom</name>
+			<text>Reach
+Pickup — Whenever Aipom deals combat damage to a player, you may exile target card from that player&apos;s graveyard. If you do, create a Food, Clue, or Treasure token at random.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/42.png" num="2">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Monkey</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sunkern</name>
+			<text>At the beginning of your upkeep, if it is sunny, put as +1/+1 counter on Sunkern.
+{T}: Add {G}.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/43.png" num="140">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>0/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sunflora</name>
+			<text>Evolution Sunkern {1}{G}{G} (If you cast this spell for its Evolution cost, put it over target creature with Sunkern in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Sunflora becomes evolved, it becomes sunny.
+Solar Power — As long as it is sunny, if you tap a permanent for mana, it produces twice as much of that mana instead.
+{3}{G}{G}: Put a +1/+1 counter on each plant you control and you gain life equal to the number of counters placed this way.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/44.png" num="139">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Yanma</name>
+			<text>Flying, haste
+Speed Boost — Whenever Yanma untaps, put a speed counter on it.
+Whenever Yanma attacks, it gets +1/+1 for each speed counter on it.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/45.png" num="142">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wooper</name>
+			<text>Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Whenever Wooper enters or becomes evolved, look at the top four cards of your library. You may reveal a Pokémon, Plains, or Island card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/46.png" num="186">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Salamander</type>
+				<maintype>Creature</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Paldean Wooper</name>
+			<text>Poison Point — Whenever Paldean Wooper enters or becomes evolved, put a -1/-1 counter on target creature you don&apos;t control.
+Whenever another Pokémon enters under your control, you gain 1 life.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/47.png" num="172">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Salamander</type>
+				<maintype>Creature</maintype>
+				<manacost>WB</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Quagsire</name>
+			<text>Evolution Wooper {W}{U} (If you cast this spell for its Evolution cost, put it over target creature with Wooper in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Whenever Quagsire becomes evolved, return target Pokémon with mana value three or less from your graveyard to the battlefield.
+Unaware — Quagsire has shroud as long as it is not your turn.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/48.png" num="179">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Salamander</type>
+				<maintype>Creature</maintype>
+				<manacost>3WU</manacost>
+				<cmc>5</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Espeon</name>
+			<text>Evolution Eevee {U}{U} (If you cast this spell for its Evolution cost, put it over target creature with Eevee in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
+You may look at the top card of your library any time.
+You may cast instant and sorcery spells from the top of your library.
+Evolutionary Memory— Whenever a pokémon you control becomes evolved or Espeon attacks, draw two cards, then put a card from your hand on the bottom of your library.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/49.png" num="29">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fox</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Umbreon</name>
+			<text>Evolution Eevee {B}{B} (If you cast this spell for its Evolution cost, put it over target creature with Eevee in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Menace
+At the beginning of combat on your turn, you may pay 2 life, if you do draw two cards.
+Evolutionary Moon — Whenever a pokémon you control becomes evolved or Umbreon attacks, target player discards a card. If that player can&apos;t, you gain 3 life.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/50.png" num="106">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fox</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Murkrow</name>
+			<text>Flying
+Thief — Whenever Murkrow deals combat damage to a player, create a Treasure token and exile the top card of that player&apos;s library. You may play that card for as long as it remains exiled.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/51.png" num="105">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Slowking</name>
+			<text>Evolution Slowpoke {U}{U} (If you cast this spell for its Evolution cost, put it over target creature with Slowpoke in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Whenever Slowking becomes evolved, draw a card, then scry 2.
+Royal Wisdom — Whenever you scry one or more cards, you may reveal the top card of your library. If it&apos;s an instant or sorcery card, you may put it into your hand. Otherwise, you may put it on the bottom of your library. Activate this ability once per turn.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/52.png" num="38">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Salamander Crab</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Galarian Slowking</name>
+			<text>Evolution Galarian Slowpoke {U}{B} (If you cast this spell for its Evolution cost, put it over target creature with Galarian Slowpoke in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Whenever Galarian Slowking becomes evolved or attacks, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.
+Eerie Spell — Whenever you cast a spell from your graveyard, target opponent loses 2 life and you gain 2 life.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/53.png" num="152">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Salamander Crab</type>
+				<maintype>Creature</maintype>
+				<manacost>3UB</manacost>
+				<cmc>5</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Misdreavus</name>
+			<text>Fading 4 (This creature enters with four fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can&apos;t, sacrifice it.)
+Shadow (This creature can block or be blocked by only creatures with shadow.)
+Perish Song — Whenever Misdreavus enters or attacks, put 4 fade counters onto up to one target creature you don&apos;t control. That creature gains fading.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/54.png" num="104">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown A</name>
+			<text>ANALYSE — Whenever an Unown enters, scry X where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown A&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/55.png" num="47">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown A</name>
+			<text>ANALYSE — Whenever an Unown enters, scry X where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown A&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/56.png" num="46">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown B</name>
+			<text>BOUNCE — Whenever an Unown enters, you may return target nonland permanent an opponent controls with mana value X or less to its owner&apos;s hand, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown B&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/57.png" num="49">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown B</name>
+			<text>BOUNCE — Whenever an Unown enters, you may return target nonland permanent an opponent controls with mana value X or less to its owner&apos;s hand, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown B&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/58.png" num="48">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown C</name>
+			<text>CALL — Whenever an Unown enters, you may look at the top X cards of your library where X is equal to the number of Unown on the battlefield with different names. You may put an Unown card from among them onto the battlefield. This ability triggers only once each turn.
+Hidden Power — Unown C&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/59.png" num="50">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown C</name>
+			<text>CALL — Whenever an Unown enters, you may look at the top X cards of your library where X is equal to the number of Unown on the battlefield with different names. You may put an Unown card from among them onto the battlefield. This ability triggers only once each turn.
+Hidden Power — Unown C&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/60.png" num="51">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown D</name>
+			<text>DRAW — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, draw a card.
+Hidden Power — Unown D&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/61.png" num="52">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown D</name>
+			<text>DRAW — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, draw a card.
+Hidden Power — Unown D&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/62.png" num="53">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown E</name>
+			<text>ENHANCE — Whenever an Unown enters, put your choice of a flying, first strike, vigilance, deathtouch, trample, or lifelink counter on target Unown.
+Hidden Power — Unown E&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/63.png" num="55">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown E</name>
+			<text>ENHANCE — Whenever an Unown enters, put your choice of a flying, first strike, vigilance, deathtouch, trample, or lifelink counter on target Unown.
+Hidden Power — Unown E&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/64.png" num="54">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown F</name>
+			<text>FAKE — Whenever a Unown enters, create a token that&apos;s a copy of an Unown creature on the battlefield or an Unown creature card in your graveyard, except it loses all creature types.
+Hidden Power — Unown F&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/65.png" num="56">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown F</name>
+			<text>FAKE — Whenever a nontoken-Unown enters, create a token that&apos;s a copy of an Unown creature on the battlefield or an Unown creature card in your graveyard, except it loses all creature types.
+Hidden Power — Unown F&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/66.png" num="57">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown G</name>
+			<text>GUARD— Whenever a Unown enters, you may put a shield counter on target Unown. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
+Hidden Power — Unown G&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/67.png" num="59">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown G</name>
+			<text>GUARD— Whenever a Unown enters, you may put a shield counter on target Unown. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
+Hidden Power — Unown G&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/68.png" num="58">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown H</name>
+			<text>HELP — At the beginning of your upkeep, if you control Unown H, Unown E, Unown L and Unown P, you may shuffle your hand into your library, then draw seven cards.
+Hidden Power — Unown H&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/69.png" num="60">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown H</name>
+			<text>HELP — At the beginning of your upkeep, if you control Unown H, Unown E, Unown L and Unown P, you may shuffle your hand into your library, then draw seven cards.
+Hidden Power — Unown H&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/70.png" num="61">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown I</name>
+			<text>ITEM — Whenever an Unown enters, you may return target artifact card with mana value X or less from your graveyard to your hand, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown I&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/71.png" num="62">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown I</name>
+			<text>ITEM — Whenever an Unown enters, you may return target artifact card with mana value X or less from your graveyard to your hand, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown I&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/72.png" num="63">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown J</name>
+			<text>JUNK — Whenever an Unown enters, you may discard a card. If you do, create X Junk tokens where X is equal to the number of Unown on the battlefield with different names. (They&apos;re artifacts with &quot;{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.&quot;)
+Hidden Power — Unown J&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/73.png" num="65">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown J</name>
+			<text>JUNK — Whenever an Unown enters, you may discard a card. If you do, create X Junk tokens where X is equal to the number of Unown on the battlefield with different names. (They&apos;re artifacts with &quot;{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.&quot;)
+Hidden Power — Unown J&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/74.png" num="64">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown K</name>
+			<text>KIND — At the beginning of your upkeep, for each creature named Unown K, Unown I, Unown N and Unown D you control, each player draws a card.
+Hidden Power — Unown K&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/75.png" num="66">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown K</name>
+			<text>KIND — At the beginning of your upkeep, for each creature named Unown K, Unown I, Unown N and Unown D you control, each player draws a card.
+Hidden Power — Unown K&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/76.png" num="67">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown L</name>
+			<text>LINK — Each Unown you control gains &quot;{2}: Put a non-Unown Pokémon creature card from a graveyard under this creature. This creature becomes an evolved creature and gains all abilities under it. Activate this ability only if this creature is not evolved and at sorcery speed.&quot;
+Hidden Power — Unown L&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/77.png" num="69">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown L</name>
+			<text>LINK — Each Unown you control gains &quot;{2}: Put a non-Unown Pokémon creature card from a graveyard under this creature. This creature becomes an evolved creature and gains all abilities under it. Activate this ability only if this creature is not evolved and at sorcery speed.&quot;
+Hidden Power — Unown L&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/78.png" num="68">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown M</name>
+			<text>MAGNET — Whenever an Unown enters, you may gain control of target artifact an opponent controls with mana value X or less, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown M&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/79.png" num="71">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown M</name>
+			<text>MAGNET — Whenever an Unown enters, you may gain control of target artifact an opponent controls with mana value X or less, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown M&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/80.png" num="70">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown N</name>
+			<text>NATURE— Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, create a copy of target land you control.
+Hidden Power — Unown N&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/81.png" num="72">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown N</name>
+			<text>NATURE— Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, create a copy of target land you control.
+Hidden Power — Unown N&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/82.png" num="73">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown O</name>
+			<text>OBSERVE — Whenever an Unown enters, look at the top X cards of target opponent&apos;s library, where X is the number of Unown on the battlefield with different names. You may put one of those cards on the bottom of that player&apos;s library and return the rest to the top in the same order.
+Hidden Power — Unown O&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/83.png" num="75">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown O</name>
+			<text>OBSERVE — Whenever an Unown enters, look at the top X cards of target opponent&apos;s library, where X is the number of Unown on the battlefield with different names. You may put one of those cards on the bottom of that player&apos;s library and return the rest to the top in the same order.
+Hidden Power — Unown O&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/84.png" num="74">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown P</name>
+			<text>PRODUCE — At the beginning of your first main phase, add {U} for each Unown on the battlefield with different names.
+Hidden Power — Unown P&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/85.png" num="76">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown P</name>
+			<text>PRODUCE — At the beginning of your first main phase, add {U} for each Unown on the battlefield with different names.
+Hidden Power — Unown P&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/86.png" num="77">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown Q</name>
+			<text>Flash
+QUICK — Any player may cast Unown spells as though they had flash.
+Hidden Power — Unown Q&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/87.png" num="78">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown Q</name>
+			<text>Flash
+QUICK — Any player may cast Unown spells as though they had flash.
+Hidden Power — Unown Q&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/88.png" num="79">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown R</name>
+			<text>ROTATE — Whenever an Unown enters, you may tap or untap up to X target nonland permanents, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown R&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/89.png" num="80">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown R</name>
+			<text>ROTATE — Whenever an Unown enters, you may tap or untap up to X target nonland permanents, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown R&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/90.png" num="81">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown S</name>
+			<text>SEARCH — Whenever an Unown enters, you may search your library for an Unown card whose letter comes immediately after a letter of an Unown you control. Reveal it, put it into your hand, then shuffle.
+Hidden Power — Unown S&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/91.png" num="82">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown S</name>
+			<text>SEARCH — Whenever an Unown enters, you may search your library for an Unown card whose letter comes immediately after a letter of an Unown you control. Reveal it, put it into your hand, then shuffle.
+Hidden Power — Unown S&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/92.png" num="83">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown T</name>
+			<text>TELL — Whenever an Unown enters, target opponent reveals a card from their hand at random. If that card&apos;s name starts with a letter of an Unown on the battlefield, that player loses 2 life.
+Hidden Power — Unown T&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/93.png" num="85">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown T</name>
+			<text>TELL — Whenever an Unown enters, target opponent reveals a card from their hand at random. If that card&apos;s name starts with a letter of an Unown on the battlefield, that player loses 2 life.
+Hidden Power — Unown T&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/94.png" num="84">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown U</name>
+			<text>UNSEEN— Whenever an Unown enters, Unown creatures you control gain hexproof until the beginning of your next turn.
+Hidden Power — Unown U&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/95.png" num="86">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown U</name>
+			<text>UNSEEN— Whenever an Unown enters, Unown creatures you control gain hexproof until the beginning of your next turn.
+Hidden Power — Unown U&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/96.png" num="87">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown V</name>
+			<text>VANISH — At the beginning of each players end step, if an Unown entered under your control this turn, you may phase out any number of Unown creatures you control.
+Hidden Power — Unown V&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/97.png" num="88">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown V</name>
+			<text>VANISH — At the beginning of each players end step, if an Unown entered under your control this turn, you may phase out any number of Unown creatures you control.
+Hidden Power — Unown V&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/98.png" num="89">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown W</name>
+			<text>WALL — At the beginning of your end step, untap each Unown you control. If you untap five or more Unown with different names this way, Unown creatures you control gain indestructible until the beginning of your next turn.
+Hidden Power — Unown W&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/99.png" num="91">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown W</name>
+			<text>WALL — At the beginning of your end step, untap each Unown you control. If you untap five or more Unown with different names this way, Unown creatures you control gain indestructible until the beginning of your next turn.
+Hidden Power — Unown W&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/100.png" num="90">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown X</name>
+			<text>XENOPHOBIA — Whenever Unown X attacks, if you control three or more Unown with different names, nonunown creatures your opponents control lose all abilities and have base power and toughness 1/1 until end of turn.
+Hidden Power — Unown X&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/101.png" num="92">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown X</name>
+			<text>XENOPHOBIA — Whenever Unown X attacks, if you control three or more Unown with different names, nonunown creatures your opponents control lose all abilities and have base power and toughness 1/1 until end of turn.
+Hidden Power — Unown X&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/102.png" num="93">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown Y</name>
+			<text>YAWN — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, put a stun counter on up to one target creature.
+Hidden Power — Unown Y&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/103.png" num="94">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown Y</name>
+			<text>YAWN — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, put a stun counter on up to one target creature.
+Hidden Power — Unown Y&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/104.png" num="95">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown Z</name>
+			<text>ZERO — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, up to one target creature an opponent controls loses all abilities and has base power and toughness 0/0 until end of turn.
+Hidden Power — Unown Z&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/105.png" num="96">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown Z</name>
+			<text>ZERO — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, up to one target creature an opponent controls loses all abilities and has base power and toughness 0/0 until end of turn.
+Hidden Power — Unown Z&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/106.png" num="97">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown !</name>
+			<text>! — Whenever the first spell is cast each turn, if it&apos;s an Unown, draw a card. Otherwise, that spell&apos;s controller puts a card from their hand on top of their library.
+Hidden Power — Unown !&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/107.png" num="43">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown !</name>
+			<text>! — Whenever the first spell is cast each turn, if it&apos;s an Unown, draw a card. Otherwise, that spell&apos;s controller puts a card from their hand on top of their library.
+Hidden Power — Unown !&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/108.png" num="42">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown ?</name>
+			<text>? — At the beginning of combat on your turn, target opponent chooses a card type. Reveal the top card of your library. If the revealed card is of the chosen type, mill five cards. Otherwise, draw two cards.
+Hidden Power — Unown ?&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/109.png" num="45">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Unown ?</name>
+			<text>? — At the beginning of combat on your turn, target opponent chooses a card type. Reveal the top card of your library. If the revealed card is of the chosen type, mill five cards. Otherwise, draw two cards.
+Hidden Power — Unown ?&apos;s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/110.png" num="44">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Unown</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wobbuffet</name>
+			<text>Defender
+Spells or abilities opponents control must target Wobbuffet if able.
+Mirror Coat — {T}: Copy target spell or ability that targets Wobbuffet. You may choose new targets for the copy.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/111.png" num="98">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Girafarig</name>
+			<text>Vigilance
+Twin Beam — Whenever you cast your second spell each turn, choose one —
+• Draw a card.
+• Girafarig gets +2/+1 until end of the turn.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/112.png" num="153">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>2WU</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pineco</name>
+			<text>Defender, Sturdy (This creature enters with a shield counter on it.)
+When Pineco enters, you may search your library for a Forest card, reveal it, put it into your hand, then shuffle.
+Spikes — When Pineco dies, target opponent creates a Spikes token. (It&apos;s an artifact with &quot;Whenever a creature enters under your control, Spikes deals 1 damage to that creature.&quot;)</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/113.png" num="136">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Forretress</name>
+			<text>Evolution Pineco {G}{G} (If you cast this spell for its Evolution cost, put it over target creature with Pineco in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Defender, Sturdy (This creature enters with a shield counter on it.)
+Whenever Forretress becomes evolved, target opponent creates a spikes token. (It&apos;s an artifact with &quot;Whenever a creature enters under your control, Spikes deals 1 damage to that creature.&quot;)
+Rapid Spin — {T}: Destroy target Spikes token, put a +1/+1 counter on each creature you control.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/114.png" num="126">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Pokémon Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dunsparce</name>
+			<text>Dig (At the beginning of your end step, if this creature has attacked this turn, it phases out.)
+Run Away — Whenever a creature enters the battlefield under an opponent&apos;s control, if Dunsparce is untapped, you may tap Dunsparce. If you do, put a +1/+1 counter on Dunsparce and scry 1.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/115.png" num="6">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Snake</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gligar</name>
+			<text>Flying
+Sand Veil — As long as a sandstorm rages, Gligar has hexproof and is unblockable.
+Whenever Gligar deals combat damage to a player, put a stun counter on up to one creature that player controls.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/116.png" num="8">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Scorpion</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Steelix</name>
+			<text>Evolution Onix {W}{W} (If you cast this spell for its Evolution cost, put it over target creature with Onix in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Sturdy, Dig (This creature enters with a shield counter on it. At the beginning of your end step, if this creature has attacked this turn, it phases out.)
+Iron Defense — At the beginning of your upkeep, put a shield counter on Steelix.
+Whenever Steelix attacks, you may remove a shield counter from it. When you do, tap all creatures defending player controls with mana value 3 or less. Those creatures do not untap during their controller&apos;s next untap step.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/117.png" num="22">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Pokémon Snake</type>
+				<maintype>Creature</maintype>
+				<manacost>4WW</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/8</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Steelix</name>
+			<text>Mega Evolution Steelix {3}{W}{W} (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Steelix in it&apos;s name you own. It becomes an evolved creature and gains all abilities under it.)
+Sturdy, Dig (This creature enters with a shield counter on it. At the beginning of your end step, if this creature has attacked this turn, it phases out.)
+Sand Force — Other creatures you control gain +2/+2 and have &quot;At the beginning of combat on your turn, put a shield counter on this creature.&quot; as long as a sandstorm rages.
+Whenever Mega Steelix becomes evolved, put a shield counter on each creature you control.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/118.png" num="14">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Mega Artifact Creature — Pokémon Snake</type>
+				<maintype>Creature</maintype>
+				<manacost>5WWW</manacost>
+				<cmc>8</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>7/11</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Snubbull</name>
+			<text>Intimidate (This creature can&apos;t be blocked except by artifact creatures and/or creatures that share a color with it.)
+Run Away — Whenever a creature enters the battlefield under an opponent&apos;s control, if Snubbull is untapped, you may tap Snubbull. If you do, put a +1/+1 counter on up to one other target Pokémon you control.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/119.png" num="20">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Dog Fairy</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Granbull</name>
+			<text>Evolution Snubbull {W} (If you cast this spell for its Evolution cost, put it over target creature with Snubbull in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Intimidate
+Scary Face — Whenever Granbull becomes evolved, until your next turn, creatures can&apos;t attack you.
+Whenever Granbull attacks, tap target creature defending player controls.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/120.png" num="9">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Dog Fairy</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Qwilfish</name>
+			<text>Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Toxic Spikes — Whenever a creature attacks you, if it is raining, that creature&apos;s controller pays 2 life or creates a Spikes token. (It&apos;s an artifact with &quot;Whenever a creature enters under your control, Spikes deals 1 damage to that creature.&quot;)</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/121.png" num="180">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>1UB</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hisuian Qwilfish</name>
+			<text>Intimidate, Surf (This creature can&apos;t be blocked except by artifact creatures and/or creatures that share a color with it. This creature can&apos;t be blocked except by creatures with surf or flying.)
+Barb Barrage — Whenever Hisuian Qwilfish attacks, put a -1/-1 counter on up to one target creature defending player controls.
+Whenever a creature with a -1/-1 counter on it dies, each opponent loses 1 life.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/122.png" num="103">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Scizor</name>
+			<text>Evolution Scyther {G}{G} (If you cast this spell for its Evolution cost, put it over target creature with Scyther in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Metal Claw — Whenever Scizor attacks, you may have it fight target creature defending player controls. If that creature dies this turn, put a +1/+1 counter on Scizor. (Each deals damage equal to its power to the other.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/123.png" num="137">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Pokémon Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Scizor</name>
+			<text>Mega Evolution Scizor {3}{G}{G} (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Scizor in it&apos;s name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Mega Scizor becomes evolved, it gains +3/+3, indestructible and trample until end of turn.
+Iron Crusher — Whenever Mega Scizor deals combat damage to a player, destroy target noncreature artifact or enchantment that player controls.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/124.png" num="134">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Mega Artifact Creature — Pokémon Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>5GGG</manacost>
+				<cmc>8</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shuckle</name>
+			<text>Sturdy (This creature enters with a shield counter on it.)
+At the beginning of your upkeep, you may sacrifice a food. If you do, create a colorless artifact food token called Berry Juice with &quot;{T}, Sacrifice this token: Put a +1/+1 counter on target creature you control. You gain 4 life.&quot;</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/125.png" num="181">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Insect Fungus</type>
+				<maintype>Creature</maintype>
+				<manacost>1GW</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>0/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Heracross</name>
+			<text>Horn Attack — Whenever Heracross attacks, you may exert it. When you do, Heracross fights target creature defending player controls. (An exerted creature won&apos;t untap during your next untap step.)
+{G}, Sacrifice a food: Put a +1/+1 counter on Heracross and untap it.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/126.png" num="127">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Heracross</name>
+			<text>Mega Evolution Heracross {3}{G}{G}) (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Heracross in it&apos;s name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Mega Heracross becomes evolved, it gains +3/+3 and trample until end of turn. 
+Pin Missile — Whenever Mega Heracross deals combat damage to an opponent, destroy target noncreature permanent that player controls.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/127.png" num="133">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Mega Creature — Pokémon Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>5GGG</manacost>
+				<cmc>8</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sneasel</name>
+			<text>As long as Sneasel is attacking with one or more other creatures, it can&apos;t be blocked.
+Thief — Whenever Sneasel deals combat damage to a player, exile the top card of that player&apos;s library. You may play that card for as long as it remains exiled.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/128.png" num="182">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Pokémon Weasel</type>
+				<maintype>Creature</maintype>
+				<manacost>1UB</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hisuian Sneasel</name>
+			<text>Menace
+Poison Jab — Whenever Hisuian Sneasel deals combat damage to a player, you may put a -1/-1 counter on target creature.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/129.png" num="160">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Weasel</type>
+				<maintype>Creature</maintype>
+				<manacost>1BG</manacost>
+				<cmc>3</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Teddiursa</name>
+			<text>Honey Gather — At the beginning of your end step, if you gained life this turn, create a Food token.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/130.png" num="23">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Bear</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ursaring</name>
+			<text>Evolution Teddiursa {1}{W} (If you cast this spell for its Evolution cost, put it over target creature with Teddiursa in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever you sacrifice a Food, Ursaring gets +2/+2 until end of turn, then if there is a card under Ursaring it gains lifelink until end of turn.
+Hammer Arm — Whenever Ursaring attacks if it has 6 or more power, tap target creature an opponent controls and put a stun counter on it.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/131.png" num="26">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Bear</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Slugma</name>
+			<text>Flame Body — Whenever Slugma is dealt damage by a creature, Slugma deals damage equal to its power to that creature.
+Sacrifice a Mountain: Return Slugma from your graveyard to the battlefield tapped.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/132.png" num="120">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Slug</type>
+				<maintype>Creature</maintype>
+				<manacost>1RR</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Magcargo</name>
+			<text>Evolution Slugma {1}{R} (If you cast this spell for its Evolution cost, put it over target creature with Slugma in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Lava Plume — Whenever Magcargo becomes evolved, it deals 3 damage to each creature your opponents control.
+You may cast Magcargo from your graveyard if a mountain entered under your control this turn.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/133.png" num="114">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Slug</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Swinub</name>
+			<text>Dig (At the beginning of your end step, if this creature has attacked this turn, it phases out.)
+Whenever Swinub attacks, reveal the top card of your library. If it&apos;s a land card, put it into your hand. Otherwise, you may put it into your graveyard and create a food.
+Icy Wind — Whenever a snow land enters the battlefield under your control, it starts to snow.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/134.png" num="184">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Pokémon Pig</type>
+				<maintype>Creature</maintype>
+				<manacost>1WU</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Piloswine</name>
+			<text>Evolution Swinub {W}{U} (If you cast this spell for its Evolution cost, put it over target creature with Swinub in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Piloswine becomes evolved, mill three cards. You may put a Plains card, a Snow land card or a creature card with mana value 3 or less from among the cards milled this way into your hand. If you don&apos;t, put a +1/+1 counter on this creature.
+Ice Fang — As long as it&apos;s snowing, Piloswine gets +2/+2 and has vigilance.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/135.png" num="173">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Pokémon Pig</type>
+				<maintype>Creature</maintype>
+				<manacost>3WU</manacost>
+				<cmc>5</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Corsola</name>
+			<text>Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Coral Grow — Whenever Corsola is dealt damage, create a treasure.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/136.png" num="148">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Coral</type>
+				<maintype>Creature</maintype>
+				<manacost>2UR</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Galarian Corsola</name>
+			<text>Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Curse Body — Whenever Galarian Corsola is dealt damage by a creature, exile it. Then return it to the battlefield attached to that creature as an Aura enchantment with enchant creature and &quot;At the beginning of your upkeep, put a -1/-1 counter on enchanted creature. When enchanted creature dies, return Galarian Corsola to the battlefield tapped under its owner&apos;s control.&quot;</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/137.png" num="101">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Coral Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Remoraid</name>
+			<text>Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Lock On — Whenever a spell or ability you control targets one or more creatures an opponent controls, draw a card. This ability triggers once per turn.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/138.png" num="37">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Octillery</name>
+			<text>Evolution Remoraid {2}{U} (If you cast this spell for its Evolution cost, put it over target creature with Remoraid in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Octazooka — Whenever you cast a spell, return up to one target nonland permanent an opponent controls with mana value less than or equal to that spell&apos;s mana value to its owner&apos;s hand.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/139.png" num="35">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Octopus</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Delibird</name>
+			<text>Flying
+Present — Whenever Delibird enters or attacks, you may have target opponent create a food or treasure token, if you do draw a card.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/140.png" num="28">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Pokémon Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mantine</name>
+			<text>Flying
+Swift Swim — Whenever Mantine attacks, up to one other target attacking Fish you control gains flying until end of turn. If it&apos;s raining, Fish you control can&apos;t be blocked this turn.
+Whenever Mantine or a creature named Remoraid enters the battlefield, if you control a creature named Remoraid, it starts to rain.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/141.png" num="33">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Skarmory</name>
+			<text>Flying
+Sturdy (This creature enters with a shield counter on it.)
+Steel Wing— Whenever Skarmory deals combat damage to a player, put a shield counter on it.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/142.png" num="188">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Pokémon Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>5</manacost>
+				<cmc>5</cmc>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Skarmory</name>
+			<text>Mega Evolution Skarmory {5} (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Skarmory in it&apos;s name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying, first strike
+Whenever Mega Skarmory becomes evolved, destroy target nonland permanent.
+Air Slash — Whenever Mega Skarmory attacks, you may have Mega Skarmory deal 4 damage to target creature defending player controls.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/143.png" num="187">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Mega Artifact Creature — Pokémon Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>8</manacost>
+				<cmc>8</cmc>
+				<pt>6/8</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Houndour</name>
+			<text>Coordinated Pack — Whenever Houndour and at least two other creatures attack, Houndour deals 1 damage to each opponent. If you attacked with at least four other creatures, each opponent discards a card as well.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/144.png" num="163">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Dog</type>
+				<maintype>Creature</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Houndoom</name>
+			<text>Evolution Houndour {B}{R} (If you cast this spell for its Evolution cost, put it over target creature with Houndour in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Houndoom becomes evolved, each player discards a card then return a Pokémon card with mana value five or less from your graveyard to the battlefield.
+Inferno — Whenever an opponent discards one or more cards, Houndoom deals 2 damage to that player. This ability triggers only once each turn.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/145.png" num="162">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Dog</type>
+				<maintype>Creature</maintype>
+				<manacost>3BR</manacost>
+				<cmc>5</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Houndoom</name>
+			<text>Mega Evolution Houndoom {3}{B}{R} (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Houndoom in it&apos;s name you own. It becomes an evolved creature and gains all abilities under it.)
+Menace
+Whenever Mega Houndoom becomes evolved, it becomes sunny. Mega Houndoom deals 1 damage to each creature opponents control.
+Solar Power — As long as it is sunny, if a red source you control would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 2 instead.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/146.png" num="169">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Mega Creature — Pokémon Dog</type>
+				<maintype>Creature</maintype>
+				<manacost>5BBR</manacost>
+				<cmc>8</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kingdra</name>
+			<text>Evolution Seadra {U}{R} (If you cast this spell for its Evolution cost, put it over target creature with Seadra in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Twister — Whenever Kingdra enters or becomes evolved, Kingdra deals 2 damage to each creature your opponents control. Draw a card for each card under Kingdra.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/147.png" num="164">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fish Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>3UUR</manacost>
+				<cmc>6</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>5/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Phanpy</name>
+			<text>Stampede — Whenever Phanpy and at least two other creatures attack, this creature gets +2/+2 and trample until end of turn.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/148.png" num="17">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Elephant</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Donphan</name>
+			<text>Evolution Phanpy {1}{W} (If you cast this spell for its Evolution cost, put it over target creature with Phanpy in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Sturdy (This creature enters with a shield counter on it.)
+Whenever Donphan becomes evolved, put a shield counter on it.
+Rollout — Whenever Donphan attacks, put a +1/+1 counter on it. Then if Donphan has five or more +1/+1 counters on it, it deals damage equal to its power to up to one target creature an opponent controls and remove all +1/+1 counters from it at end of combat.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/149.png" num="5">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Elephant</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Porygon2</name>
+			<text>Evolution Porygon {2} (If you cast this spell for its Evolution cost, put it over target creature with Porygon in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Porygon2 becomes evolved, draw X cards, where X is the number of colours among permanents you control plus one.
+Conversion 2 — {2}: Choose a colour. Porygon2 gains protection from the chosen colour until the start of your next turn. (This creature can&apos;t be blocked, targeted, dealt damage, enchanted, or equipped by anything with that colour until the start of your next turn.)</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/150.png" num="1">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>5</manacost>
+				<cmc>5</cmc>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Stantler</name>
+			<text>Intimidate
+As long as Stantler is tapped, creatures can&apos;t attack you or planeswalkers you control unless their controller pays {1} for each of those creatures.
+Astonish — Whenever Stantler attacks, tap target creature defending player controls.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/151.png" num="21">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Deer</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Smeargle</name>
+			<text>Sketch — {1}{W}, {T}: Smeargle gains all activated or triggered abilities of target creature. (This effect does not end at end of turn)
+Sketch — {1}{U}, {T}: Exile target instant or sorcery card from a graveyard.
+You may cast spells from among cards exiled with Smeargle.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/152.png" num="19">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Dog</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tyrogue</name>
+			<text>Baby Evolution Hitmonlee, Hitmonchan or Hitmontop (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Hitmonlee, Hitmonchan or Hitmontop card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Focus Energy — Whenever Tyrogue attacks, look at the top three cards of your library, you may reveal a Fighter from among them and add it to your hand. Put the rest on the bottom of your library in any order. If you do not reveal a card this way, put a +1/+1 counter on Tyrogue.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/153.png" num="141">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Baby Fighter</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hitmontop</name>
+			<text>Intimidate
+Triple Kick — You may exert Hitmontop as it attacks. When you do, Hitmontop gains triple strike until end of turn. (This creature deals first-strike, regular, and last-strike combat damage.)
+Whenever you exert another Pokémon, it gets +1/+1 until end of turn. (An exerted creature won&apos;t untap during your next untap step.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/154.png" num="128">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Fighter</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Smoochum</name>
+			<text>Baby Evolution Jynx (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Jynx card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Sweet Kiss — {1}{U}: Tap target creature. If that creature&apos;s power is less than or equal to Smoochum, put a stun counter on it. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/155.png" num="39">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Snow Creature — Pokémon Baby Weird</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Elekid</name>
+			<text>Baby Evolution Electabuzz (At the beginning of your precombat main phase, if this creature is a Baby, you may put an Electabuzz card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Static — Whenever one or more creatures attack you, if Elekid has no charge counters on it, put a charge counter on Elekid. Otherwise, exile the top card of your library. Until the end of your next turn, you may play that card.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/156.png" num="109">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Baby Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Magby</name>
+			<text>Baby Evolution Magmar (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Magmar card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Flame Burst — Whenever Magby becomes evolved, add {R}{R}{R}. Until end of turn, you don&apos;t lose this mana as steps and phases end.</text>
+			<set rarity="common" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/157.png" num="113">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Baby Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Miltank</name>
+			<text>Vigilance
+Whenever Miltank attacks, put a +1/+1 counter on it.
+Whenever Miltank deals combat damage to a player, create a Food token.
+Milk Drink — Sacrifice a Food: Regenerate target creature.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/158.png" num="15">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Cow</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blissey</name>
+			<text>Evolution Chansey {W}{W} (If you cast this spell for its Evolution cost, put it over target creature with Chansey in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Blissey becomes evolved, creatures can&apos;t attack you until your next turn.
+Helping Hand — Whenever one or more creatures attack, if Blissey is not attacking, you may have target attacking creature gain lifelink and +1/+1 until end of turn.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/159.png" num="3">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Egg</type>
+				<maintype>Creature</maintype>
+				<manacost>3WWW</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/9</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Raikou</name>
+			<text>Menace, Ward {2}
+When Raikou enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. 
+Lightning Burst — Whenever you cast an instant or sorcery spell, Raikou deals 2 damage to any target.
+Roaming {2}{R} (You may cast this spell for its roaming cost. If you do, it gains haste and &quot;At the beginning of the next end step, shuffle this creature into its owner&apos;s library, then draw a card.&quot;)</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/160.png" num="119">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Pokémon Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>6/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Entei</name>
+			<text>Ward {2}
+Eruption — When Entei enters, destroy up to one target nonbasic land then create a tapped Volcano token. (It&apos;s an Mountain Land with &quot;{R}, {T}, Sacrifice this token: Deal 3 damage to any target.&quot;)
+Whenever Entei attacks, add {R} for each mountain you control. Until end of turn, you don&apos;t lose this mana as steps and phases end.
+Roaming {2}{R}{R} (You may cast this spell for its roaming cost. If you do, it gains haste and &quot;At the beginning of the next end step, shuffle this creature into its owner&apos;s library, then draw a card.&quot;)</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/161.png" num="110">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Pokémon Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Suicune</name>
+			<text>Flash
+Surf, Ward {2} (This creature can&apos;t be blocked except by creatures with surf or flying.)
+Mirror Coat — When Suicune enters, untap creatures you control, they gain hexproof until end of turn.
+Whenever Suicune attacks, draw a card, if you control three legendary Pokémon, three cards instead.
+Roaming {2}{U}{U} (You may cast this spell for its roaming cost. If you do, it gains haste and &quot;At the beginning of the next end step, shuffle this creature into its owner&apos;s library, then draw a card.&quot;)</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/162.png" num="40">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Pokémon Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Larvitar</name>
+			<text>Mountain Munch — At the beginning of combat on your turn, mill a card. If a land card was milled this way, put a +1/+1 counter on Larvitar. Otherwise, Larvitar deals 1 damage to each opponent.
+Whenever a land is put into your graveyard, a sandstorm rages.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/163.png" num="166">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>RW</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pupitar</name>
+			<text>Evolution Larvitar {1}{R}{W} (If you cast this spell for its Evolution cost, put it over target creature with Larvitar in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Hard Shell — Whenever Pupitar evolves, put a shield counter onto Pupitar.
+Whenever Pupitar attacks, you may pay sacrifice a land. If you do Pupitar gains first strike and trample until end of the turn.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/164.png" num="178">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>3RW</manacost>
+				<cmc>5</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>4/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tyranitar</name>
+			<text>Evolution Pupitar {2}{B}{R} (If you cast this spell for its Evolution cost, put it over target creature with Pupitar in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Sand Stream — Whenever enters or becomes evolved, a sandstorm rages.
+Whenever a land card is put into your graveyard from anywhere, Tyranitar deals 2 damage to any target.</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/165.png" num="185">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pokémon Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>3BBRR</manacost>
+				<cmc>7</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Tyranitar</name>
+			<text>Mega Evolution Tyranitar {3}{B}{R} (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Tyranitar in it&apos;s name you own. It becomes an evolved creature and gains all abilities under it.)
+Mega Tyranitar attacks each turn if able.
+Stomping Tantrum — Whenever Mega Tyranitar becomes evolved or attacks, Mega Tyranitar deals 3 damage to each other creature.
+When Mega Tyranitar dies, it deals damage equal to its power divided as you choose among any number of targets.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/166.png" num="171">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Mega Creature — Pokémon Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5BRR</manacost>
+				<cmc>8</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>9/9</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lugia</name>
+			<text>Aeroblast — When you cast this spell, choose up to 2 target permanents. Those permanent&apos;s controllers shuffle them into their library.
+Flying, ward {2}
+Legendary Bird spells you cast have cascade.
+Whenever another flying creature enters, you may pay {U}{R}. If you do it gains hexproof and haste until end of turn.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/167.png" num="32">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Pokémon Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>4UUU</manacost>
+				<cmc>7</cmc>
+				<colors>U</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ho-Oh</name>
+			<text>Sacred Fire — When you cast this spell, Ho-Oh deals damage to any target equal to the number of cards in your hand. Discard all the cards in your hand, then draw that many cards plus one.
+Flying, ward {2}
+Legendary Beast spells you control cost {1} less to cast.
+Whenever Ho-oh attacks, you may pay {W}{U}{B}{R}{G}. If you do, return target Pokémon from your graveyard to the battlefield tapped and attacking with a lifelink counter on it.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/168.png" num="112">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Pokémon Phoenix</type>
+				<maintype>Creature</maintype>
+				<manacost>4RRR</manacost>
+				<cmc>7</cmc>
+				<colors>R</colors>
+				<coloridentity>WUBRG</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Celebi</name>
+			<text>Flying
+Traverse Time — Whenever a creature you control dies, you may remove it from the game with two time counters on it. If it doesn&apos;t have suspend, it gains suspend.(At the beginning of your upkeep, remove a time counter. When the last is removed, you may play it without paying its mana cost.)
+Whenever you cast a creature spell from exile and whenever a creature enters from exile, gain 2 life and draw a card.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/169.png" num="145">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Pokémon</type>
+				<maintype>Creature</maintype>
+				<manacost>2GU</manacost>
+				<cmc>4</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gym Leader Falkner</name>
+			<text>Whenever a creature with flying you control enters, you may put a +1/+1 counter on target creature you control.
+Mud Slap — Whenever Gym Leader Falkner attacks, tap target creature an opponent controls.
+Exhaust — {W}: You get a Zephyr Badge emblem. Activate only if you don&apos;t control a Zephyr Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/170.png" num="10">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Zephyr Badge PKM2</name>
+			<text>Creatures you control with flying get +1/+1.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/171.png" num="10">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Gym Leader Bugsy</name>
+			<text>At the beginning of your upkeep, mill three cards, Then you may put an Insect from your graveyard into your hand.
+Fury Cutter — Whenever an Insect you control attacks, put a +1/+1 counter on it.
+Exhaust — {1}{G}: You get a Hive Badge emblem. Activate only if you don&apos;t control a Hive Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/172.png" num="154">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>2BG</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hive Badge PKM2</name>
+			<text>At the beginning of your end step, search your library for a Forest card, put that card into your hand, then shuffle. If you control three or more insects, put it onto the battlefield instead.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/173.png" num="4">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Gym Leader Whitney</name>
+			<text>Lifelink
+Attract — Whenever one or more creatures you control deals combat damage to a player, target creature that player controls can&apos;t attack you or planeswalkers you control until the beginning of your next turn.
+Exhaust — {2}{W}: You get a Plain Badge emblem. Activate only if you don&apos;t control a Plain Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/174.png" num="11">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Plain Badge PKM2</name>
+			<text>Creatures can&apos;t attack you unless their controller pays {1} for each creature they control that&apos;s attacking you.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/175.png" num="6">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Gym Leader Morty</name>
+			<text>When Gym Leader Morty enters, look at the top three cards of your library. Put two of them into your hand and the other into your graveyard. You lose two life. If a Spirit is put into the graveyard this way, put it to the battlefield tapped.
+Shadow Ball — Whenever one or more creature attacks you, those creature&apos;s controller loses X life and you gain X life where X is equal to the number of Spirits you control. 
+Exhaust — {3}{B}: You get a Fog Badge emblem. Activate only if you don&apos;t control a Fog Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/176.png" num="102">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fog Badge PKM2</name>
+			<text>{1}{B}: Target creature you control, phases out. (Treat it and anything attached to it as though they don&apos;t exist until its controller&apos;s next turn.)</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/177.png" num="2">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Gym Leader Chuck</name>
+			<text>Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)
+At the beginning of combat on your turn, untap target creature you control and put a +1/+1 counter on it.
+Dynamic Punch — Whenever you exert a creature, that ability triggers an additional time.
+Exhaust — {4}{G}: You get a Storm Badge emblem. Activate only if you don&apos;t control a Storm Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/178.png" num="155">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>3GU</manacost>
+				<cmc>5</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Storm Badge PKM2</name>
+			<text>Creatures you control have +1/+1 and trample.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/179.png" num="9">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Gym Leader Jasmine</name>
+			<text>When Gym Leader Jasmine enters, return target Pokémon from your graveyard to the battlefield. If that creature is an artifact, it enters with a shield counter on it.
+Iron Tail — Whenever you attack with one or more artifact Pokémon, draw a card and creatures you control gain +1/+1 until end of turn.
+Exhaust — {6}: You get a Mineral Badge emblem. Activate only if you don&apos;t control a Mineral Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/180.png" num="158">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>3RW</manacost>
+				<cmc>5</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mineral Badge PKM2</name>
+			<text>Whenever a nontoken artifact enters under your control, create a copy of that artifact.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/181.png" num="5">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Gym Leader Pryce</name>
+			<text>Whenever you cast a snow spell, tap target creature an opponent controls and put a stun counter on it.
+Icy Wind — Whenever a creature attacks you, its controller may pay {2}, if they do not that creature gets -4/-0 until end of turn.
+Exhaust — {6}{U}: You get a Glacier Badge emblem. Activate only if you don&apos;t control a Glacier Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/182.png" num="159">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>3WU</manacost>
+				<cmc>5</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>3/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Glacier Badge PKM2</name>
+			<text>Whenever you cast a snow spell, draw a card and proliferate.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/183.png" num="3">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Gym Leader Clair</name>
+			<text>Whenever you cast a noncreature spell, look at the top X cards of your library, where X is equal to the mana value of that spell. You may put a Dragon from among them into your hand. Put the rest on the bottom of your library in a random order.
+Dragon Breath — Whenever a dragon you control deals damage to a player, draw a card.
+Exhaust — {6}{U}{R}: You get a Rising Badge emblem. Activate only if you don&apos;t control a Rising Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/184.png" num="156">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>3UR</manacost>
+				<cmc>5</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rising Badge PKM2</name>
+			<text>Whenever a Dragon you control enters, this emblem deals damage equal to that creature&apos;s power to any target.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/185.png" num="7">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Gym Leader Janine</name>
+			<text>Toxic— Whenever Gym Leader Janine or a Pokémon you control enters, each opponent blights 1.
+Pokémon you control have deathtouch.
+Exhaust — {4}{B}: You get a Soul Badge emblem. Activate only if you don&apos;t control a Soul Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/186.png" num="157">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Ninja Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>3BG</manacost>
+				<cmc>5</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Soul Badge PKM2</name>
+			<text>Creatures you control have wither. (This deals damage to creatures in the form of -1/-1 counters.)</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/187.png" num="8">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Gym Leader Blue</name>
+			<text>When Gym Leader Blue enters, draw a card for each color among Pokémon you control.
+{R}{G}{W}{U}, {T}: Until end of turn, you may cast Pokémon cards from your hand using there Evolution costs without paying their mana costs.
+Exhaust — {7}{G}: You get a Earth Badge emblem. Activate only if you don&apos;t control a Earth Badge emblem. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/188.png" num="31">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>WURG</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Earth Badge PKM2</name>
+			<text>Whenever a nontoken Pokémon you control enters, put a +1/+1 counter on it.
+Whenever a Pokémon you control becomes evolved, draw a card.</text>
+			<set rarity="uncommon" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/189.png" num="1">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem — Badge</type>
+				<maintype>Emblem</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Elite Four Will</name>
+			<text>Whenever an opponent casts a spell, you may reveal the top card of your library. If you do, copy that spell if it has a lower mana value than the revealed card. You may choose new targets for the copy.
+Whenever a land you control enters, scry 2 then you may draw a card.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/190.png" num="151">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>4GU</manacost>
+				<cmc>6</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Elite Four Koga</name>
+			<text>Menace
+When Elite Four Koga enters, creatures your opponents control get -X/-X until end of turn[b],[/b] where X is equal to the number of Pokémon you control.
+Whenever one or more Pokémon you control deals combat damage to a player, you may pay {2}{B}{G}. If you do, that player loses half their life, rounded up.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/191.png" num="150">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Ninja Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>4BG</manacost>
+				<cmc>6</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Elite Four Karen</name>
+			<text>Whenever a Pokémon you control enters, each opponent discards a card unless they control a creature with mana value equal to or higher than that creature.
+Whenever an opponent discards one or more cards, put a +1/+1 counter on each creature you control.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/192.png" num="149">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>3BRG</manacost>
+				<cmc>6</cmc>
+				<colors>BRG</colors>
+				<coloridentity>BRG</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Champion Lance</name>
+			<text>Whenever a creature you control with flying enters, it gains haste until end of turn.
+Whenever a Dragon you control enters, return up to one target nonland permanent an opponent controls with mana value less than or equal to that Dragon&apos;s mana value to its owner&apos;s hand.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/193.png" num="146">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>4UR</manacost>
+				<cmc>6</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pokémon Trainer Ethan</name>
+			<text>At the beginning of combat on your turn, put a +1/+1 counter on each of up two target Pokémon you control. Those creatures gain haste until end of turn.
+{R}{G}{W}, {T}: Look at the top five cards of your library. You may put a Pokémon card from among them onto the battlefield. Put the rest on the bottom of your library in any order.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/194.png" num="175">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>2RGW</manacost>
+				<cmc>5</cmc>
+				<colors>WRG</colors>
+				<coloridentity>WRG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pokémon Trainer Lyra</name>
+			<text>Pokémon you control have hexproof.
+You may look at the top card of your library any time.
+You may cast Pokémon spells from the top of your library.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/195.png" num="177">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>2GUR</manacost>
+				<cmc>5</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pokémon Trainer Kris</name>
+			<text>When Pokémon Trainer Kris enters, search your library or graveyard for a card named Suicune, reveal it and put it into your hand. If you searched your library this way, shuffle.
+When a creature would be put into your library from a Roaming effect, put it into your hand instead.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/196.png" num="176">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>2URW</manacost>
+				<cmc>5</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pokémon Rival Silver</name>
+			<text>At the beginning of combat on your turn, you may put a -1/-1 on up to two Pokemon you control. Each Pokemon you put a -1/-1 on this way gains deathtouch and menace until end of turn.
+{U}{B}{R}, {T}: Target opponent exiles cards from the top of their library until they exile a Pokémon card. Put that card onto the battlefield under your control. They put the rest on the bottom in a random order. If no Pokemon was revealed this way, remove all -1/-1 counters from Pokemon you control then put a +1/+1 counter on each creature you control.</text>
+			<set rarity="mythic" picurl="https://m1ghtyguard.github.io/sets/PKM2-files/img/197.png" num="174">PKM2</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Trainer</type>
+				<maintype>Creature</maintype>
+				<manacost>2UBR</manacost>
+				<cmc>5</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

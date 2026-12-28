@@ -99,10 +99,10 @@
 		border-bottom: 2px solid #171717;
 	}
 	.button-grid {
-		display: grid;
+		display: flex;
+		justify-content: center;
 		margin: auto;
-		grid-template-columns: repeat(3, 1fr);
-		gap: 20px;
+		gap: 12px;
 		padding-top: 10px;
 		padding-bottom: 20px;
 	}
@@ -110,10 +110,10 @@
 		background-color: #171717;
 		border: none;
 		color: #f3f3f3;
-		border-radius: 5px;
+		border-radius: 8px;
 		cursor: pointer;
-		font-size: 15px;
-		width: 150px;
+		font-size: 14px;
+		width: 135px;
 		height: 35px;
 		display: flex;
 		align-items: center;
@@ -207,8 +207,10 @@
 			<input type="text" inputmode="search" placeholder="Search ..." autofocus="autofocus" name="search" id="search" spellcheck="false" autocomplete="off" autocorrext="off" spellcheck="false">
 			<div class="button-grid">
 				<button onclick="goToSets()"><img src="img/sets.png" class="btn-img">All Sets</button>
-				<button onclick="goToDeckbuilder()"><img src="img/deck.png" class="btn-img">Deckbuilder</button>
-				<button onclick="randomCard()"><img src="img/random.png" class="btn-img">Random Card</button>
+				<button id="home-articles-btn" onclick="goToArticles()" style="display: none;"><img src="img/articles.png" class="btn-img">Articles</button>
+				<button id="home-decks-btn" onclick="goToDecks()" style="display: none;"><img src="img/deck.png" class="btn-img">Decks</button>
+				<button onclick="goToDeckbuilder()"><img src="img/deckbuilder.png" class="btn-img">Deckbuilder</button>
+				<button onclick="randomCard()"><img src="img/random.png" class="btn-img">Random</button>
 			</div>
 			<div class="two-part-grid">
 				<div class="container" id="preview-container">
@@ -216,8 +218,12 @@
 										<div class="set-group"></div>
 							<div class="preview-container">
 		<div class="set-icon-container">
-									<a href="previews/PKM"><div class="set-icon"><img src="sets/PKM-files/icon.png" title="Pokemon World"></img></div>
-									<div class="set-icon-name">Pokemon World</div></a>
+									<a href="previews/PKM"><div class="set-icon"><img src="sets/PKM-files/icon.png" title="Pokemon World: KANTO"></img></div>
+									<div class="set-icon-name">Pokemon World: KANTO</div></a>
+								</div>
+				<div class="set-icon-container">
+									<a href="previews/PKM2"><div class="set-icon"><img src="sets/PKM2-files/icon.png" title="Pokemon World: JOHTO"></img></div>
+									<div class="set-icon-name">Pokemon World: JOHTO</div></a>
 								</div>
 									</div>
 		
@@ -235,6 +241,18 @@
 			let initial_gradient = true;
 
 			document.addEventListener("DOMContentLoaded", async function () {
+				// Hide Articles if none exist
+				fetch(rootPath + '/all-articles.html', { method: 'HEAD' })
+					.then(response => {
+						if (response.ok) document.getElementById('home-articles-btn').style.display = 'flex';
+					}).catch(() => {});
+
+				// Hide Decks if none exist
+				fetch(rootPath + '/decks.html', { method: 'HEAD' })
+					.then(response => {
+						if (response.ok) document.getElementById('home-decks-btn').style.display = 'flex';
+					}).catch(() => {});
+
 				try {
 					const response = await fetch(rootPath + '/resources/gradients.json');
 					raw_gradients = await response.json();
@@ -261,11 +279,27 @@
 				card_list_arrayified = card_list.cards;
 
 				let all_tags = new Set();
+				let tags_by_category = {};
 				card_list_arrayified.forEach(card => {
+					if (card.card_name) {
+						card.card_name = card.card_name.replace(/[\r\n]+/g, '').trim();
+					}
+					if (card.card_name2) {
+						card.card_name2 = card.card_name2.replace(/[\r\n]+/g, '').trim();
+					}
 					if (card.notes) {
-						const tagMatches = card.notes.matchAll(/!tag(?:<\w+>)?\s+([^\s\n\b]+)/g);
+						const tagMatches = card.notes.matchAll(/!tag(?:<(\w+)>)?[ \t]+([^\r\n]+)/g);
 						for (const match of tagMatches) {
-							all_tags.add(match[1]);
+							const tagVal = match[2].trim().toLowerCase();
+							if (!tagVal) continue;
+							all_tags.add(tagVal);
+							if (match[1]) {
+								const category = match[1].toLowerCase();
+								if (!tags_by_category[category]) {
+									tags_by_category[category] = new Set();
+								}
+								tags_by_category[category].add(tagVal);
+							}
 						}
 					}
 				});
@@ -273,20 +307,20 @@
 				const searchInput = document.getElementById("search");
 				const tagDropdown = document.getElementById("tag-dropdown");
 
-				// Create a mirror element for position calculation
-				const mirror = document.createElement("div");
-				Object.assign(mirror.style, {
-					position: "absolute",
-					visibility: "hidden",
-					whiteSpace: "pre",
-					font: getComputedStyle(searchInput).font,
-					padding: "0", // No padding for pure text measurement
-					border: "none",
-					boxSizing: "content-box"
-				});
-				document.body.appendChild(mirror);
-
 				if (searchInput && tagDropdown) {
+					// Create a mirror element for position calculation
+					const mirror = document.createElement("div");
+					Object.assign(mirror.style, {
+						position: "absolute",
+						visibility: "hidden",
+						whiteSpace: "pre",
+						font: getComputedStyle(searchInput).font,
+						padding: "0", // No padding for pure text measurement
+						border: "none",
+						boxSizing: "content-box"
+					});
+					document.body.appendChild(mirror);
+
 					tagDropdown.style.width = "auto";
 					tagDropdown.style.minWidth = "75px";
 					tagDropdown.style.maxWidth = "300px";
@@ -296,16 +330,21 @@
 					const updateDropdown = function() {
 						const value = searchInput.value;
 						const cursorPosition = searchInput.selectionStart;
-						
-						// Find the tag: prefix immediately preceding the cursor
-						const lastTagIndex = value.substring(0, cursorPosition).lastIndexOf("tag:");
-						
-						if (lastTagIndex !== -1) {
-							const queryStart = lastTagIndex + 4;
-							const query = value.substring(queryStart, cursorPosition);
-							
-							if (!query.includes(" ")) {
-								const filteredTags = Array.from(all_tags).filter(tag => tag.toLowerCase().startsWith(query.toLowerCase())).sort();
+						const beforeCursor = value.substring(0, cursorPosition);
+
+						// Match tag: or <category>: prefix immediately preceding the cursor
+						const prefixMatch = beforeCursor.match(/(?:^|[\s(])-?(\w+)[:=!]("[^"]*$|[^\s"()]*$)/);
+
+						if (prefixMatch) {
+							const category = prefixMatch[1].toLowerCase();
+							const rawQuery = prefixMatch[2];
+							const tagPool = category === "tag" ? all_tags : tags_by_category[category];
+
+							if (tagPool && tagPool.size > 0) {
+								const queryStart = cursorPosition - rawQuery.length;
+								const query = rawQuery.startsWith('"') ? rawQuery.substring(1) : rawQuery;
+								const filteredTags = Array.from(tagPool).filter(tag => tag.startsWith(query.toLowerCase())).sort();
+
 								if (filteredTags.length > 0) {
 									tagDropdown.innerHTML = "";
 									filteredTags.forEach(tag => {
@@ -317,18 +356,19 @@
 										div.onmouseover = () => div.style.background = "#f0f0f0";
 										div.onmouseout = () => div.style.background = "white";
 										div.onclick = () => {
-											const newValue = value.substring(0, queryStart) + tag + " " + value.substring(cursorPosition);
+											const formattedTag = /[ "\(\)\/“”]/.test(tag) ? '"' + tag + '"' : tag;
+											const newValue = value.substring(0, queryStart) + formattedTag + " " + value.substring(cursorPosition);
 											searchInput.value = newValue;
 											tagDropdown.style.display = "none";
 											searchInput.focus();
-											const newCursorPos = queryStart + tag.length + 1;
+											const newCursorPos = queryStart + formattedTag.length + 1;
 											searchInput.setSelectionRange(newCursorPos, newCursorPos);
 										};
 										tagDropdown.appendChild(div);
 									});
 
 									// Calculate position
-									mirror.textContent = value.substring(0, lastTagIndex + 4);
+									mirror.textContent = value.substring(0, queryStart);
 									const textWidth = mirror.getBoundingClientRect().width;
 									const inputPaddingLeft = parseFloat(getComputedStyle(searchInput).paddingLeft) || 0;
 									
@@ -492,6 +532,14 @@
 
 			function goToSets() {
 				window.location = (rootPath + "/all-sets");
+			}
+
+			function goToArticles() {
+				window.location = (rootPath + "/all-articles");
+			}
+
+			function goToDecks() {
+				window.location = (rootPath + "/decks");
 			}
 
 			function goToDeckbuilder() {

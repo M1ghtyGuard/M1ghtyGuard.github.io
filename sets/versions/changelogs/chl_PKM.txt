@@ -1,4 +1,1193 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Blastoise added.
+Gym Leader Brock added.
+Boulder Badge added.
+Gym Leader Misty added.
+Cascade Badge added.
+Gym Leader Lt. Surge added.
+Thunder Badge added.
+Gym Leader Erika added.
+Rainbow Badge added.
+Gym Leader Koga added.
+Soul Badge added.
+Gym Leader Sabrina added.
+Marsh Badge added.
+Gym Leader Blaine added.
+Volcano Badge added.
+Gym Leader Giovanni added.
+Earth Badge added.
+Elite Four Lorelei added.
+Elite Four Bruno added.
+Elite Four Agatha added.
+Elite Four Lance added.
+Pokémon Trainer Red added.
+Pokémon Master Red added.
+Pokémon Trainer Blue added.
+Champion Blue added.
+Pokémon Trainer Green added.
+Professor Oak added.
+Team Rocket Jessie & James added.
+
+
+Blastoise removed.
+Sitrus Berry removed.
+Berry removed.
+Haban Berry removed.
+
+Bulbasaur
+rules_text: [i]Leech Seed [/i]— Whenever Bulbasaur enters or becomes evolved, put a seed counter on up to one target creature an opponent controls.
+Whenever a creature with one or more seed counter dies, its controller loses 1 life and you gain 1 life. => [i]Overgrow[/i] — Whenever you cast a green spell, put a seed counter on up to one target creature an opponent controls.
+Whenever a creature with one or more seed counter dies, its controller loses 1 life and you gain 1 life.
+
+Ivysaur
+rules_text: Evolution Bulbasaur {B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Bulbasaur you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Reach
+Whenever Ivysaur becomes evolved or attacks, you may put a Seed counter on up to two target creatures.
+[i]Poison Powder[/i] — At the beginning of your end step, each opponent loses 1 life for each creature they control with a seed counter on it. => Evolution Bulbasaur {B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Bulbasaur in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Reach
+Whenever Ivysaur becomes evolved or attacks, you may put a Seed counter on up to two target creatures.
+Whenever one or more creatures with seed counters on them die, draw a card.
+
+Venusaur
+rules_text: Evolution Ivysaur {2}{B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Ivysaur you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample 
+If one or more seed counters would be placed on a creature an opponent controls, that many plus one seed counters are placed on it instead.
+[i]Solar Beam[/i] — {3}{G}, {T}: Venusaur deals damage equal to its power to target creature you don't control. Then if it is sunny, untap Venusaur. => Evolution Ivysaur {2}{B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Ivysaur in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+If one or more seed counters would be placed on a creature an opponent controls, that many plus one seed counters are placed on it instead.
+{3}{G}, {T}: Venusaur deals damage to target player equal to the number of seed counters among permanents they control. Then if it is sunny, untap Venusaur.
+
+Mega Venusaur
+rules_text: Mega Evolution Venusaur {3}{B}{G} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Venusaur you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever Mega Venusaur becomes evolved, put a seed counter on each creature your opponents control and a +1/+1 counter on each creature you control.
+[i]Thick Fat [/i]— If a red source or a snow source would deal damage to Mega Venusaur, prevent half that damage, rounded down. => Mega Evolution Venusaur {3}{B}{G} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Venusaur in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Thick Fat [i](Prevent all noncombat damage that would be dealt to this creature.)[/i]
+Whenever Mega Venusaur becomes evolved, put a seed counter on each creature your opponents control and a +1/+1 counter on each creature you control.
+
+Gigantamax Venusaur
+cost: {6}{B}{B}{G}{G} => {8}{B}{B}{G}{G}
+rules_text: Gigantamax Venusaur {4}{B}{G} [i](If you cast this spell for it's Gigantamax cost, put it over target Venusaur you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Trample
+[i]G-Max Vine Lash [/i]— When Gigantamax Venusaur becomes evolved, destroy target permanent and return up to one target creature card and up to one target land card from your graveyard to the battlefield.
+Whenever a creature an opponent controls dies, you may put a seed counter on up to one target creature you don't control. => Gigantamax Venusaur {4}{B}{G} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Venusaur in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Trample, Reach
+When Gigantamax Venusaur is cast for it's Gigantamax cost or attacks, put a seed counter on each nonland permanent your opponents control.
+[i]G-Max Vine Lash [/i]— At the beginning of each opponent's end step, Gigantamax Venusaur deals damage to that player equal to the number of permanents they control with seed counters on them.
+
+Charmander
+rules_text: [i]Gather Fire[/i] — At the beginning of your precombat main phase, add {R} plus an additional {R} for each card under Charmander. 
+Whenever Charmander attacks, it deals damage equal to half its power rounded down to target creature you don't control. => [i]Blaze[/i] — Whenever you cast a red spell, add {R} plus an additional {R} for each card under Charmander.
+
+Charmeleon
+rules_text: Evolution Charmander {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Charmander you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+Whenever Charmeleon enters or becomes evolved, add {R}{R}. 
+[i]Solar Power [/i]— As long as it is sunny, red spells you cast cost {1} less to cast and red creatures you control have +1/+. => Evolution Charmander {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Charmander in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+Red Pokémon spells you cast cost {1} less to cast.
+Whenever Charmeleon becomes evolved or attacks, exile the top card of your library. You may play it until the end of your next turn.
+
+Charizard
+rules_text: Evolution Charmeleon {2}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Charmeleon you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+If a red creature you control would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 1 instead.
+[i]Flamethrower [/i]— Whenever you spend mana produced by a pokémon to cast a red spell, Charizard deals 3 damage to any target. => Evolution Charmeleon {2}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Charmeleon in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+If a red creature you control would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 1 instead.
+Whenever you spend mana produced by a pokémon to cast a red spell, Charizard deals 3 damage to any target.
+
+Mega Charizard X
+rules_text: Mega Evolution Charizard {3}{R}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Charizard you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, double strike
+[i]Inferno X[/i] — When Mega Charizard X becomes evolved, pokémon you control gain double strike and trample until the end of the turn. 
+Damage that would be dealt by Mega Charizard X can't be prevented. => Mega Evolution Charizard {3}{R}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Charizard in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, double strike
+When Mega Charizard X becomes evolved, other pokémon you control gain double strike and trample until the end of the turn. 
+Tough Claws — Whenever Mega Charizard X deals combat damage, put a +1/+1 counter on Mega Charizard X.
+pt: 8/7 => 7/7
+
+Mega Charizard Y
+rules_text: Mega Evolution Charizard {3}{R}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Charizard you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+Whenever a pokémon you control produces one or more mana, it produces that much plus an additional {R}.
+At the beginning of your precombat main phase, if it's sunny, add {R} for each red creature you control.
+[i]Drought[/i] — When Mega Charizard Y becomes evolved, it becomes sunny. => Mega Evolution Charizard {3}{R}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Charizard in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Drought [/i]— When Mega Charizard Y becomes evolved, it becomes sunny.
+Whenever a pokémon you control produces one or more mana, it produces that much plus an additional {R}.
+Whenever you cast a red spell, if it is sunny, Mega Charizard Y deals 2 damage to each opponent.
+pt: 7/8 => 7/7
+
+Gigantamax Charizard
+cost: {6}{R}{R}{R}{R} => {9}{R}{R}{R}
+rules_text: Gigantamax Charizard {4}{R}{R} [i](If you cast this spell for it's Gigantamax cost, put it over target Charizard you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Flying, trample
+Whenever a creature an opponent controls is dealt excess damage, Gigantamax Charizard deals that much damage to that creature's controller. cost 
+[i]G-Max Wildfire[/i] — Whenever Gigantamax Charizard becomes evolved or attacks, it deals 3 damage to each opponent and each creature they control. cost => Gigantamax Charizard {4}{R}{R} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Charizard in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Flying, trample
+[i]G-Max Wildfire[/i] — At the beginning of each opponent's end step, Gigantamax Charizard deals damage to that player equal to the number of red permanents you control.
+When Gigantamax Charizard enters the battlefield or attacks, it becomes sunny.If it is already sunny, put a +1/+1 counter on each red creature you control.
+
+Squirtle
+rules_text: Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Withdraw [/i]— Whenever Squirtle enters or becomes evolved, you may return another target creature you control to its owner's hand. If you do, draw a card. => Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i][i]Torrent[/i] [/i]— Whenever you cast a blue spell, draw a card, then discard a card.
+
+Wartortle
+rules_text: Evolution Squirtle {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Squirtle you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flash
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Whenever Wartortle enters or becomes evolved, target creature you control gains hexproof until end of turn.
+[i]Rain Dance[/i] — Whenever you return one or more creatures you control to your hand, it starts to rain. => Evolution Squirtle {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Squirtle in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flash
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Whenever Wartortle enters or becomes evolved, target creature you control gains hexproof until end of turn. Draw a card.
+Whenever you draw your second card each turn, put a +1/+1 counter on Wartortle.
+
+Mega Blastoise
+rules_text: Mega Evolution Blastoise {3}{U}{U} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Blastoise you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Mega Launcher [/i]— Whenever you activate or trigger an ability of a blue creature you control, copy that ability. You may choose new targets for the copy.
+When Mega Blastoise becomes evolved, you may return up to one target nonland permanent to its owner's hand. => Mega Evolution Blastoise {3}{U}{U} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Blastoise in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Mega Launcher [/i]— Whenever you activate or trigger an ability of a blue creature you control, copy that ability. You may choose new targets for the copy.
+When Mega Blastoise becomes evolved, you may return up to one target nonland permanent to its owner's hand.
+
+Gigantamax Blastoise
+cost: {6}{U}{U}{U}{U} => {9}{U}{U}{U}
+rules_text: Gigantamax Blastoise {4}{U}{U} [i](If you cast this spell for it's Gigantamax cost, put it over target Blastoise you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Surf, Trample [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]G-Max Cannonade[/i] — Whenever Gigantamax Blastoise becomes evolved, return all non-Gigantamax nonland permanents your opponents control to their owners hands.
+Whenever a creature is returned to its owners hand, untap target land you control. => Gigantamax Blastoise {4}{U}{U} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Blastoise in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Surf, Trample [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]G-Max Cannonade[/i] — Whenever Gigantamax Blastoise becomes evolved, return all non-Gigantamax nonland permanents your opponents control to their owners hands.
+Whenever a creature is returned to its owners hand, untap target land you control.
+
+Metapod
+rules_text: Evolution Caterpie {G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Caterpie you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Harden [/i]— {0}:Prevent the next 2 damage that would be dealt to Metapod. Activate this ability only once each turn. => Evolution Caterpie {G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Caterpie in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Harden [/i]— {0}:Prevent the next 2 damage that would be dealt to Metapod. Activate this ability only once each turn.
+
+Butterfree
+rules_text: Evolution Metapod {G}{G}. [i](If you cast this spell for it's Evolution cost, put it over target creature named Metapod you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+When Butterfree becomes evolved, you may put up to two cards from under it into their owner's graveyards. Draw a card for each card put into a graveyard this way.
+[i]Stun Spore — [/i]Whenever Butterfree attacks, you may put a stun counter on up to one target creature defending player controls. => Evolution Metapod {G}{G}. [i](If you cast this spell for it's Evolution cost, put it over target creature with Metapod in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+When Butterfree becomes evolved, you may put up to two cards from under it into their owner's graveyards. Draw a card for each card put into a graveyard this way.
+[i]Stun Spore — [/i]Whenever Butterfree attacks, you may put a stun counter on up to one target creature defending player controls.
+
+Gigantamax Butterfree
+rules_text: Gigantamax Butterfree {5}{G}{G} [i](If you cast this spell for it's Gigantamax cost, put it over target Butterfree you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Flying, Ward {3}[i]
+G-Max Befuddle[/i] — When Gigantamax Butterfree becomes evolved, tap all creatures your opponents control, then put a stun counter on each of those creatures.
+Whenever an insect you control deals combat damage to a player, draw a card. => Gigantamax Butterfree {5}{G}{G} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Butterfree in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Flying, Ward {3}[i]
+G-Max Befuddle[/i] — When Gigantamax Butterfree becomes evolved, tap all creatures your opponents control, then put a stun counter on each of those creatures.
+Whenever an insect you control deals combat damage to a player, draw a card.
+
+Kakuna
+rules_text: Evolution Weedle {BG} [i](If you cast this spell for it's Evolution cost, put it over target creature named Weedle you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Harden[/i] — {0}:Prevent the next 2 damage that would be dealt to Kakuna. Activate this ability only once each turn. => Evolution Weedle {BG} [i](If you cast this spell for it's Evolution cost, put it over target creature with Weedle in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Harden[/i] — {0}:Prevent the next 2 damage that would be dealt to Kakuna. Activate this ability only once each turn.
+
+Beedrill
+rules_text: Evolution Kakuna {B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Kakuna you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+First strike
+When Beedrill becomes evolved, you may pay {1}{BG}, If you do put up to 2 cards from under Beedrill onto the battlefield.
+[i]Swarm[/i] — Whenever Beedrill attacks, other attacking insect pokémon you control gain +1/+1 until the end of turn. => Evolution Kakuna {B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Kakuna in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+First strike
+When Beedrill becomes evolved, you may pay {1}{BG}, If you do put up to 2 cards from under Beedrill onto the battlefield.
+[i]Swarm[/i] — Whenever Beedrill attacks, other attacking insect pokémon you control gain +1/+1 until the end of turn.
+
+Mega Beedrill
+rules_text: Mega Evolution Beedrill {3}{B}{G} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Beedrill you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Double strike
+[i]Hazard Stinger [/i]— Whenever Mega Beedrill deals combat damage to a player, if it was cast for it's mega evolution cost, that player loses half their life, rounded up. => Mega Evolution Beedrill {3}{B}{G} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Beedrill in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Double strike
+[i]Hazard Stinger [/i]— Whenever Mega Beedrill deals combat damage to a player, if it was cast for it's mega evolution cost, that player loses half their life, rounded up.
+
+Pidgeotto
+rules_text: Evolution Pidgey {W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Pidgey you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, Vigilance
+[i]Whirlwind [/i]— Whenever Pidgeotto attacks, you may tap target creature with toughness 2 or less. It can't attack during its controllers next turn. => Evolution Pidgey {W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Pidgey in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, Vigilance
+[i]Whirlwind [/i]— Whenever Pidgeotto attacks, you may tap target creature with toughness 2 or less. It can't attack during its controllers next turn.
+
+Pidgeot
+rules_text: Evolution Pidgeotto {2}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Pidgeotto you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, first strike
+[i]Feather Dance [/i]— Whenever Pidgeot attacks, other attacking creatures you control with flying get +1/+1 until end of turn. Then if you attacked with three or more creatures this turn, draw a card. => Evolution Pidgeotto {2}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Pidgeotto in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, first strike
+[i]Feather Dance [/i]— Whenever Pidgeot attacks, other attacking creatures you control with flying get +1/+1 until end of turn. Then if you attacked with three or more creatures this turn, draw a card.
+
+Mega Pidgeot
+rules_text: Mega Evolution Pidgeot {3}{W}{W} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Pidgeot you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, first strike
+[i]Hurricane [/i]— When Mega Pidgeot becomes evolved, other creatures you control gain +1/+1 and flying until end of turn. Creatures can't attack you or planeswalkers you control unless their controller pays {1} for each of those creatures, until the start of your next turn. => Mega Evolution Pidgeot {3}{W}{W} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Pidgeot in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, first strike
+[i]Hurricane [/i]— When Mega Pidgeot becomes evolved, other creatures you control gain +1/+1 and flying until end of turn. Creatures can't attack you or planeswalkers you control unless their controller pays {1} for each of those creatures, until the start of your next turn.
+
+Rattata
+rules_text: When Rattata enters or becomes evolved, put a +1/+1 counter on another target creature you control.
+[i]Bite [/i]— Whenever Rattata attacks, it gets +X/+0 where X is equal to the number of other creatures you control. => [i]Run Away[/i] — Whenever a creature enters the battlefield under an opponent's control, you may pay {W}. If you do, put a +1/+1 counter on target creature you control. This ability triggers once per turn.
+
+Raticate
+rules_text: Evolution Rattata {W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Rattata you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+First strike
+When Raticate enters or becomes evolved, create a Rattata token.
+[i]Super Fang [/i]— Whenever Raticate deals combat damage to a player, that player loses life equal to the number of creatures you control. => Evolution Rattata {W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Rattata in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+First strike
+[i]Super Fang [/i]— Whenever Raticate deals combat damage to a player, that player loses life equal to the number of creatures you control.
+
+Alolan Raticate
+rules_text: Evolution Alolan Rattata {W}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Alolan Rattata you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+[i]Hustle[/i] — Whenever Alolan Raticate enters or becomes evolved, create two food tokens.
+Whenever Alolan Raticate attacks, you may sacrifice a food. If you do, target opponent loses life equal to the number of creatures you control. => Evolution Alolan Rattata {W}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Alolan Rattata in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+[i]Hustle[/i] — Whenever Alolan Raticate enters or becomes evolved, create two food tokens.
+Whenever Alolan Raticate attacks, you may sacrifice a food. If you do, target opponent loses life equal to the number of creatures you control.
+
+Fearow
+rules_text: Evolution Spearow {2}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Spearow you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, vigilance
+[i]Drill Peck[/i] — Whenever Fearow attacks, you may pay {1}{W}, if you do Fearow gains first strike until end of turn.
+Whenever you attack with three or more birds, create a Spearow creature token. => Evolution Spearow {2}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Spearow in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, vigilance
+[i]Drill Peck[/i] — Whenever Fearow attacks, you may pay {1}{W}, if you do Fearow gains first strike until end of turn.
+Whenever you attack with three or more birds, create a Spearow creature token.
+
+Arbok
+rules_text: Evolution Ekans {1}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Ekans you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Intimidate, Menace
+[i]Poison Fang[/i] — Whenever Arbok attacks, you may put a -1/-1 counter on up to one target creature.
+Whenever a creature an opponent controls with a -1/-1 counter on it dies, its controller loses 2 life. => Evolution Ekans {1}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Ekans in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Intimidate, Menace
+[i]Poison Fang[/i] — Whenever Arbok attacks, you may put a -1/-1 counter on up to one target creature.
+Whenever a creature an opponent controls with a -1/-1 counter on it dies, its controller loses 2 life.
+
+Gigantamax Pikachu
+rules_text: Gigantamax Pikachu {4}{R}{R} [i](If you cast this spell for it's Gigantamax cost, put it over target Pikachu you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Trample[i]
+G-Max Volt Crash[/i] — When Gigantamax Pikachu becomes evolved, it deals X damage to each opponent and each creature they control where X is equal to the number of charge counters on Gigantamax Pikachu.
+Whenever a charge counter would be placed on a creature you control, put that many +2 counters on it instead. => Gigantamax Pikachu {4}{R}{R} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Pikachu in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Trample[i]
+G-Max Volt Crash[/i] — When Gigantamax Pikachu becomes evolved, it deals X damage to each opponent and each creature they control where X is equal to the number of charge counters on Gigantamax Pikachu.
+Whenever a charge counter would be placed on a creature you control, put that many +2 counters on it instead.
+
+Raichu
+rules_text: Evolution Pikachu {2}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Pikachu you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample, haste
+[i]Energize[/i] —Whenever a creature you control with a charge counter deals combat damage to a player, put a charge counter on Raichu.
+[i]Thunderbolt[/i] — Remove all charge counters from Raichu: It deals damage to any target equal to the number of counters removed this way. => Evolution Pikachu {2}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Pikachu in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample, haste
+[i]Energize[/i] —Whenever a creature you control with a charge counter deals combat damage to a player, put a charge counter on Raichu.
+[i]Thunderbolt[/i] — Remove all charge counters from Raichu: It deals damage to any target equal to the number of counters removed this way.
+
+Alolan Raichu
+rules_text: Evolution Pikachu {1}{U}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Pikachu you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf, haste [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Surge Surfer [/i]—Whenever you cast a noncreature spell, put a charge counter on Alolan Raichu.
+[i]Electric Surfer[/i] — Whenever Alolan Raichu attacks, you may remove three charge counters from it, if you do it deals 3 damage to any target. Scry 2, then draw a card. => Evolution Pikachu {1}{U}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Pikachu in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf, haste [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Surge Surfer [/i]—Whenever you cast a noncreature spell, put a charge counter on Alolan Raichu.
+[i]Electric Surfer[/i] — Whenever Alolan Raichu attacks, you may remove three charge counters from it, if you do it deals 3 damage to any target. Scry 2, then draw a card.
+
+Mega Raichu X
+rules_text: Mega Evolution Raichu {3}{R}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Raichu you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+When Mega Raichu X becomes evolved, put three charge counters on it. 
+Whenever Mega Raichu X attacks, put a charge counter on each creature you control. Creatures you control with charge counters gain +1/+1 and first strike until end of turn. => Mega Evolution Raichu {3}{R}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Raichu in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+When Mega Raichu X becomes evolved, put three charge counters on it. 
+Whenever Mega Raichu X attacks, put a charge counter on each creature you control. Creatures you control with charge counters gain +1/+1 and first strike until end of turn.
+
+Mega Raichu Y
+rules_text: Mega Evolution Raichu {3}{R}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Raichu you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+When Mega Raichu Y becomes evolved, put four charge counters on it.
+At the beginning of combat on your turn, you may remove any number of charge counters from Mega Raichu Y. When you do, Mega Raichu Y deals that much damage divided as you choose among any number of targets. If three or more charge counters were removed this way, Mega Raichu Y gains double strike until end of turn. => Mega Evolution Raichu {3}{R}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Raichu in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+When Mega Raichu Y becomes evolved, put four charge counters on it.
+At the beginning of combat on your turn, you may remove any number of charge counters from Mega Raichu Y. When you do, Mega Raichu Y deals that much damage divided as you choose among any number of targets. If three or more charge counters were removed this way, Mega Raichu Y gains double strike until end of turn.
+
+Sandshrew
+cost: {1}{G} => {1}{W}
+rules_text: Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+When Sandshrew enters, a sandstorm rages.
+[i]Sand Attack[/i] — Whenever Sandshrew attacks or evolves, you may untap target land. If the land is a desert or a sandstorm rages, scry 1. => Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+When Sandshrew enters, a sandstorm rages.
+[i]Sand Attack[/i] — Whenever Sandshrew attacks or evolves, you may tap up to one target creature. If you control a desert or a sandstorm rages, scry 1.
+
+Sandslash
+cost: {3}{G}{G} => {3}{W}{W}
+rules_text: Evolution Sandshrew {1}{G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Sandshrew you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Dig, vigilance [i](At the beginning of your end step, if this creature has attacked this turn, it phases out. Attacking doesn't cause this creature to tap.)[/i]
+Whenever Sandslash enters or becomes evolved, if a sandstorm rages, search your library for a basic land card or a desert card, put it onto the battlefield tapped, then shuffle.
+[i]Slash[/i] — As long as Sandslash is attacking, it assigns combat damage equal to its toughness rather than its power. => Evolution Sandshrew {W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Sandshrew in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Dig, vigilance [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+Sandslash has ward {2} as long as a sandstorm rages.
+[i]Slash[/i] — As long as Sandslash is attacking, it assigns combat damage equal to its toughness rather than its power.
+
+Alolan Sandslash
+rules_text: Evolution Alolan Sandshrew {1}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Alolan Sandshrew you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Ward {2}
+[i]Snow Cloak [/i] — At the beginning of combat on your turn, if it is snowing, draw a card.
+When Alolan Sandslash enters or becomes evolved, if it is snowing, tap up to two target creatures. => Evolution Alolan Sandshrew {1}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Alolan Sandshrew in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Ward {2}
+[i]Snow Cloak [/i] — At the beginning of combat on your turn, if it is snowing, draw a card.
+When Alolan Sandslash enters or becomes evolved, if it is snowing, tap up to two target creatures.
+
+Nidoqueen
+cost: {3}{B}{B}{G} => {3}{W}{B}{B}
+rules_text: Evolution Nidorina {3}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Nidorina you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance
+[i]Queen's Call[/i] — When Nidoqueen enters or becomes evolved, you may return target pokémon rabbit from your graveyard to your hand.
+Whenever a pokémon rabbit enters the battlefield under your control, put a -1/-1 counter on up to one target creature. => Evolution Nidorina {W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Nidorina in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance
+[i]Queen's Call[/i] — When Nidoqueen enters or becomes evolved, you may return target rabbit from your graveyard to the battlefield.
+Whenever a pokémon rabbit enters the battlefield under your control, put a -1/-1 counter on up to one target creature.
+
+Nidoking
+cost: {3}{B}{B}{G} => {3}{W}{B}{B}
+rules_text: Evolution Nidorino {3}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Nidorino you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample
+Whenever Nidoking becomes evolved, or attacks, distribute two –1/–1 counters among up to two target creatures.
+[i]King's Decree[/i] — At the beginning of combat on your turn, other pokémon rabbits you control get +1/+1 until end of turn for each card under Nidoking. => Evolution Nidorino {W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Nidorino in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample
+Whenever Nidoking becomes evolved, or attacks, distribute two –1/–1 counters among up to two target creatures.
+[i]King's Decree[/i] — At the beginning of combat on your turn, put a +1/+1 counter on each other Rabbit you control.
+
+Clefairy
+rules_text: Whenever a non-token creature enters the battlefield under your control, you gain 1 life.
+Metronome — Whenever gain life, you may pay {2}. When you do, choose one —
+• Create a Clefairy creature token.
+• Tap target creature.
+• Return target pokémon card from your graveyard to your hand. => Whenever a non-token creature enters the battlefield under your control, you gain 1 life.
+[i]Metronome[/i] — Whenever gain life, you may pay {2}. When you do, choose one —
+• Create a Clefairy creature token.
+• Tap target creature.
+• Return target pokémon card from your graveyard to your hand.
+
+Clefable
+rules_text: Evolution Clefairy {W}{W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Clefairy you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Magic Guard[/i] — Fairy creatures you control have ward {1}
+Whenever Clefable enters or evolves, put a +1/+1 counter on each other creature you control. => Evolution Clefairy {W}{W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Clefairy in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Magic Guard[/i] — Fairy creatures you control have ward {1}
+Whenever Clefable enters or evolves, put a +1/+1 counter on each other creature you control.
+
+Mega Clefable
+rules_text: Mega Evolution Clefable {3}{W}{W} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Clefable you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Levitation [/i]— If Mega Clefable was cast for it's mega evolution cost, put a flying counter on each other creature you control.
+Whenever Mega Clefable attacks, you gain life equal to the number of creatures you control. => Mega Evolution Clefable {3}{W}{W} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Clefable in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Levitation [/i]— If Mega Clefable was cast for it's mega evolution cost, put a flying counter on each other creature you control.
+Whenever Mega Clefable attacks, you gain life equal to the number of creatures you control.
+
+Ninetales
+rules_text: Evolution Vulpix {R}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Vulpix you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+At the beginning of your upkeep, add {R}{R}. Then if there is a card under Nintails, exile the top card of your library, you may play cards exiled this way until the end of your next turn.
+[i]Lure [/i]— Whenever Ninetales attacks, goad target creature you don't control. [i](Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)[/i] => Evolution Vulpix {R}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Vulpix in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+At the beginning of your upkeep, add {R}{R}. Then if there is a card under Nintails, exile the top card of your library, you may play cards exiled this way until the end of your next turn.
+[i]Lure [/i]— Whenever Ninetales attacks, goad target creature you don't control. [i](Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)[/i]
+
+Alolan Ninetales
+rules_text: Evolution Alolan Vulpix {U}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Alolan Vulpix you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance, Ward {1}
+[i]Ice Barrier [/i]— Whenever Alolan Ninetales enters or evolves, put a shield counter on each other creature you control.
+Whenever Alolan Ninetales attacks, snow creatures you control gain lifelink until end of turn. => Evolution Alolan Vulpix {U}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Alolan Vulpix in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance, Ward {1}
+[i]Ice Barrier [/i]— Whenever Alolan Ninetales enters or evolves, put a shield counter on each other creature you control.
+Whenever Alolan Ninetales attacks, snow creatures you control gain lifelink until end of turn.
+
+Wigglytuff
+rules_text: Evolution Jigglypuff {W}{W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Jigglypuff you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Absorb 2[i] [i](If a source would deal damage to this creature, prevent 2 of that damage.)[/i]
+Sleepy Song[/i] — Whenever Wigglytuff becomes evolved, tap all creatures you don't control and put a stun counter on them. => Evolution Jigglypuff {W}{W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Jigglypuff in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Absorb 2[i] [i](If a source would deal damage to this creature, prevent 2 of that damage.)[/i]
+Sleepy Song[/i] — Whenever Wigglytuff becomes evolved, tap all creatures you don't control and put a stun counter on them.
+
+Golbat
+rules_text: Evolution Zubat {2}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Zubat you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Night Ambush[/i] — Whenever an opponent loses life, bats you control gain +1/+1 and menace until end of turn. This ability triggers only once each turn.
+When Golbat dies, you may pay {B}{B}, if you do return all creature cards that were under Golbat to the battlefield. => Evolution Zubat {2}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Zubat in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Night Ambush[/i] — Whenever an opponent loses life, bats you control gain +1/+1 and menace until end of turn. This ability triggers only once each turn.
+When Golbat dies, you may pay {B}{B}, if you do return all creature cards that were under Golbat to the battlefield.
+
+Gloom
+rules_text: Evolution Oddish {B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Oddish you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Foul Nectar[/i] — Whenever Gloom becomes evolved or attacks, choose one, if it is sunny, choose both instead -
+• Put a +1/+1 counter on another target plant you control.
+• Put a seed counter on target creature you don't control. That creature can't block this turn. => Evolution Oddish {BG} [i](If you cast this spell for it's Evolution cost, put it over target creature with Oddish in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Foul Nectar[/i] — Whenever Gloom becomes evolved or attacks, choose one, if it is sunny, choose both instead -
+• Put a +1/+1 counter on another target plant you control.
+• Put a seed counter on target creature you don't control. That creature can't block this turn.
+
+Vileplume
+rules_text: Evolution Gloom {2}{B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Gloom you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Pollen Scatter[/i] — Whenever Vileplume becomes evolved, put a seed counter on each creature target opponent controls.
+At the beginning of your end step, you may remove X seed counters from among permanents your opponents control. Put target plant with mana value X or less from your graveyard onto the battlefield under your control with a +1/+1 counter on it. => Evolution Gloom {1}{B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Gloom in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Pollen Scatter[/i] — Whenever Vileplume becomes evolved, put a seed counter on each creature target opponent controls.
+At the beginning of your end step, you may remove X seed counters from among permanents your opponents control. Put target plant with mana value X or less from your graveyard onto the battlefield under your control with a +1/+1 counter on it.
+
+Parasect
+rules_text: Evolution Paras {1}{G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Paras you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Effect Spore[/i] — At the beginning of your upkeep, put a spore counter on each green creature you control. You gain life equal to the number of counters placed this way.
+Remove X spore counters from among creatures you control: Return target creature from your graveyard with mana value X to your hand. Creatures you removed counters from this way get +1/+1 until end of turn. => Evolution Paras {1}{G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Paras in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Effect Spore[/i] — At the beginning of your upkeep, put a spore counter on each green creature you control. You gain life equal to the number of counters placed this way.
+Remove X spore counters from among creatures you control: Return target creature from your graveyard with mana value X to your hand. Creatures you removed counters from this way get +1/+1 until end of turn.
+
+Venomoth
+rules_text: Evolution Venonat {B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Venonat you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Venom Powder — [/i]Whenever Venomoth becomes evolved or attacks, you may put a -1/-1 counter on each of up to two target creatures.
+Whenever a creature an opponent controls with a -1/-1 counter on it dies, that player loses 1 life and you draw a card. => Evolution Venonat {B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Venonat in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Venom Powder — [/i]Whenever Venomoth becomes evolved or attacks, you may put a -1/-1 counter on each of up to two target creatures.
+Whenever a creature an opponent controls with a -1/-1 counter on it dies, that player loses 1 life and you draw a card.
+
+Diglett
+cost: {1}{G} => {1}{W}
+rules_text: Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+When a desert enters under your control, a sandstorm rages.
+Whenever a sandstorm rages, draw a card.
+[i]Dig Under — [/i]Whenever Diglett attacks, you may put a land from your hand onto the battlefield tapped. If you don't, put a +1/+1 counter on Diglett. => Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+Whenever a desert enters under your control, a sandstorm rages.
+[i]Dig Under — [/i]When Diglett deals combat damage to a player who controls more lands than you, you may search your library for a Plains or desert card, put it onto the battlefield tapped, then shuffle.
+
+Alolan Diglett
+cost: {1}{G} => {1}{W}
+rules_text: Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+When Alolan Diglett enters, a sandstorm rages.
+[i]Iron Head — [/i]At the beginning of your end step, if Alolan Diglett attacked this turn, mill three cards. You may put a land card from among them into your hand. If you don't, put a +1/+1 counter on Alolan Diglett.
+Alolan Diglett has ward {1} as long as a sandstorm rages. => Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+[i]Bulldoze — [/i]Whenever Alolan Diglett enters or phases in, if an opponent controls more lands than you, you may search your library for a Plains or desert card, put it onto the battlefield, then shuffle. If you do, a sandstorm rages.
+
+Dugtrio
+cost: {2}{G}{G}{G} => {2}{W}{W}{W}
+rules_text: Evolution Diglett {1}{G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Diglett you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+As long as a sandstorm rages, prevent all damage dealt to Dugtrio when it fights a creature.
+[i]Magnitude — [/i]Whenever Dugtrio enters or becomes evolved, you may have it deal damage to target creature equal to the number of lands you control.
+Whenever a land enters the battlefield under your control, you may have Dugtrio fight up to one target creature you don't control. => Evolution Diglett {W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Diglett in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+[i]Magnitude — [/i]Whenever Dugtrio enters or becomes evolved, destroy all noncreature, nonland permanents with mana value 3 or less.
+
+Alolan Dugtrio
+cost: {2}{G}{G}{G} => {2}{W}{W}{W}
+rules_text: Evolution Alolan Diglett {1}{G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Alolan Diglett you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance, Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+As long as a sandstorm rages, you may play lands from your graveyard.
+[i]Gold Rush —[/i] {G}{G}{G}: Return target land from your graveyard to the battlefield tapped. Create a treasure token. => Evolution Alolan Diglett {1}{G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Alolan Diglett in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance, Dig [i](At the beginning of your end step, if this creature has attacked this turn, it phases out.)[/i]
+[i]Gold Rush — [/i]{1}{W}: Exile target card from a graveyard. Create a treasure token.
+
+Gigantamax Meowth
+rules_text: Gigantamax Meowth {4}{W}{W} [i](If you cast this spell for it's Gigantamax cost, put it over target Meowth you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Vigilance
+[i]G-Max Gold Rush[/i] — When Gigantamax Meowth becomes evolved, create five Treasure tokens.
+Treasures you control have “{T}, Sacrifice this artifact: Add one mana of any one color. Put a +1/+1 counter on up to one target creature. Gain 3 life.” => Gigantamax Meowth {4}{W}{W} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Meowth in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Vigilance
+[i]G-Max Gold Rush[/i] — When Gigantamax Meowth becomes evolved, create five Treasure tokens.
+Treasures you control have “{T}, Sacrifice this artifact: Add one mana of any one color. Put a +1/+1 counter on up to one target creature. Gain 3 life.”
+
+Persian
+rules_text: Evolution Meowth {1}{W}[i] [i](If you cast this spell for it's Evolution cost, put it over target creature named Meowth you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[/i]When Persian enters or becomes evolved, create two treasure tokens.[i]
+Pounce [/i]— {1}, Sacrifice a Treasure: Persian gets +2/+0 and gains first strike until end of turn. => Evolution Meowth {1}{W}[i] [i](If you cast this spell for it's Evolution cost, put it over target creature with Meowth in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[/i]When Persian enters or becomes evolved, create two treasure tokens.[i]
+Pounce [/i]— {1}, Sacrifice a Treasure: Persian gets +2/+0 and gains first strike until end of turn.
+
+Alolan Persian
+rules_text: Evolution Alolan Meowth {1}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Alolan Meowth you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+Whenever Alolan Persian becomes evolved or deals combat damage to a player, that player discards a card. If the player can't, create two treasure tokens. => Evolution Alolan Meowth {1}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Alolan Meowth in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+Whenever Alolan Persian becomes evolved or deals combat damage to a player, that player discards a card. If the player can't, create two treasure tokens.
+
+Golduck
+rules_text: Evolution Psyduck {3}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Psyduck you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Psyshock[/i]— Whenever a stun counter is placed on Golduck, you may move it to another target creature.
+Whenever Golduck deals combat damage to a player, if it is raining, untap Golduck and draw a card. => Evolution Psyduck {3}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Psyduck in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Psyshock[/i]— Whenever a stun counter is placed on Golduck, you may move it to another target creature.
+Whenever Golduck deals combat damage to a player, if it is raining, untap Golduck and draw a card.
+
+Mankey
+cost: {1}{R} => {1}{G}
+
+Primeape
+cost: {3}{R}{R} => {3}{G}{G}
+rules_text: Evolution Mankey {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Mankey you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+[i]Tantrum [/i]— At the beginning of each end step, if Primeape dealt damage this turn, put a +1/+1 counter on Primeape. Otherwise, remove a +1/+1 counter from Primeape. => Evolution Mankey {G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Mankey in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample
+[i]Tantrum [/i]— At the beginning of each end step, if Primeape dealt damage this turn, put a +1/+1 counter on Primeape. Otherwise, remove a +1/+1 counter from Primeape.
+
+Hisuian Growlithe
+cost: {R}{W} => {1}{R}
+rules_text: Intimidate,vigilance [i](This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)[/i]
+[i]Take Down[/i] — Whenever Hisuian Growlithe and at least one other creature attack, up to one target creature can't block this turn. => Intimidate [i](This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)[/i]
+[i]Take Down[/i] — Whenever Hisuian Growlithe and at least one other creature attack, up to one target creature can't block this turn.
+
+Arcanine
+rules_text: Evolution Growlithe {R}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Growlithe you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Intimidate
+[i]Extreme Speed [/i]— Whenever a creature you control enters or becomes evolved, that creature gets +2/+0 and gains haste until end of turn. => Evolution Growlithe {R}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Growlithe in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Intimidate
+[i]Extreme Speed [/i]— Whenever a creature you control enters or becomes evolved, that creature gets +2/+0 and gains haste until end of turn.
+
+Hisuian Arcanine
+cost: {3}{R}{R}{W} => {3}{R}{R}{R}
+rules_text: Evolution Hisuian Growlithe {R}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Hisuian Growlithe you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Intimidate
+[i]Rock Slide[/i] — Whenever Hisuian Arcanine becomes evolved or attacks, you may have it deal 2 damage to each tapped creature target player controls. => Evolution Hisuian Growlithe {R}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Hisuian Growlithe in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Intimidate
+[i]Rock Slide[/i] — Whenever Hisuian Arcanine becomes evolved or attacks, you may have it deal 2 damage to each tapped creature target player controls.
+
+Poliwhirl
+rules_text: Evolution Poliwag {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Poliwag you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf
+As long as it is raining, you may cast this card as thought it had flash.
+[i]Hypnosis[/i] — Whenever Poliwhirl enters or becomes evolved, tap up to one target creature and put a stun counter on it. => Evolution Poliwag {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Poliwag in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf
+As long as it is raining, you may cast this card as thought it had flash.
+[i]Hypnosis[/i] — Whenever Poliwhirl enters or becomes evolved, tap up to one target creature and put a stun counter on it.
+
+Poliwrath
+cost: {3}{U}{U}{R} => {3}{G}{U}{U}
+rules_text: Evolution Poliwhirl {U}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Poliwhirl you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf
+[i]Dynamic Punch[/i] — Whenever Poliwrath deals combat damage to a player, draw a card and goad up to one target creature that player controls.
+As long as it is raining, other blue creatures you control get +1/+1. => Evolution Poliwhirl {U}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Poliwhirl in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf
+As long as it is raining, other blue creatures you control get +1/+1.
+[i]Dynamic Punch[/i] — You may exert Poliwrath as it attacks. When you do, when Poliwrath deals combat damage to a player or planeswalker this turn, draw that many cards.
+pt: 6/5 => 5/5
+
+Kadabra
+rules_text: Evolution Abra {1}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Abra you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Calm Mind[/i] — Whenever you cast a instant or sorcery spell, scry 1. If this is the second time this ability has resolved this turn, draw a card.
+Whenever Kadabra becomes evolved, draw two cards. => Evolution Abra {1}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Abra in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Calm Mind[/i] — Whenever you cast a instant or sorcery spell, scry 1. If this is the second time this ability has resolved this turn, draw a card.
+Whenever Kadabra becomes evolved, draw two cards.
+
+Alakazam
+rules_text: Evolution Kadabra {1}{U}{U}[i] [i](If you cast this spell for it's Evolution cost, put it over target creature named Kadabra you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Kinesis[/i] — Whenever an opponent casts a noncreature spell, counter it unless they pay {1}, if a spell is not countered this way, draw a card.
+At the beginning of your end step, if Alakazam has one or more cards under it, return target instant or sorcery card from your graveyard to your hand. => Evolution Kadabra {1}{U}{U}[i] [i](If you cast this spell for it's Evolution cost, put it over target creature with Kadabra in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Kinesis[/i] — Whenever an opponent casts a noncreature spell, counter it unless they pay {1}, if a spell is not countered this way, draw a card.
+At the beginning of your end step, if Alakazam has one or more cards under it, return target instant or sorcery card from your graveyard to your hand.
+
+Mega Alakazam
+rules_text: Mega Evolution Alakazam {3}{U}{U} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Alakazam you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+If you would draw a card except the first one you draw in each of your draw steps, draw two cards instead.
+[i]Psyshock — [/i]When Mega Alakazam becomes evolved, until the start of your next turn you may cast instant and sorcery spells from your hand without paying their mana costs. => Mega Evolution Alakazam {3}{U}{U} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Alakazam in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+If you would draw a card except the first one you draw in each of your draw steps, draw two cards instead.
+[i]Psyshock — [/i]When Mega Alakazam becomes evolved, until the start of your next turn you may cast instant and sorcery spells from your hand without paying their mana costs.
+
+Machop
+cost: {1}{R} => {1}{G}
+
+Machoke
+cost: {2}{R}{R} => {2}{G}{G}
+rules_text: Evolution Machop {1}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Machop you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Vital Throw[/i] — You may exert Machoke as it attacks. When you do, Machoke fights target creature you don't control. [i](An exerted creature won't untap during your next untap step.)[/i] => Evolution Machop {1}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Machop in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Vital Throw[/i] — You may exert Machoke as it attacks. When you do, Machoke fights target creature you don't control. [i](An exerted creature won't untap during your next untap step.)[/i]
+
+Machamp
+cost: {3}{R}{R}{R} => {3}{G}{G}{G}
+rules_text: Evolution Machoke {2}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Machoke you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever Machamp attacks, if it has one or more cards under it, it gains double strike until end of turn.
+[i]Steadfast [/i] — At the beginning of your end step, if Machamp attacked this turn, you may untap Machamp. => Evolution Machoke {G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Machoke in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+When Machamp becomes evolved, put a double strike counter on it.
+[i]Steadfast [/i] — At the beginning of your end step, if Machamp attacked this turn, you may untap Machamp.
+
+Gigantamax Machamp
+cost: {7}{R}{R}{R} => {7}{G}{G}{G}
+rules_text: Gigantamax Machamp {4}{R}{R} [i](If you cast this spell for it's Gigantamax cost, put it over target Machamp you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Trample 
+[i]G-Max Chi Strike[/i] — When Gigantamax Machamp becomes evolved, creatures you control gain double strike and “At the begining of your end step, untap this creature.”until end of turn. => Gigantamax Machamp {4}{G}{G} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Machamp in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Trample 
+[i]G-Max Chi Strike[/i] — When Gigantamax Machamp becomes evolved, creatures you control gain trample and “At the begining of your end step, untap this creature.”until end of turn.
+
+Weepinbell
+rules_text: Evolution Bellsprout {B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Bellsprout you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Acid [/i]— Whenever Weepinbell becomes evolved or attacks, you may put a -1/-1 counter on up to one target creature. If that creature has a Seed counter on it, put three -1/-1 counters on that creature instead.
+As long as it is sunny, you may cast this card as thought it had flash. => Evolution Bellsprout {B}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Bellsprout in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Acid [/i]— Whenever Weepinbell becomes evolved or attacks, you may put a -1/-1 counter on up to one target creature. If that creature has a Seed counter on it, put three -1/-1 counters on that creature instead.
+As long as it is sunny, you may cast this card as thought it had flash.
+
+Victreebel
+rules_text: Evolution Weepinbell {G}{G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Weepinbell you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever Victreebel attacks, up to one target creature an opponent controls must block Victreebel if able.
+[i]Gastro Acid — [/i]Whenever Victreebel is blocked, put a -1/-1 counter on each creature blocking it. If Victreebel has one or more cards under it, when a creature blocking Victreebel dies, you gain 2 life and target opponent loses 2 life, if it is sunny, put a +1/+1 counter on Victreebel. => Evolution Weepinbell {G}{G}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Weepinbell in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever Victreebel attacks, up to one target creature an opponent controls must block Victreebel if able.
+[i]Gastro Acid — [/i]Whenever Victreebel is blocked, put a -1/-1 counter on each creature blocking it. If Victreebel has one or more cards under it, when a creature blocking Victreebel dies, you gain 2 life and target opponent loses 2 life, if it is sunny, put a +1/+1 counter on Victreebel.
+
+Mega Victreebel
+rules_text: Mega Evolution Victreebel {3}{B}{G} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Victreebel you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+[i]Sludge Bomb — [/i]When Mega Victreebel becomes evolved, put two -1/-1 counters on all creatures your opponents control.
+Whenever -1/-1 counter is put on a creature an opponent controls, that creatures controller loses 1 life and you gain 1 life. => Mega Evolution Victreebel {3}{B}{G} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Victreebel in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+[i]Sludge Bomb — [/i]When Mega Victreebel becomes evolved, put two -1/-1 counters on all creatures your opponents control.
+Whenever -1/-1 counter is put on a creature an opponent controls, that creatures controller loses 1 life and you gain 1 life.
+
+Tentacruel
+rules_text: Evolution Tentacool {1}{U}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Tentacool you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+At the beginning of your upkeep, if it is raining, surveil 2.
+[i]Acid [/i]— When Tentacruel becomes evolved, distribute up to X -1/-1 counters among any number of target creatures, where X is equal to the number of blue creatures in your graveyard and under your control. => Evolution Tentacool {1}{U}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Tentacool in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+At the beginning of your upkeep, if it is raining, surveil 2.
+[i]Acid [/i]— When Tentacruel becomes evolved, distribute up to X -1/-1 counters among any number of target creatures, where X is equal to the number of blue creatures in your graveyard and under your control.
+
+Geodude
+cost: {G}{W} => {R}{W}
+
+Alolan Geodude
+cost: {R}{W} => {1}{R}
+
+Graveler
+cost: {2}{G}{W} => {2}{R}{W}
+rules_text: Evolution Geodude {G}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Geodude you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Sturdy [i](This creature enters with a shield counter on it.)[/i]
+When Graveler becomes evolved, a sandstorms rages.
+[i]Rollout [/i]— Whenever Graveler attacks, you may tap X number of untapped lands you control, Graveler gets +X/+0 until end of turn. => Evolution Geodude {R}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Geodude in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Sturdy [i](This creature enters with a shield counter on it.)[/i]
+When Graveler becomes evolved, a sandstorms rages.
+[i]Rollout [/i]— Whenever Graveler attacks, you may tap X number of untapped lands you control, Graveler gets +X/+0 until end of turn.
+
+Alolan Graveler
+cost: {2}{R}{W} => {2}{R}{R}
+rules_text: Evolution Alolan Geodude {R}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Alolan Geodude you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Sturdy[i] [i](This creature enters with a shield counter on it.)[/i]
+Charge[/i] — Whenever Alolan Graveler attacks, put a charge counter on it.
+Alolan Graveler has trample as long as it has four or more charge counters on it. => Evolution Alolan Geodude {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Alolan Geodude in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Sturdy[i] [i](This creature enters with a shield counter on it.)[/i]
+Charge[/i] — Whenever Alolan Graveler attacks, put a charge counter on it.
+Alolan Graveler has trample as long as it has four or more charge counters on it.
+
+Golem
+cost: {3}{G}{W}{W} => {3}{R}{W}{W}
+rules_text: Evolution Graveler {1}{G}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Graveler you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample, sturdy [i](This creature enters with a shield counter on it.)[/i]
+Whenever Golem becomes evolved, if a sandstorm rages, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.
+[i]Avalanche [/i]— Whenever a land enters the battlefield under your control, creatures you control get +1/+1 until end of turn. Then if there is a Graveler card under this creature, put a shield counter on each creature you control. Then if there is a Geodude card under this creature, put a +1/+1 counter on each creature you control. => Evolution Graveler {1}{R}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Graveler in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample, sturdy [i](This creature enters with a shield counter on it.)[/i]
+[i]Avalanche [/i]— Whenever a land enters the battlefield under your control, creatures you control get +1/+1 until end of turn. Then if there is a Graveler card under this creature, put a shield counter on each creature you control. Then if there is a Geodude card under this creature, put a +1/+1 counter on each creature you control.
+
+Alolan Golem
+cost: {3}{R}{W}{W} => {3}{R}{R}{R}
+rules_text: Evolution Alolan Graveler {R}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Alolan Graveler you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance, sturdy [i](This creature enters with a shield counter on it.)[/i]
+Whenever Alolan Golem attacks, if it does not have a charge counter on it, put a charge counter on it. Otherwise, double the number of charge counters on Alolan Golem
+[i]Electromagnetic Catapult [/i]— {R}{W},{T}: Alolan Golem deals damage to the number of charge counters on it to any target.
+ => Evolution Alolan Graveler {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Alolan Graveler in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Sturdy [i](This creature enters with a shield counter on it.)[/i]
+Whenever Alolan Golem attacks, if it does not have a charge counter on it, put a charge counter on it. Otherwise, double the number of charge counters on Alolan Golem
+[i]Electromagnetic Catapult [/i]— {R}{R},{T}: Alolan Golem deals damage to the number of charge counters on it to any target.
+
+Ponyta
+rules_text: Haste
+[i]Stomp[/i] — Whenever Ponyta attacks with two or more other creatures, Ponyta gains +1/+1 and trample until end of turn. => Haste
+[i]Run Away[/i] — Whenever a creature enters the battlefield under an opponent's control, you may pay {1}{R}. If you do, Ponyta deals 2 damage to any target. This ability triggers once per turn.
+
+Rapidash
+rules_text: Evolution Ponyta {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Ponyta you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Haste
+[i]Flame Charge[/i] — Whenever Rapidash attacks, you may discard a card, if you do draw a card. If there is a creature under Rapidash, you may deal damage equal to the mana value of the discarded card to target creature. => Evolution Ponyta {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Ponyta in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Haste
+[i]Flame Charge[/i] — Whenever Rapidash attacks, you may discard a card, if you do draw a card. If there is a creature under Rapidash, you may deal damage equal to the mana value of the discarded card to target creature.
+
+Galarian Rapidash
+rules_text: Evolution Galarian Ponyta {W}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Galarian Ponyta you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance, Ward {2}
+As long as Galarian Rapidash has a card under it, it gains “Whenever you draw a card, this creature gets +1/+0 until end of turn.”
+[i]Psycho Cut[/i] — Whenever Galarian Rapidash attacks, draw a card then you gain life equal to the number of cards in your hand. => Evolution Galarian Ponyta {W}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Galarian Ponyta in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance, Ward {2}
+As long as Galarian Rapidash has a card under it, it gains “Whenever you draw a card, this creature gets +1/+0 until end of turn.”
+[i]Psycho Cut[/i] — Whenever Galarian Rapidash attacks, draw a card then you gain life equal to the number of cards in your hand.
+
+Slowbro
+rules_text: Evolution Slowpoke {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Slowpoke you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Slowbro enters the battlefield tapped.
+[i]Yawn[/i] — At the beginning of your upkeep, put a stun counter on one target creature each player controls.If there is a creature under Slowbro, draw a card. => Evolution Slowpoke {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Slowpoke in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Slowbro enters the battlefield tapped.
+[i]Yawn[/i] — At the beginning of your upkeep, put a stun counter on one target creature each player controls.If there is a creature under Slowbro, draw a card.
+
+Mega Slowbro
+rules_text: Mega Evolution Slowbro {3}{U}{U} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Slowbro you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+All creatures your opponents control enter the battlefield tapped.
+[i]Future Sight[/i]— At the beginning of your end step, draw a card, scry 2, then fateseal 2. => Mega Evolution Slowbro {3}{U}{U}
+Surf
+All creatures your opponents control enter the battlefield tapped.
+[i]Future Sight[/i]— At the beginning of your end step, draw a card, scry 2, then fateseal 2.
+
+Galarian Slowbro
+rules_text: Evolution Galarian Slowpoke {U}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Galarian Slowpoke you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Shell Side Arm[/i] — Whenever Galarian Slowbro becomes evolved or attacks, surveil 2. If there is a creature under Galarian Slowbro, put a -1/-1 counter on each tapped creature target player controls. => Evolution Galarian Slowpoke {U}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Galarian Slowpoke in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Shell Side Arm[/i] — Whenever Galarian Slowbro becomes evolved or attacks, surveil 2. If there is a creature under Galarian Slowbro, put a -1/-1 counter on each tapped creature target player controls.
+
+Magneton
+rules_text: Evolution Magnemite {1}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Magnemite you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Sturdy [i](This creature enters with a shield counter on it.)[/i]
+Whenever Magneton becomes evolved, you may put up to two cards with Magnemite in their name from your field or graveyard under Magneton, then create X Treasure tokens where X is the number of cards under Magneton.
+[i]Magnet Pull[/i] — {2}{R}, Discard a card: Return target artifact from your graveyard to the battlefield. => Evolution Magnemite {1}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Magnemite in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Sturdy [i](This creature enters with a shield counter on it.)[/i]
+Whenever Magneton becomes evolved, you may put up to two cards with Magnemite in their name from your field or graveyard under Magneton, then create X Treasure tokens where X is the number of cards under Magneton.
+[i]Magnet Pull[/i] — {2}{R}, Discard a card: Return target artifact from your graveyard to the battlefield.
+
+Doduo
+rules_text: Doduo has flying as long as you control, three or more birds.
+[i]Fury Attack[/i] — Whenever Doduo attacks, tap target creature defending player controls. => [i]Run Away[/i] — Whenever a creature enters the battlefield under an opponent's control, you may pay {1}{W}. If you do, tap target creature. This ability triggers once per turn.
+Doduo has flying as long as you control, three or more birds.
+
+Dodrio
+rules_text: Evolution Doduo {1}{W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Doduo you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance
+[i]Tri-Attack[/i] — Whenever Dodrio attacks, choose one at random. If Dodrio has a card under it, choose all three instead. —
+• Put two stun counters on up to one target creature.
+• Dodrio gains triple strike [i](This creature deals first-strike, regular, and last-strike combat damage.)[/i]
+• Deal damage equal to Dodrio's power to up to one target creature if it is tapped. => Evolution Doduo {1}{W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Doduo in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance
+[i]Tri-Attack[/i] — Whenever Dodrio attacks, choose one at random. If Dodrio has a card under it, choose all three instead. —
+• Put two stun counters on up to one target creature.
+• Dodrio gains triple strike [i](This creature deals first-strike, regular, and last-strike combat damage.)[/i]
+• Deal damage equal to Dodrio's power to up to one target creature if it is tapped.
+
+Dewgong
+rules_text: Evolution Seel {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Seel you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf
+Dewgong has +1/+1 as long as it is snowing.[i]
+Aurora Beam [/i]— Whenever Dewgong enters or becomes evolved, return up to one target creature to its owners hand.
+Whenever a creature with a stun counter is returned to its owners hand, draw a card. This ability triggers only once each turn. => Evolution Seel {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Seel in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf
+Dewgong has +1/+1 as long as it is snowing.[i]
+Aurora Beam [/i]— Whenever Dewgong enters or becomes evolved, return up to one target creature to its owners hand.
+Whenever a creature with a stun counter is returned to its owners hand, draw a card. This ability triggers only once each turn.
+
+Muk
+rules_text: Evolution Grimer {B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Grimer you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Wither
+[i]Toxic Sludge [/i]— At the beginning of each opponent's upkeep, that player puts a -1/-1 counter on a creature they control. If that player can't, that player discard a card instead. => Evolution Grimer {B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Grimer in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Wither
+[i]Toxic Sludge [/i]— At the beginning of each opponent's upkeep, that player puts a -1/-1 counter on a creature they control. If that player can't, that player discard a card instead.
+
+Alolan Muk
+rules_text: Evolution Alolan Grimer {B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Alolan Grimer you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Absorb 2 [i](If a source would deal damage to this creature, prevent 2 of that damage.)[/i]
+Whenever Alolan Muk, attacks or becomes evolved, exile up to one target card from each players graveyard with a sludge counter on them.
+[i]Power of Alchemy [/i]— You may play lands and cast noncreature spells from among cards you exiled that have sludge counters on them, and you may spend mana as though it were mana of any color to cast those spells. => Evolution Alolan Grimer {B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Alolan Grimer in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Absorb 2 [i](If a source would deal damage to this creature, prevent 2 of that damage.)[/i]
+Whenever Alolan Muk, attacks or becomes evolved, exile up to one target card from each players graveyard with a sludge counter on them.
+[i]Power of Alchemy [/i]— You may play lands and cast noncreature spells from among cards you exiled that have sludge counters on them, and you may spend mana as though it were mana of any color to cast those spells.
+
+Cloyster
+rules_text: Evolution Shellder {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Shellder you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Shell Armor[/i] — At the beginning of your upkeep and whenever Cloyster becomes evolved, if Cloyster has a card under it, put a shield counter on Cloyster.
+Whenever Cloyster attacks, you may return target tapped creature to its owners hand. => Evolution Shellder {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Shellder in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Shell Armor[/i] — At the beginning of your upkeep and whenever Cloyster becomes evolved, if Cloyster has a card under it, put a shield counter on Cloyster.
+Whenever Cloyster attacks, you may return target tapped creature to its owners hand.
+
+Haunter
+rules_text: Evolution Gastly {B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Gastly you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Shadow, Haunt [i](When this creature dies, exile it haunting target creature.)[/i]
+[i]Curse [/i]— Creatures haunted by Haunter have “At the beginning of your upkeep, you lose life equal to the number of creatures haunting this creature.”
+When the creature Haunter haunts dies, return all creatures haunting it to their owners hand. => Evolution Gastly {B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Gastly in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Shadow, Haunt [i](When this creature dies, exile it haunting target creature.)[/i]
+[i]Curse [/i]— Creatures haunted by Haunter have “At the beginning of your upkeep, you lose life equal to the number of creatures haunting this creature.”
+When the creature Haunter haunts dies, return all cards haunting it to their owners hand.
+
+Gengar
+rules_text: Evolution Haunter {1}{B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Haunter you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+[i]Night Shade[/i] — Whenever Gengar becomes evolved, up to one target creature gets -X/-X where X is equal to this creatures mana value.
+Whenever a Spirit enters the battlefield under your control, target player loses 1 life. => Evolution Haunter {1}{B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Haunter in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+[i]Night Shade[/i] — Whenever Gengar becomes evolved, up to one target creature gets -X/-X where X is equal to this creature's mana value.
+Whenever a Spirit enters the battlefield under your control, target player loses 1 life.
+
+Mega Gengar
+rules_text: Mega Evolution Gengar {3}{B}{B} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Gengar you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+[i]Phantom Gate[/i] — At the beginning of your end step, you may phase out any number of spirit creatures you control, target player loses life equal to the number of creatures phased out this way.
+When Mega Gengar becomes evolved, return target spirit creature from your graveyard to the battlefield. => Mega Evolution Gengar {3}{B}{B} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Gengar in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+[i]Phantom Gate[/i] — At the beginning of your end step, you may phase out any number of spirit creatures you control, target player loses life equal to the number of creatures phased out this way.
+When Mega Gengar becomes evolved, return target spirit creature from your graveyard to the battlefield.
+
+Gigantamax Gengar
+rules_text: Gigantamax Gengar {3}{B}{B}{B} [i](If you cast this spell for it's Gigantamax cost, put it over target Gengar you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Shadow 
+[i]G-Max Terror [/i]— When Gigantamax Gengar becomes evolved, phase out all creatures you don't control. Those creatures do not phase in as long as you control Gigantamax Gengar. => Gigantamax Gengar {3}{B}{B}{B} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Gengar in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Shadow 
+[i]G-Max Terror [/i]— When Gigantamax Gengar becomes evolved, phase out all creatures you don't control. Those creatures do not phase in as long as you control Gigantamax Gengar.
+
+Onix
+cost: {2}{G}{W} => {2}{R}{W}
+
+Hypno
+rules_text: Evolution Drowzee {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Drowzee you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever Hypno becomes evolved, put a stun counter on up to two target creatures.
+Whenever you cast a noncreature spell, put a stun counter on up to one target creature.
+[i]Dream Eater[/i] — Whenever a stun counter is removed from a creature, draw a card. => Evolution Drowzee {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Drowzee in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever Hypno becomes evolved, put a stun counter on up to two target creatures.
+Whenever you cast a noncreature spell, put a stun counter on up to one target creature.
+[i]Dream Eater[/i] — Whenever a stun counter is removed from a creature, draw a card.
+
+Kingler
+rules_text: Evolution Krabby {1}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Krabby you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Crabhammer [/i]— Whenever Kingler attacks, you may exert it, return up to one target creature with mana value less than Kinglers power to its owners hand. If Kingler has one or more creatures under it, you may active this effect without exerting Kingler. => Evolution Krabby {1}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Krabby in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Crabhammer [/i]— Whenever Kingler attacks, you may exert it, return up to one target creature with mana value less than Kinglers power to its owners hand. If Kingler has one or more creatures under it, you may active this effect without exerting Kingler.
+
+Gigantamax Kingler
+rules_text: Gigantamax Kingler {3}{U}{U}{U} [i](If you cast this spell for it's Gigantamax cost, put it over target Kingler you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Menace
+[i]G-Max Foam Burst [/i]— When Gigantamax Kingler becomes evolved, tap all creatures you don't control, they don't untap during their controllers next untap step. => Gigantamax Kingler {3}{U}{U}{U} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Kingler in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Menace
+[i]G-Max Foam Burst [/i]— When Gigantamax Kingler becomes evolved, tap all creatures you don't control, they don't untap during their controllers next untap step.
+
+Electrode
+rules_text: Evolution Voltorb {R}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Voltorb you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Haste
+Whenever Electrode becomes evolved or attacks, if it does not have a charge counter on it, put a charge counter on it. Otherwise, double the number of charge counters on it.
+[i]Explosion [/i]— Sacrifice Electrode: Electrode deals damage equal to its power plus the number of charge counters on it to each player and each creature they control. => Evolution Voltorb {R}{R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Voltorb in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Haste
+Whenever Electrode becomes evolved or attacks, if it does not have a charge counter on it, put a charge counter on it. Otherwise, double the number of charge counters on it.
+[i]Explosion [/i]— Sacrifice Electrode: Electrode deals damage equal to its power plus the number of charge counters on it to each player and each creature they control.
+
+Hisuian Electrode
+rules_text: Evolution Hisuian Voltorb {R}{R}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Hisuian Voltorb you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever you cast a creature spell, put a +1/+1 counter on Hisuian Electrode.
+[i]Chloroblast[/i] — You may exert Hisuian Electrode as it attacks. When you do, remove all +1/+1 counters from Hisuian Electrode and deal X damage to any target where X is twice the number of counters removed this way. => Evolution Hisuian Voltorb {R}{R}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Hisuian Voltorb in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever you cast a creature spell, put a +1/+1 counter on Hisuian Electrode.
+[i]Chloroblast[/i] — You may exert Hisuian Electrode as it attacks. When you do, remove all +1/+1 counters from Hisuian Electrode and deal X damage to any target where X is twice the number of counters removed this way.
+
+Exeggutor
+rules_text: Evolution Exeggcute {1}{G}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Exeggcute you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever a seed counter is placed on a creature you don't control, draw a card. This ability triggers only twice each turn.
+[i]Hypnosis[/i] — Whenever you draw your second card each turn, put a stun counter on target creature you don't control. => Evolution Exeggcute {1}{G}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Exeggcute in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever a seed counter is placed on a creature you don't control, draw a card. This ability triggers only twice each turn.
+[i]Hypnosis[/i] — Whenever you draw your second card each turn, put a stun counter on target creature you don't control.
+
+Alolan Exeggutor
+rules_text: Evolution Exeggcute {1}{R}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Exeggcute you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Reach
+[i]Dragon Hammer[/i] — Whenever Alolan Exeggutor attacks, if it is sunny, Alolan Exeggutor gets +1/+1 and trample until end of turn.
+Whenever a land enters the battlefield under your control, put a +1/+1 counter on another target plant you control. => Evolution Exeggcute {1}{R}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature with Exeggcute in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Reach
+[i]Dragon Hammer[/i] — Whenever Alolan Exeggutor attacks, if it is sunny, Alolan Exeggutor gets +1/+1 and trample until end of turn.
+Whenever a land enters the battlefield under your control, put a +1/+1 counter on another target plant you control.
+
+Cubone
+cost: {2}{G} => {2}{W}
+
+Marowak
+cost: {3}{G}{G} => {3}{W}{W}
+rules_text: Evolution Cubone {2}{G} [i](If you cast this spell for it's Evolution cost, put it over target creature named Cubone you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+When Marowak enters or becomes evolved, return up to one target pokémon from your graveyard to your hand.
+[i]Bonemerang — [/i]Whenever another creature you control dies, you may have Marowak fight target creature you don't control. [i](Each deals damage equal to its power to the other.)[/i] => Evolution Cubone {W}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Cubone in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+When Marowak enters or becomes evolved, return up to one target pokémon from your graveyard to your hand.
+[i]Bonemerang — [/i]Whenever another creature you control dies, put a +1/+1 counter on Marowak.
+
+Alolan Marowak
+rules_text: Evolution Cubone {1}{B}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Cubone you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever another Pokémon you control dies, you may pay {B}{R}. If you do, create a token that's a copy of that creature, except it's a 1/1 red Spirit creature in addition to its other types.
+[i]Shadow Bone — [/i]{R}{B}: Exile target card from a graveyard. If it was a creature card, Alolan Marowak deals 2 damage to any target. => Evolution Cubone {1}{B}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Cubone in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever another Pokémon you control dies, you may pay {B}{R}. If you do, create a token that's a copy of that creature, except it's a 1/1 red Spirit creature in addition to its other types.
+[i]Shadow Bone — [/i]{R}{B}: Exile target card from a graveyard. If it was a creature card, Alolan Marowak deals 2 damage to any target.
+
+Hitmonlee
+cost: {3}{R}{R} => {3}{G}{G}
+rules_text: Haste
+[i]High-Jump Kick — [/i]You may exert Hitmonlee as it attacks. When you do, Hitmonlee gets +3/-3 and gains flying until end of turn. [i](An exerted creature won't untap during your next untap step.)[/i]
+Whenever you exert another Pokémon, it gets +2/+0 until end of turn. => [i]High-Jump Kick — [/i]You may exert Hitmonlee as it attacks. When you do, Hitmonlee gets +3/-3 and gains flying and trample until end of turn. [i](An exerted creature won't untap during your next untap step.)[/i]
+Whenever you exert another Pokémon, it gets +2/+0 until end of turn.
+
+Hitmonchan
+cost: {3}{R}{R} => {3}{G}{G}
+rules_text: First strike
+You may exert Hitmonchan as it attacks. Choose one —
+• [i]Thunder Punch — [/i]Pay {R}, if you do Hitmonchan gets +1/+0 until end of turn and deals 2 damage to any target.
+• [i]Comet Punch[/i] — Pay {1}, if you do Hitmonchan gains double strike until end of turn.
+• [i]Fire Punch[/i] — Pay {1}{R}, if you do Hitmonchan gets +2/+0 until end of turn and add {R}{R}{R}. Until end of turn, you don't lose this mana as steps and phases end.
+Whenever you exert another Pokémon, it gets +0/+2 until end of turn. => You may exert Hitmonchan as it attacks. Choose one —
+• [i]Mega Punch — [/i]Pay {G}, if you do Hitmonchan gets +2/+2 and trample until end of turn.
+• [i]Comet Punch[/i] — Pay {1}, if you do, when Hitmonchan deals combat damage to an opponent this turn, it deals that much damage to each other opponent as well.
+• [i]Drain Punch[/i] — Pay {1}{G}, if you do regenerate Hitmonchan and you gain life equal to its toughness.
+Whenever you exert another Pokémon, it gets +0/+2 until end of turn.
+
+Lickitung
+type: Creature — Pokémon Frog Beast => Creature — Pokémon Salamander
+
+Weezing
+rules_text: Evolution Koffing {1}{B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Koffing you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+[i]Neutralizing Gas[/i] — During your turn, creatures with -1/-1 counters you don't control lose all abilities.
+Whenever Weezing dies, distribute X -1/-1 counters among any number of target creatures, where X is equal to Weezing's power. => Evolution Koffing {1}{B}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Koffing in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Menace
+[i]Neutralizing Gas[/i] — During your turn, creatures with -1/-1 counters you don't control lose all abilities.
+Whenever Weezing dies, distribute X -1/-1 counters among any number of target creatures, where X is equal to Weezing's power.
+
+Galarian Weezing
+rules_text: Evolution Koffing {1}{W}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature named Koffing you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Strange Steam [/i] — Whenever Galarian Weezing becomes evolved or attacks, you may remove a counter from target creature you control. If you do, draw a card and gain 2 life.
+Whenever a -1/-1 counter is placed on a creature, you gain 1 life. => Evolution Koffing {1}{W}{B} [i](If you cast this spell for it's Evolution cost, put it over target creature with Koffing in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Strange Steam [/i] — Whenever Galarian Weezing becomes evolved or attacks, you may remove a counter from target creature you control. If you do, draw a card and gain 2 life.
+Whenever a -1/-1 counter is placed on a creature, you gain 1 life.
+
+Rhyhorn
+cost: {2}{G}{W} => {2}{R}{W}
+
+Rhydon
+cost: {4}{G}{W} => {4}{R}{W}
+rules_text: Evolution Rhyhorn {1}{G}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature named Rhyhorn you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance
+[i]Horn Drill [/i]— Whenever Rhydon enters or becomes evolved, you may have Rhydon deal damage equal to its power plus the number of lands you control to target creature you don't control.
+Whenever a land you control enters, prevent the next 1 damage dealt to each creature you control until the end of turn. => Evolution Rhyhorn {1}{R}{W} [i](If you cast this spell for it's Evolution cost, put it over target creature with Rhyhorn in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Vigilance
+[i]Horn Drill [/i]— Whenever Rhydon enters or becomes evolved, you may have Rhydon deal damage equal to its power plus the number of lands you control to target creature you don't control.
+Whenever a land you control enters, prevent the next 1 damage dealt to each creature you control until the end of turn.
+
+Mega Kangaskhan
+rules_text: Mega Evolution Kangaskhan {3}{W}{W} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Kangaskhan you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+When Mega Kangaskhan becomes evolved, you may put a baby from your hand onto the field. Then put a +1/+1 counter on each baby you control.
+[i]Parental Bond[/i] — As long as you control a baby pokémon, Mega Kangaskhan has double strike. => Mega Evolution Kangaskhan {3}{W}{W} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Kangaskhan in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+When Mega Kangaskhan becomes evolved, you may put a baby from your hand onto the field. Then put a +1/+1 counter on each baby you control.
+[i]Parental Bond[/i] — As long as you control a baby pokémon, Mega Kangaskhan has double strike.
+
+Seadra
+rules_text: Evolution Horsea {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Horsea you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Whirlpool [/i]— Whenever you cast your first noncreature spell each turn, tap up to one target creature and put stun counter on it. Then if it is raining, draw a card. => Evolution Horsea {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Horsea in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Whirlpool [/i]— Whenever you cast your first noncreature spell each turn, tap up to one target creature and put stun counter on it. Then if it is raining, draw a card.
+
+Seaking
+rules_text: Evolution Goldeen {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Goldeen you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Whenever Seaking becomes evolved, you may return target creature to its owners hand.
+[i]Waterfall[/i] — As long as it is raining, attacking fish you control have +1/+0. => Evolution Goldeen {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Goldeen in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Whenever Seaking becomes evolved, you may return target creature to its owners hand.
+[i]Waterfall[/i] — As long as it is raining, attacking fish you control have +1/+0.
+
+Starmie
+rules_text: Evolution Staryu {1}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Staryu you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Cosmic Power[/i] — Whenever you scry, you may reveal a nonland card with mana value 3 or less from among the cards being looked at, you may cast that card. If you do, put all other cards you're looking at on the bottom of your library in any order. => Evolution Staryu {1}{U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Staryu in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Cosmic Power[/i] — Whenever you scry, you may reveal a nonland card with mana value 3 or less from among the cards being looked at, you may cast that card. If you do, put all other cards you're looking at on the bottom of your library in any order.
+
+Mega Starmie
+rules_text: Mega Evolution Starmie {3}{U}{U} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Starmie you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Whenever Mega Starmie becomes evolved, scry 5.[i]
+Mysterious Evolution[/i] — Whenever you scry, you may reveal a nonland card from among the cards being looked at, you may cast that card without paying it's mana cost. If you do, put all other cards you're looking at on the bottom of your library in any order. Activate this effect once per turn. => Mega Evolution Starmie {3}{U}{U} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Starmie in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Whenever Mega Starmie becomes evolved, scry 5.[i]
+Mysterious Evolution[/i] — Whenever you scry, you may reveal a nonland card from among the cards being looked at, you may cast that card without paying it's mana cost. If you do, put all other cards you're looking at on the bottom of your library in any order. Activate this effect once per turn.
+
+Jynx
+type: Snow Creature — Pokémon Wierd => Snow Creature — Pokémon Weird
+
+Mega Pinsir
+rules_text: Mega Evolution Pinsir {3}{G}{G} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Pinsir you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Aerilate[/i] — When Mega Pinsir becomes evolved, insects you control get +2/+2, flying and trample until end of turn. => Mega Evolution Pinsir {3}{G}{G} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Pinsir in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Aerilate[/i] — When Mega Pinsir becomes evolved, insects you control get +2/+2, flying and trample until end of turn.
+
+Paldean Tauros(Combat Breed)
+cost: {1}{R}{R} => {1}{G}{G}
+rules_text: Intimidate [i](This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)[/i]
+[i]Raging Bull[/i] — Whenever Paldean Tauros and at least one other creature attack, Paldean Tauros gains +2/+0 until end of turn.
+When Paldean Tauros attacks, you may exert it. If you do, it fights target creature you don't control. => Intimidate [i](This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)[/i]
+[i]Raging Bull[/i] — Whenever Paldean Tauros and at least one other creature attack, Paldean Tauros gains +2/+2 until end of turn.
+When Paldean Tauros attacks, you may exert it. If you do, it fights target creature you don't control.
+
+Paldean Tauros(Blaze Breed)
+cost: {1}{R}{R} => {1}{R}{G}
+
+Paldean Tauros(Aqua Breed)
+cost: {1}{U}{R} => {1}{G}{U}
+
+Gyarados
+rules_text: Evolution Magikarp {3}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Magikarp you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Intimidate, Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Dragon Rage[/i] — Whenever Gyarados becomes evolved, return up to two target permanents to their owners hands.
+Whenever Gyarados deals combat damage to a player, return target permanent with mana value 3 or less that player controls to its owners hand. => Evolution Magikarp {3}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Magikarp in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Intimidate, Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Dragon Rage[/i] — Whenever Gyarados becomes evolved, return up to two target permanents to their owners hands.
+Whenever Gyarados deals combat damage to a player, return target permanent with mana value 3 or less that player controls to its owners hand.
+
+Mega Gyarados
+rules_text: Mega Evolution Gyarados {3}{U}{B} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Gyarados you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Hyper Beam[/i] — Whenever Mega Gyarados becomes evolved, destroy target creature with mana value less than or equal to the number of cards in its controller's graveyard. Its controller loses life equal to it's mana value.
+Whenever Mega Gyarados deals combat damage to a player, that player discards a card. => Mega Evolution Gyarados {3}{U}{B} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Gyarados in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Hyper Beam[/i] — Whenever Mega Gyarados becomes evolved, destroy target creature with mana value less than or equal to the number of cards in its controller's graveyard. Its controller loses life equal to it's mana value.
+Whenever Mega Gyarados deals combat damage to a player, that player discards a card.
+
+Gigantamax Lapras
+rules_text: Gigantamax Lapras {3}{U}{U}{U} [i](If you cast this spell for it's Gigantamax cost, put it over target Lapras you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+When Gigantamax Lapras becomes evolved, creatures you control become snow creatures until the beginning of your next turn.
+[i]G-Max Resonance[/i] — Snow creatures you control have hexproof and surf. => Gigantamax Lapras {3}{U}{U}{U} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Lapras in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+When Gigantamax Lapras becomes evolved, creatures you control become snow creatures until the beginning of your next turn.
+[i]G-Max Resonance[/i] — Snow creatures you control have hexproof and surf.
+
+Gigantamax Eevee
+rules_text: Gigantamax Eevee {4}{W}{W} [i](If you cast this spell for it's Gigantamax cost, put it over target Eevee you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Lifelink
+When Gigantamax Eevee becomes evolved, search your library for up to three creature cards with an Evolution Eevee cost, reveal them, then put them into your hand.
+[i]G-Max Cuddle[/i] — Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking you. => Gigantamax Eevee {4}{W}{W} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Eevee in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Lifelink
+When Gigantamax Eevee becomes evolved, search your library for up to three creature cards with an Evolution Eevee cost, reveal them, then put them into your hand.
+[i]G-Max Cuddle[/i] — Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking you.
+
+Vaporeon
+rules_text: Evolution Eevee {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Eevee you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+As long as it is raining, Vaporeon has ward {1}.
+[i]Evolutionary Swirl [/i]— Whenever a pokémon you control becomes evolved or Vaporeon attacks, scry 1, then draw a card. => Evolution Eevee {U}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature with Eevee in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+As long as it is raining, Vaporeon has ward {1}.
+[i]Evolutionary Swirl [/i]— Whenever a pokémon you control becomes evolved or Vaporeon attacks, scry 1, then draw a card.
+
+Jolteon
+rules_text: Evolution Eevee {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Eevee you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Haste
+[i]Evolutionary Thunder [/i]— Whenever a pokémon you control becomes evolved or Jolteon attacks, put a charge counter on Jolteon. Then deal 1 damage to each opponent and each creature they control.
+Remove three charge counters from Jolteon: Jolteon deals 4 damage to any target. => Evolution Eevee {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Eevee in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Haste
+[i]Evolutionary Thunder [/i]— Whenever a pokémon you control becomes evolved or Jolteon attacks, put a charge counter on Jolteon. Then deal 1 damage to each opponent and each creature they control.
+Remove three charge counters from Jolteon: Jolteon deals 4 damage to any target.
+
+Flareon
+rules_text: Evolution Eevee {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Eevee you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Evolutionary Flame[/i] — Whenever a pokémon you control becomes evolved or Flareon attacks, add {R}{R}. Until end of turn, you don't lose this mana as steps and phases end.
+Whenever you spend mana produced by a pokémon to cast a creature spell, Flareon deals 2 damage to up to one target creature.
+{R}: Flareon gets +1/+0 until end of turn. => Evolution Eevee {R}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Eevee in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Evolutionary Flame[/i] — Whenever a pokémon you control becomes evolved or Flareon attacks, add {R}{R}. Until end of turn, you don't lose this mana as steps and phases end.
+Whenever you spend mana produced by a pokémon to cast a creature spell, Flareon deals 2 damage to up to one target creature.
+{R}: Flareon gets +1/+0 until end of turn.
+
+Omanyte
+cost: {2}{W}{U} => {2}{U}{R}
+rules_text: Restore Helix Fossil {W}{U} [i](If you cast this spell for it's Restore cost, put it over target artifact named Helix Fossil you own. It becomes an restored creature and gains all abilities under it.)[/i]
+Whenever Omanyte becomes restored or evolved, it starts to rain.
+[i]Shell Armor [/i]— Whenever another fossil you control enters, put a +1/+1 counter on up to one fossil creature you control. => Restore Helix Fossil {U}{R} [i](If you cast this spell for it's Restore cost, put it over target artifact named Helix Fossil you own. It becomes an restored creature and gains all abilities under it.)[/i]
+Whenever Omanyte becomes restored or evolved, it starts to rain.
+[i]Prehistoric Dream [/i]— Whenever another fossil you control enters, exile the top card of your library. Until the end of your next turn, you may play it.
+
+Omastar
+cost: {4}{W}{U} => {4}{U}{R}
+rules_text: Evolution Omanyte {2}{W}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Omanyte you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Prehistoric Swirl [/i]— Whenever Omastar becomes evolved, put the top card of each non-fossil creature on the bottom of their owners' libraries.
+Whenever rain begins or whenever Omastar attacks while it is raining, draw a card. => Evolution Omanyte {2}{U}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Omanyte in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+[i]Prehistoric Swirl [/i]— Whenever Omastar becomes evolved, put the top card of each non-fossil creature on the bottom of their owner's libraries.
+Whenever rain begins or whenever Omastar attacks while it is raining, draw a card.
+
+Kabuto
+cost: {2}{W}{U} => {2}{U}{R}
+rules_text: Restore Dome Fossil {W}{U} [i](If you cast this spell for it's Restore cost, put it over target artifact named Dome Fossil you own. It becomes an restored creature and gains all abilities under it.)[/i]
+Whenever Kabuto becomes restored or evolved, it starts to rain.
+[i]Work Together[/i]— Whenever Kabuto attacks, if you control another Fossil, Kabuto gets +2/+0 and first strike until end of turn. => Restore Dome Fossil {U}{R} [i](If you cast this spell for it's Restore cost, put it over target artifact named Dome Fossil you own. It becomes an restored creature and gains all abilities under it.)[/i]
+Whenever Kabuto becomes restored or evolved, it starts to rain.
+[i]Work Together[/i]— Whenever Kabuto attacks, if you control another Fossil, Kabuto gets +2/+0 and first strike until end of turn.
+
+Kabutops
+cost: {4}{W}{U} => {4}{U}{R}
+rules_text: Evolution Kabuto {2}{W}{U} [i](If you cast this spell for it's Evolution cost, put it over target creature named Kabuto you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Kabutops has lifelink as long as it is raining.
+[i]Prehistoric Presence[/i]— Whenever Kabutops becomes evolved, non-fossil creatures can't attack until the start of your next turn. => Evolution Kabuto {2}{U}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Kabuto in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Surf [i](This creature can't be blocked except by creatures with surf or flying.)[/i]
+Kabutops has menace as long as it is raining.
+[i]Prehistoric Presence[/i]— Whenever Kabutops becomes evolved, goad all nonfossil creatures.
+
+Aerodactyl
+cost: {3}{W}{W} => {3}{R}{R}
+rules_text: Restore Old Amber {1}{W}{W} [i](If you cast this spell for it's Restore cost, put it over target artifact named Old Amber you own. It becomes an restored creature and gains all abilities under it.)[/i]
+Flying, Ward {1} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)[/i]
+[i]Prehistoric Scream [/i]— Whenever Aerodactyl becomes restored or evolved, you may return target fossil from your graveyard to the battlefield. => Restore Old Amber {1}{R}{R} [i](If you cast this spell for it's Restore cost, put it over target artifact named Old Amber you own. It becomes an restored creature and gains all abilities under it.)[/i]
+Flying, Ward {1} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)[/i]
+[i]Prehistoric Scream [/i]— Whenever Aerodactyl becomes restored or evolved, Aerodactyl deals 3 damage to each nonfossil creature.
+
+Mega Aerodactyl
+cost: {5}{W}{W}{W} => {5}{R}{R}{R}
+rules_text: Mega Evolution Aerodactyl {3}{W}{W} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Aerodactyl you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, ward {2} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+[i]Tough Claws[/i] — Whenever Mega Aerodactyl or another Fossil creature you control deals combat damage to a player, put a +1/+1 counter on that creature. => Mega Evolution Aerodactyl {3}{R}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Aerodactyl in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, ward {2} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+[i]Tough Claws[/i] — Whenever Mega Aerodactyl or another Fossil creature you control deals combat damage to a player, Mega Aerodactyl deals 2 damage to each creature that player controls.
+
+Gigantamax Snorlax
+rules_text: Gigantamax Snorlax {3}{W}{W}{W} [i](If you cast this spell for it's Gigantamax cost, put it over target Snorlax you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Trample
+If an ability would trigger from sacrificing food, that ability triggers an additional time.
+[i]G-Max Replenish — [/i]Whenever Gigantamax Snorlax becomes evolved, remove all stun counters from it and untap it. Create a food berry token for each counter removed this way, then return all food from your graveyard to the battlefield. => Gigantamax Snorlax {3}{W}{W}{W} [i](If you cast this spell for it's Gigantamax cost, put it over target non Gigantamax creature with Snorlax in it's name you own and put 3 G-MAX counters on it. It becomes an evolved creature and gains all abilities under it. At the beginning of your end step, remove a G-MAX counter from it. When the last is removed, return the top card of it to the bottom of your library.)[/i]
+Trample
+If an ability would trigger from sacrificing food, that ability triggers an additional time.
+[i]G-Max Replenish — [/i]Whenever Gigantamax Snorlax becomes evolved, remove all stun counters from it and untap it. Create a food berry token for each counter removed this way, then return all food from your graveyard to the battlefield.
+
+Dragonair
+rules_text: Evolution Dratini {1}{U}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Dratini you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever you cast a noncreature spell, draw a card, then if it was not a red or blue spell, discard a card.
+[i]Twister[/i] — Whenever Dragonair becomes evolved, return up to one target creature to its owners hand. Dragonair deals 2 damage to any target. => Evolution Dratini {1}{U}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Dratini in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Whenever you cast a noncreature spell, draw a card, then if it was not a red or blue spell, discard a card.
+[i]Twister[/i] — Whenever Dragonair becomes evolved, return up to one target creature to its owners hand. Dragonair deals 2 damage to any target.
+
+Dragonite
+rules_text: Evolution Dragonair {2}{U}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature named Dragonair you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Special Delivery [/i]— Whenever Dragonite deals combat damage to a player, you may cast a spell with mana value 3 or less from your hand without paying it's mana cost.
+{U}{U}: You may return another creature you control to its owner's hand. If you do, Dragonite gains hexproof until end of turn. => Evolution Dragonair {2}{U}{R} [i](If you cast this spell for it's Evolution cost, put it over target creature with Dragonair in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying
+[i]Special Delivery [/i]— Whenever Dragonite deals combat damage to a player, you may cast a spell with mana value 3 or less from your hand without paying it's mana cost.
+{U}{U}: You may return another creature you control to its owner's hand. If you do, Dragonite gains hexproof until end of turn.
+
+Mega Dragonite
+rules_text: Mega Evolution Dragonite {3}{U}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Dragonite you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, trample
+Whenever Mega Dragonite becomes evolved, draw a card and then discard a card. If the discarded cards mana value is less than the number of cards in your hand, you may create a copy of that card and cast it without paying it's mana cost.
+[i]Sky Transport [/i]— Whenever Mega Dragonite attacks, creatures you control get +1/+1 and flying until end of turn. => Mega Evolution Dragonite {3}{U}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Dragonite in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Flying, trample
+Whenever Mega Dragonite becomes evolved, draw a card and then discard a card. If the discarded cards mana value is less than the number of cards in your hand, you may create a copy of that card and cast it without paying it's mana cost.
+[i]Sky Transport [/i]— Whenever Mega Dragonite attacks, creatures you control get +1/+1 and flying until end of turn.
+
+Mega Mewtwo X
+rules_text: Mega Evolution Mewtwo {4}{U}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Mewtwo you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample, Prowess
+[i]Aura Sphere[/i] — Whenever Mega Mewtwo X becomes evolved or attacks, reveal the top card of your library. If it's an instant or sorcery spell, you may cast it without paying its mana cost. Otherwise, put it into your hand. => Mega Evolution Mewtwo {4}{U}{R} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Mewtwo in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+Trample, Prowess
+[i]Aura Sphere[/i] — Whenever Mega Mewtwo X becomes evolved or attacks, reveal the top card of your library. If it's an instant or sorcery spell, you may cast it without paying its mana cost. Otherwise, put it into your hand.
+
+Mega Mewtwo Y
+rules_text: Mega Evolution Mewtwo {4}{U}{U} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target Mewtwo you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Psychic Infinity[/i] — Whenever you cast a pokémon spell, copy that spell. This ability triggers only once per turn. [i](A copy of a permanent spell becomes a token.)[/i]
+Pokémon spells you cast from your hand have cascade. => Mega Evolution Mewtwo {4}{U}{U} [i](You may cast this card for it's Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for it's Mega Evolution cost, put it over target non mega creature with Mewtwo in it's name you own. It becomes an evolved creature and gains all abilities under it.)[/i]
+[i]Psychic Infinity[/i] — Whenever you cast a pokémon spell, copy that spell. This ability triggers only once per turn. [i](A copy of a permanent spell becomes a token.)[/i]
+Pokémon spells you cast from your hand have cascade.
+
+
+VERSION 2 CHANGELOG
 ====================
 
 No changes.
