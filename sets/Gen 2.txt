@@ -1,0 +1,1127 @@
+[b]Porygon2[/b] 5
+Creature — Pokémon Construct  (u)
+Evolution Porygon 2 (If you cast this spell for its Evolution cost, put it over target creature with Porygon in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Porygon2 becomes evolved, draw X cards, where X is the number of colours among permanents you control plus one.
+Conversion 2 — 2: Choose a colour. Porygon2 gains protection from the chosen colour until the start of your next turn.  (This creature can’t be blocked, targeted, dealt damage, enchanted, or equipped by anything with that colour until the start of your next turn.)
+4/5
+
+[b]Aipom[/b] 1W
+Creature — Pokémon Monkey  (c)
+Reach
+Pickup — Whenever Aipom deals combat damage to a player, you may exile target card from that player’s graveyard. If you do, create a Food, Clue, or Treasure token at random.
+2/2
+
+[b]Blissey[/b] 3WWW
+Creature — Pokémon Egg  (r)
+Evolution Chansey WW (If you cast this spell for its Evolution cost, put it over target creature with Chansey in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Blissey becomes evolved, creatures can’t attack you until your next turn.
+Helping Hand — Whenever one or more creatures attack, if Blissey is not attacking, you may have target attacking creature gain lifelink and +1/+1 until end of turn.
+2/9
+
+[b]Cleffa[/b] W
+Creature — Pokémon Baby Fairy  (c)
+Baby Evolution Clefairy (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Clefairy card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Cute Charm — Whenever Cleffa enters or becomes evolved, goad target creature you don’t control.
+1/1
+
+[b]Dunsparce[/b] 2W
+Creature — Pokémon Snake  (r)
+Dig (At the beginning of your end step, if this creature has attacked this turn, it phases out.)
+Run Away — Whenever a creature enters the battlefield under an opponent’s control, if Dunsparce is untapped, you may tap Dunsparce. If you do, put a +1/+1 counter on Dunsparce and scry 1.
+2/3
+
+[b]Furret[/b] 2WW
+Creature — Pokémon Ferret  (u)
+Evolution Sentret 1WW (If you cast this spell for its Evolution cost, put it over target creature with Sentret in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Vigilance
+Whenever Furret enters or becomes evolved, you may put a creature card with mana value 2 or less from your hand onto the battlefield tapped. If Furret became evolved, create a token that’s a copy of that creature, except it’s a 1/1.
+3/4
+
+[b]Granbull[/b] 2WW
+Creature — Pokémon Dog Fairy  (u)
+Evolution Snubbull W (If you cast this spell for its Evolution cost, put it over target creature with Snubbull in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Intimidate
+Scary Face — Whenever Granbull becomes evolved, until your next turn, creatures can’t attack you.
+Whenever Granbull attacks, tap target creature defending player controls.
+4/4
+
+[b]Hoothoot[/b] 1W
+Creature — Pokémon  Bird  (c)
+Flying
+Insomnia — Whenever an opponent casts their first spell each turn, untap Hoothoot. Scry 2.
+1/3
+
+[b]Igglybuff[/b] W
+Creature — Pokémon Baby Fairy Balloon   (c)
+Baby Evolution Jigglypuff (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Jigglypuff card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Cute Charm — Whenever Igglybuff enters or becomes evolved, tap target creature you don’t control.
+1/1
+
+[b]Miltank[/b] 3WW
+Creature — Pokémon Cow  (r)
+Vigilance
+Whenever Miltank attacks, put a +1/+1 counter on it.
+Whenever Miltank deals combat damage to a player, create a Food token.
+Milk Drink — Sacrifice a Food: Regenerate target creature.
+4/5
+
+[b]Noctowl[/b] 3WW
+Creature — Pokémon  Bird  (r)
+Evolution Hoothoot 1WW (If you cast this spell for its Evolution cost, put it over target creature with Hoothoot in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flash
+Flying
+Whenever Noctowl enters or becomes evolved, exile target attacking or blocking creature until Noctowl leaves the battlefield.
+4/5
+
+[b]Sentret[/b] W
+Creature — Pokémon Ferret  (c)
+Run Away — Whenever a creature enters the battlefield under an opponent’s control, you may tap Sentret. If you do, you may look at the top four cards of your library. You may reveal a land or creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+1/2
+
+[b]Smeargle[/b] 2WW
+Creature — Pokémon Dog  (r)
+Sketch — 1W, T: Smeargle gains all activated or triggered abilities of target creature. (This effect does not end at end of turn)
+Sketch — 1U, T: Exile target instant or sorcery card from a graveyard.
+You may cast spells from among cards exiled with Smeargle.
+2/2
+
+[b]Snubbull[/b] 1W
+Creature — Pokémon Dog Fairy  (c)
+Intimidate (This creature can’t be blocked except by artifact creatures and/or creatures that share a color with it.)
+Run Away — Whenever a creature enters the battlefield under an opponent’s control, if Snubbull is untapped, you may tap Snubbull. If you do, put a +1/+1 counter on up to one other target Pokémon you control.
+2/2
+
+[b]Stantler[/b] 3WW
+Creature — Pokémon Deer  (r)
+Intimidate
+As long as Stantler is tapped, creatures can’t attack you or planeswalkers you control unless their controller pays 1 for each of those creatures.
+Astonish — Whenever Stantler attacks, tap target creature defending player controls.
+3/4
+
+[b]Sudowoodo[/b] 2WW
+Creature — Pokémon Golem  (r)
+Reach
+Sturdy (This creature enters with a shield counter on it.)
+If a creature is attacking you and you control a Forest, you may cast this creature by paying 1G and as though it had flash.
+3/4
+
+[b]Teddiursa[/b] 1W
+Creature — Pokémon Bear  (c)
+Honey Gather — At the beginning of your end step, if you gained life this turn, create a Food token.
+2/2
+
+[b]Togepi[/b] W
+Creature — Pokémon Baby Fairy  (c)
+Baby Evolution Togetic (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Togetic card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Touch of Happiness — Whenever Togepi enters or becomes evolved, scry 1 then each player reveals the top card of their library. Each player who revealed a creature card may add it to their hand.
+1/2
+
+[b]Togetic[/b] 2WW
+Creature — Pokémon Fairy  (r)
+Flying, Vigilance
+Voice of Happiness — Whenever Togetic enters or becomes evolved, each player reveals a card from their hand. For each creature card revealed this way, you gain 2 life. For each noncreature card revealed this way, draw a card.
+4/4
+
+[b]Ursaring[/b] 3WW
+Creature — Pokémon Bear  (r)
+Evolution Teddiursa 1W (If you cast this spell for its Evolution cost, put it over target creature with Teddiursa in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever you sacrifice a Food, Ursaring gets +2/+2 until end of turn, then if there is a card under Ursaring it gains lifelink until end of turn.
+Hammer Arm — Whenever Ursaring attacks if it has 6 or more power, tap target creature an opponent controls and put a stun counter on it.
+4/4
+
+[b]Croconaw[/b] 2UU
+Creature — Pokémon Crocodile   (u)
+Evolution Totodile UU (If you cast this spell for its Evolution cost, put it over target creature with Totodile in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Whenever Croconaw enters or becomes evolved, return target creature you don’t control with power 2 or less to its owners hand.
+Whenever Croconaw deals combat damage to a player, draw a card.
+3/3
+
+[b]Delibird[/b] 2UU
+Snow Creature — Pokémon Bird  (r)
+Flying
+Present — Whenever Delibird enters or attacks, you may have target opponent create a food or treasure token, if you do draw a card.
+2/3
+
+[b]Espeon[/b] 3U
+Creature — Pokémon Fox  (r)
+Evolution Eevee UU (If you cast this spell for its Evolution cost, put it over target creature with Eevee in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Ward 2 (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays 2.)
+You may look at the top card of your library any time.
+You may cast instant and sorcery spells from the top of your library.
+Evolutionary Memory— Whenever a pokémon you control becomes evolved or Espeon attacks, draw two cards, then put a card from your hand on the bottom of your library.
+3/3
+
+[b]Feraligatr[/b] 3UUU
+Creature — Pokémon Crocodile   (r)
+Evolution Croconaw 2UU (If you cast this spell for its Evolution cost, put it over target creature with Croconaw in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+As long as Feraligatr is tapped, creatures your opponents control get -X/-0 where X is equal to 1 plus the number of cards under Feraligatr.
+Whenever Feraligatr becomes evolved or attacks, tap target creature defending player controls and put a stun counter on it.
+6/6
+
+[b]Lugia[/b] 4UUU
+Legendary Creature — Pokémon Dinosaur  (m)
+Aeroblast — When you cast this spell, choose up to 2 target permanents. Those permanent’s controllers shuffle them into their library.
+Flying, ward 2
+Legendary Bird spells you cast have cascade.
+Whenever another flying creature enters, you may pay UR. If you do it gains hexproof and haste until end of turn.
+7/7
+
+[b]Mantine[/b] 3UU
+Creature — Pokémon Fish  (r)
+Flying
+Swift Swim — Whenever Mantine attacks, up to one other target attacking Fish you control gains flying until end of turn. If it’s raining, Fish you control can’t be blocked this turn.
+Whenever Mantine or a creature named Remoraid enters the battlefield, if you control a creature named Remoraid, it starts to rain.
+2/5
+
+[b]Natu[/b] 1U
+Creature — Pokémon Bird  (c)
+When Natu enters or becomes evolved, draw a card then discard a card.
+Synchronize — Whenever an opponent draws a card, scry 1.
+1/2
+
+[b]Octillery[/b] 3UU
+Creature — Pokémon Octopus  (r)
+Evolution Remoraid 2U (If you cast this spell for its Evolution cost, put it over target creature with Remoraid in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Octazooka  — Whenever you cast a spell, return up to one target nonland permanent an opponent controls with mana value less than or equal to that spell’s mana value to its owner’s hand.
+4/4
+
+[b]Politoed[/b] 4UU
+Creature — Pokémon Frog  (r)
+Evolution Poliwhirl UUU (If you cast this spell for its Evolution cost, put it over target creature with Poliwhirl in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf
+Drizzle — Whenever Politoed becomes evolved, it starts to rain.
+Whenever it starts to rain, create a Poliwag and a Poliwhirl token.
+As long as it is raining, frogs and tadpoles you control have hexproof.
+4/6
+
+[b]Remoraid[/b] 2U
+Creature — Pokémon Fish  (c)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Lock On — Whenever a spell or ability you control targets one or more creatures an opponent controls, draw a card. This ability triggers once per turn.
+2/1
+
+[b]Slowking[/b] 3UU
+Creature — Pokémon Salamander Crab  (r)
+Evolution Slowpoke UU (If you cast this spell for its Evolution cost, put it over target creature with Slowpoke in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Whenever Slowking becomes evolved, draw a card, then scry 2.
+Royal Wisdom — Whenever you scry one or more cards, you may reveal the top card of your library. If it’s an instant or sorcery card, you may put it into your hand. Otherwise, you may put it on the bottom of your library. Activate this ability once per turn.
+4/5
+
+[b]Smoochum [/b] U
+Snow Creature — Pokémon Baby Weird   (c)
+Baby Evolution Jynx (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Jynx card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Sweet Kiss — 1U: Tap target creature. If that creature’s power is less than or equal to Smoochum, put a stun counter on it. Activate only as a sorcery.
+1/2
+
+[b]Suicune[/b] 3UU
+Legendary Creature — Pokémon Beast  (m)
+Flash
+Surf, Ward 2 (This creature can’t be blocked except by creatures with surf or flying.)
+Mirror Coat — When Suicune enters, untap creatures you control, they gain hexproof until end of turn.
+Whenever Suicune attacks, draw a card, if you control three legendary Pokémon, three cards instead.
+Roaming 2UU (You may cast this spell for its roaming cost. If you do, it gains haste and “At the beginning of the next end step, shuffle this creature into its owner’s library, then draw a card.”)
+4/6
+
+[b]Totodile[/b] UU
+Creature — Pokémon Crocodile  (c)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Torrent — Whenever you cast a blue spell, Totodile gets +1/+0 until end of turn.
+2/2
+
+[b]Unown ![/b] 1U
+Creature — Pokémon Unown  (r)
+! — Whenever the first spell is cast each turn, if it’s an Unown, draw a card. Otherwise, that spell’s controller puts a card from their hand on top of their library.
+Hidden Power — Unown !’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown ![/b] 1U
+Creature — Pokémon Unown  (r)
+! — Whenever the first spell is cast each turn, if it’s an Unown, draw a card. Otherwise, that spell’s controller puts a card from their hand on top of their library.
+Hidden Power — Unown !’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown ?[/b] 1U
+Creature — Pokémon Unown  (r)
+? — At the beginning of combat on your turn, target opponent chooses a card type. Reveal the top card of your library. If the revealed card is of the chosen type, mill five cards. Otherwise, draw two cards.
+Hidden Power — Unown ?’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown ?[/b] 1U
+Creature — Pokémon Unown  (r)
+? — At the beginning of combat on your turn, target opponent chooses a card type. Reveal the top card of your library. If the revealed card is of the chosen type, mill five cards. Otherwise, draw two cards.
+Hidden Power — Unown ?’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown A[/b] 1U
+Creature — Pokémon Unown  (r)
+ANALYSE — Whenever an Unown enters, scry X where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown A’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown A[/b] 1U
+Creature — Pokémon Unown  (r)
+ANALYSE — Whenever an Unown enters, scry X where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown A’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown B[/b] 1U
+Creature — Pokémon Unown  (r)
+BOUNCE — Whenever an Unown enters, you may return target nonland permanent  an opponent controls with mana value X or less to its owner’s hand, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown B’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown B[/b] 1U
+Creature — Pokémon Unown  (r)
+BOUNCE — Whenever an Unown enters, you may return target nonland permanent  an opponent controls with mana value X or less to its owner’s hand, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown B’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown C[/b] 1U
+Creature — Pokémon Unown  (r)
+CALL — Whenever an Unown enters, you may look at the top X cards of your library where X is equal to the number of Unown on the battlefield with different names. You may put an Unown card from among them onto the battlefield. This ability triggers only once each turn.
+Hidden Power — Unown C’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown C[/b] 1U
+Creature — Pokémon Unown  (r)
+CALL — Whenever an Unown enters, you may look at the top X cards of your library where X is equal to the number of Unown on the battlefield with different names. You may put an Unown card from among them onto the battlefield. This ability triggers only once each turn.
+Hidden Power — Unown C’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown D[/b] 1U
+Creature — Pokémon Unown  (r)
+DRAW — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, draw a card.
+Hidden Power — Unown D’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown D[/b] 1U
+Creature — Pokémon Unown  (r)
+DRAW — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, draw a card.
+Hidden Power — Unown D’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown E[/b] 1U
+Creature — Pokémon Unown  (r)
+ENHANCE — Whenever an Unown enters, put your choice of a flying, first strike, vigilance, deathtouch, trample, or lifelink counter on target Unown.
+Hidden Power — Unown E’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown E[/b] 1U
+Creature — Pokémon Unown  (r)
+ENHANCE — Whenever an Unown enters, put your choice of a flying, first strike, vigilance, deathtouch, trample, or lifelink counter on target Unown.
+Hidden Power — Unown E’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown F[/b] 1U
+Creature — Pokémon Unown  (r)
+FAKE — Whenever a nontoken-Unown enters, create a token that’s a copy of an Unown creature on the battlefield or an Unown creature card in your graveyard, except it loses all creature types.
+Hidden Power — Unown F’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown F[/b] 1U
+Creature — Pokémon Unown  (r)
+FAKE — Whenever a Unown enters, create a token that’s a copy of an Unown creature on the battlefield or an Unown creature card in your graveyard, except it loses all creature types.
+Hidden Power — Unown F’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown G[/b] 1U
+Creature — Pokémon Unown  (r)
+GUARD— Whenever a Unown enters, you may put a shield counter on target Unown. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
+Hidden Power — Unown G’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown G[/b] 1U
+Creature — Pokémon Unown  (r)
+GUARD— Whenever a Unown enters, you may put a shield counter on target Unown. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
+Hidden Power — Unown G’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown H[/b] 1U
+Creature — Pokémon Unown  (r)
+HELP — At the beginning of your upkeep, if you control Unown H, Unown E, Unown L and Unown P,  you may shuffle your hand into your library, then draw seven cards.
+Hidden Power — Unown H’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown H[/b] 1U
+Creature — Pokémon Unown  (r)
+HELP — At the beginning of your upkeep, if you control Unown H, Unown E, Unown L and Unown P,  you may shuffle your hand into your library, then draw seven cards.
+Hidden Power — Unown H’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown I[/b] 1U
+Creature — Pokémon Unown  (r)
+ITEM — Whenever an Unown enters, you may return target artifact card with mana value X or less from your graveyard to your hand, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown I’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown I[/b] 1U
+Creature — Pokémon Unown  (r)
+ITEM — Whenever an Unown enters, you may return target artifact card with mana value X or less from your graveyard to your hand, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown I’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown J[/b] 1U
+Creature — Pokémon Unown  (r)
+JUNK — Whenever an Unown enters, you may discard a card. If you do, create X Junk tokens where X is equal to the number of Unown on the battlefield with different names.  (They’re artifacts with “T, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.”)
+Hidden Power — Unown J’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown J[/b] 1U
+Creature — Pokémon Unown  (r)
+JUNK — Whenever an Unown enters, you may discard a card. If you do, create X Junk tokens where X is equal to the number of Unown on the battlefield with different names.  (They’re artifacts with “T, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.”)
+Hidden Power — Unown J’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown K[/b] 1U
+Creature — Pokémon Unown  (r)
+KIND — At the beginning of your upkeep, for each creature named Unown K, Unown I, Unown N and Unown D you control, each player draws a card.
+Hidden Power — Unown K’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown K[/b] 1U
+Creature — Pokémon Unown  (r)
+KIND — At the beginning of your upkeep, for each creature named Unown K, Unown I, Unown N and Unown D you control, each player draws a card.
+Hidden Power — Unown K’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown L[/b] 1U
+Creature — Pokémon Unown  (r)
+LINK — Each Unown you control gains “2: Put a non-Unown Pokémon creature card from a graveyard under this creature. This creature becomes an evolved creature and gains all abilities under it. Activate this ability only if this creature is not evolved and at sorcery speed.”
+Hidden Power — Unown L’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown L[/b] 1U
+Creature — Pokémon Unown  (r)
+LINK — Each Unown you control gains “2: Put a non-Unown Pokémon creature card from a graveyard under this creature. This creature becomes an evolved creature and gains all abilities under it. Activate this ability only if this creature is not evolved and at sorcery speed.”
+Hidden Power — Unown L’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown M[/b] 1U
+Creature — Pokémon Unown  (r)
+MAGNET —  Whenever an Unown enters, you may gain control of target artifact an opponent controls with mana value X or less, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown M’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown M[/b] 1U
+Creature — Pokémon Unown  (r)
+MAGNET —  Whenever an Unown enters, you may gain control of target artifact an opponent controls with mana value X or less, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown M’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown N[/b] 1U
+Creature — Pokémon Unown  (r)
+NATURE—  Whenever an Unown enters,  if it does not share a name with another Unown on the battlefield, create a copy of target land you control.
+Hidden Power — Unown N’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown N[/b] 1U
+Creature — Pokémon Unown  (r)
+NATURE—  Whenever an Unown enters,  if it does not share a name with another Unown on the battlefield, create a copy of target land you control.
+Hidden Power — Unown N’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown O[/b] 1U
+Creature — Pokémon Unown  (r)
+OBSERVE — Whenever an Unown enters, look at the top X cards of target opponent’s library, where X is the number of Unown on the battlefield with different names. You may put one of those cards on the bottom of that player’s library and return the rest to the top in the same order.
+Hidden Power — Unown O’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown O[/b] 1U
+Creature — Pokémon Unown  (r)
+OBSERVE — Whenever an Unown enters, look at the top X cards of target opponent’s library, where X is the number of Unown on the battlefield with different names. You may put one of those cards on the bottom of that player’s library and return the rest to the top in the same order.
+Hidden Power — Unown O’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown P[/b] 1U
+Creature — Pokémon Unown  (r)
+PRODUCE — At the beginning of your first main phase, add U for each Unown on the battlefield with different names.
+Hidden Power — Unown P’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown P[/b] 1U
+Creature — Pokémon Unown  (r)
+PRODUCE — At the beginning of your first main phase, add U for each Unown on the battlefield with different names.
+Hidden Power — Unown P’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown Q[/b] 1U
+Creature — Pokémon Unown  (r)
+Flash
+QUICK — Any player may cast Unown spells as though they had flash.
+Hidden Power — Unown Q’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown Q[/b] 1U
+Creature — Pokémon Unown  (r)
+Flash
+QUICK — Any player may cast Unown spells as though they had flash.
+Hidden Power — Unown Q’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown R[/b] 1U
+Creature — Pokémon Unown  (r)
+ROTATE — Whenever an Unown enters, you may tap or untap up to X target nonland permanents, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown R’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown R[/b] 1U
+Creature — Pokémon Unown  (r)
+ROTATE — Whenever an Unown enters, you may tap or untap up to X target nonland permanents, where X is the number of Unown on the battlefield with different names.
+Hidden Power — Unown R’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown S[/b] 1U
+Creature — Pokémon Unown  (r)
+SEARCH — Whenever an Unown enters, you may search your library for an Unown card whose letter comes immediately after a letter of an Unown you control. Reveal it, put it into your hand, then shuffle.
+Hidden Power — Unown S’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown S[/b] 1U
+Creature — Pokémon Unown  (r)
+SEARCH — Whenever an Unown enters, you may search your library for an Unown card whose letter comes immediately after a letter of an Unown you control. Reveal it, put it into your hand, then shuffle.
+Hidden Power — Unown S’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown T[/b] 1U
+Creature — Pokémon Unown  (r)
+TELL — Whenever an Unown enters, target opponent reveals a card from their hand at random. If that card’s name starts with a letter of an Unown on the battlefield, that player loses 2 life.
+Hidden Power — Unown T’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown T[/b] 1U
+Creature — Pokémon Unown  (r)
+TELL — Whenever an Unown enters, target opponent reveals a card from their hand at random. If that card’s name starts with a letter of an Unown on the battlefield, that player loses 2 life.
+Hidden Power — Unown T’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown U[/b] 1U
+Creature — Pokémon Unown  (r)
+UNSEEN— Whenever an Unown enters, Unown creatures you control gain hexproof until the beginning of your next turn.
+Hidden Power — Unown U’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown U[/b] 1U
+Creature — Pokémon Unown  (r)
+UNSEEN— Whenever an Unown enters, Unown creatures you control gain hexproof until the beginning of your next turn.
+Hidden Power — Unown U’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown V[/b] 1U
+Creature — Pokémon Unown  (r)
+VANISH — At the beginning of each players end step, if an Unown entered under your control this turn, you may phase out any number of Unown creatures you control.
+Hidden Power — Unown V’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown V[/b] 1U
+Creature — Pokémon Unown  (r)
+VANISH — At the beginning of each players end step, if an Unown entered under your control this turn, you may phase out any number of Unown creatures you control.
+Hidden Power — Unown V’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown W[/b] 1U
+Creature — Pokémon Unown  (r)
+WALL — At the beginning of your end step, untap each Unown you control. If you untap five or more Unown with different names this way, Unown creatures you control gain indestructible until the beginning of your next turn.
+Hidden Power — Unown W’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown W[/b] 1U
+Creature — Pokémon Unown  (r)
+WALL — At the beginning of your end step, untap each Unown you control. If you untap five or more Unown with different names this way, Unown creatures you control gain indestructible until the beginning of your next turn.
+Hidden Power — Unown W’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown X[/b] 1U
+Creature — Pokémon Unown  (r)
+XENOPHOBIA — Whenever Unown X attacks, if you control three or more Unown with different names, nonunown creatures your opponents control lose all abilities and have base power and toughness 1/1 until end of turn.
+Hidden Power — Unown X’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown X[/b] 1U
+Creature — Pokémon Unown  (r)
+XENOPHOBIA — Whenever Unown X attacks, if you control three or more Unown with different names, nonunown creatures your opponents control lose all abilities and have base power and toughness 1/1 until end of turn.
+Hidden Power — Unown X’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown Y[/b] 1U
+Creature — Pokémon Unown  (r)
+YAWN — Whenever an Unown enters,  if it does not share a name with another Unown on the battlefield, put a stun counter on up to one target creature.
+Hidden Power — Unown Y’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown Y[/b] 1U
+Creature — Pokémon Unown  (r)
+YAWN — Whenever an Unown enters,  if it does not share a name with another Unown on the battlefield, put a stun counter on up to one target creature.
+Hidden Power — Unown Y’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown Z[/b] 1U
+Creature — Pokémon Unown  (r)
+ZERO — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, up to one target creature an opponent controls loses all abilities and has base power and toughness 0/0 until end of turn.
+Hidden Power — Unown Z’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Unown Z[/b] 1U
+Creature — Pokémon Unown  (r)
+ZERO — Whenever an Unown enters, if it does not share a name with another Unown on the battlefield, up to one target creature an opponent controls loses all abilities and has base power and toughness 0/0 until end of turn.
+Hidden Power — Unown Z’s power and toughness are each equal to the number of Unown creatures on the battlefield with different names.
+*/*
+
+[b]Wobbuffet[/b] 3U
+Creature — Pokémon  (r)
+Defender
+Spells or abilities opponents control must target Wobbuffet if able.
+Mirror Coat — T: Copy target spell or ability that targets Wobbuffet. You may choose new targets for the copy.
+3/4
+
+[b]Xatu[/b] 3UU
+Creature — Pokémon Bird  (r)
+Evolution Natu U (If you cast this spell for its Evolution cost, put it over target creature with Natu in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+Whenever you scry, you may reveal the top card of your library. If the revealed card has mana value equal to or less than Xatu’s power, you may cast that spell.
+3/5
+
+[b]Crobat[/b] 3BBB
+Creature — Pokémon Bat  (r)
+Evolution Golbat 4B (If you cast this spell for its Evolution cost, put it over target creature with Golbat in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+Inner Focus — Whenever Crobat becomes the target of a spell or ability an opponent controls, surveil 1, draw a card.
+As long as there is a card under Crobat, bats you control have lifelink.
+4/5
+
+[b]Galarian Corsola[/b] 2BB
+Creature — Pokémon Coral Spirit  (r)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Curse Body — Whenever Galarian Corsola is dealt damage by a creature, exile it. Then return it to the battlefield attached to that creature as an Aura enchantment with enchant creature and “At the beginning of your upkeep, put a -1/-1 counter on enchanted creature. When enchanted creature dies, return Galarian Corsola to the battlefield tapped under its owner’s control.”
+1/3
+
+[b]Hisuian Qwilfish[/b] 1BB
+Creature — Pokémon Fish  (u)
+Intimidate, Surf (This creature can’t be blocked except by artifact creatures and/or creatures that share a color with it. This creature can’t be blocked except by creatures with surf or flying.)
+Barb Barrage — Whenever Hisuian Qwilfish attacks, put a -1/-1 counter on up to one target creature defending player controls.
+Whenever a creature with a -1/-1 counter on it dies, each opponent loses 1 life.
+2/3
+
+[b]Misdreavus[/b] 2B
+Creature — Pokémon Spirit  (u)
+Fading 4 (This creature enters with four fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)
+Shadow (This creature can block or be blocked by only creatures with shadow.)
+Perish Song — Whenever Misdreavus enters or attacks, put 4 fade counters onto up to one target creature you don’t control. That creature gains fading. 
+2/2
+
+[b]Murkrow[/b] 2BB
+Creature — Pokémon Bird  (u)
+Flying
+Thief — Whenever Murkrow deals combat damage to a player, create a Treasure token and exile the top card of that player’s library. You may play that card for as long as it remains exiled.
+2/2
+
+[b]Umbreon[/b] 3B
+Creature — Pokémon Fox  (r)
+Evolution Eevee BB (If you cast this spell for its Evolution cost, put it over target creature with Eevee in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Menace
+At the beginning of combat on your turn, you may pay 2 life, if you do draw two cards.
+Evolutionary Moon — Whenever a pokémon you control becomes evolved or Umbreon attacks, target player discards a card. If that player can’t, you gain 3 life.
+3/4
+
+[b]Ampharos[/b] 3RR
+Creature — Pokémon Sheep  (r)
+Evolution Flaaffy 1R (If you cast this spell for its Evolution cost, put it over target creature with Flaaffy in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Ampharos enters or  becomes evolved, exile the top two cards of your library. Until the end of your next turn, you may play those cards and you may cast spells this way without paying there mana cost if their mana value is less than the number of permanents with charge counters you control.
+At the beginning of your end step, untap all permanents you control with charge counters on them.
+5/5
+
+[b]Cyndaquil[/b] RR
+Creature — Pokémon Mouse  (c)
+Blaze — Whenever you cast a red spell, exile the top card of your library. You may play it until the end of your next turn. This ability triggers once per turn.
+2/2
+
+[b]Elekid[/b] R
+Creature — Pokémon Baby Elemental  (c)
+Baby Evolution Electabuzz  (At the beginning of your precombat main phase, if this creature is a Baby, you may put an Electabuzz  card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Static — Whenever one or more creatures attack you, if Elekid has no charge counters on it, put a charge counter on Elekid. Otherwise, exile the top card of your library. Until the end of your next turn, you may play that card.
+1/1
+
+[b]Entei[/b] 3RR
+Legendary Creature — Pokémon Beast  (m)
+Ward 2
+Eruption — When Entei enters, destroy up to one target nonbasic land then create a tapped Volcano token. (It’s an Mountain Land with “R, T, Sacrifice this token: Deal 3 damage to any target.”)
+Whenever Entei attacks, add R for each mountain you control. Until end of turn, you don’t lose this mana as steps and phases end.
+Roaming 2RR (You may cast this spell for its roaming cost. If you do, it gains haste and “At the beginning of the next end step, shuffle this creature into its owner’s library, then draw a card.”)
+5/5
+
+[b]Flaaffy[/b] 2R
+Creature — Pokémon Sheep  (u)
+Evolution Mareep R (If you cast this spell for its Evolution cost, put it over target creature with Mareep in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Flaaffy becomes evolved or attacks, put a charge counter on it.
+Remove a charge counter from Flaaffy: Put a charge counter on another target permanent you control.
+3/3
+
+[b]Hitmontop[/b] 3RR
+Creature — Pokémon Fighter  (r)
+Intimidate
+Triple Kick — You may exert Hitmontop as it attacks. When you do, Hitmontop gains triple strike until end of turn. (This creature deals first-strike, regular, and last-strike combat damage.)
+Whenever you exert another Pokémon, it gets +1/+1 until end of turn. (An exerted creature won’t untap during your next untap step.)
+5/5
+
+[b]Ho-Oh[/b] 4RRR
+Legendary Creature — Pokémon Phoenix  (m)
+Sacred Fire — When you cast this spell, Ho-Oh deals damage to any target equal to the number of cards in your hand. Discard all the cards in your hand, then draw that many cards plus one.
+Flying, ward 2
+Legendary Beast spells you control cost 1 less to cast.
+Whenever Ho-oh attacks, you may pay UR. If you do, create a tapped and attacking token that’s a copy of target pokémon creature card in your graveyard. Sacrifice the token at the beginning of the next end step. 
+7/7
+
+[b]Magby[/b] R
+Creature — Pokémon Baby Elemental  (c)
+Baby Evolution Magmar (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Magmar card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Flame Burst — Whenever Magby becomes evolved, add RRR. Until end of turn, you don’t lose this mana as steps and phases end.
+2/1
+
+[b]Mareep[/b] 1R
+Creature — Pokémon Sheep  (c)
+At the beginning of your upkeep, if Mareep has 2 or less charge counters on it, put a charge counter on Mareep.
+Static — Whenever you are attacked by one or more creatures, Mareep deals damage equal to the number of charge counters on it to the attacking player.
+2/2
+
+[b]Mega Ampharos[/b] 5RRR
+Mega Creature — Pokémon Sheep Dragon  (m)
+Mega Evolution Ampharos 3RR (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Ampharos in it’s name you own. It becomes an evolved creature and gains all abilities under it.)
+Mega Voltage — Whenever Mega Ampharos becomes evolved, put a charge counter on each nonland permanent you control.
+Whenever Mega Ampharos attacks, it deals damage to any target equal to the number of permanents you control with charge counters on them.
+7/7
+
+[b]Pichu[/b] R
+Creature — Pokémon Baby Mouse Squirrel  (c)
+Baby Evolution Pikachu (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Pikachu card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+Static — Whenever you are attacked by one or more creatures, put a charge counter on Pichu.
+1/1
+
+[b]Quilava[/b] 2RR
+Creature — Pokémon Mouse  (u)
+Evolution Cyndaquil RR (If you cast this spell for its Evolution cost, put it over target creature with Cyndaquil in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Haste
+Whenever Quilava becomes evolved, Quilava deals 2 damage to each opponent for each card under Quilava.
+Whenever you cast a spell from exile, Quilava deals 2 damage to up to one target creature. This ability triggers once per turn.
+3/3
+
+[b]Raikou[/b] 3RR
+Legendary Creature — Pokémon Beast  (m)
+Menace, Ward 2
+When Raikou enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. 
+Lightning Burst — Whenever you cast an instant or sorcery spell, Raikou deals 2 damage to any target.
+Roaming 2R (You may cast this spell for its roaming cost. If you do, it gains haste and “At the beginning of the next end step, shuffle this creature into its owner’s library, then draw a card.”)
+6/4
+
+[b]Slugma[/b] 1RR
+Creature — Pokémon Slug  (c)
+Flame Body — Whenever Slugma is dealt damage by a creature, Slugma deals damage equal to its power to that creature.
+Sacrifice a Mountain: Return Slugma from your graveyard to the battlefield tapped.
+2/2
+
+[b]Typhlosion[/b] 3RRR
+Creature — Pokémon Badger  (r)
+Evolution Quilava 2RR (If you cast this spell for its Evolution cost, put it over target creature with Quilava in its name you own. It becomes an evolved creature and gains all abilities under it.)
+As long as you have three or more cards in exile, Typhlosion has first strike.
+Whenever you cast your first spell from exile each turn, untap Typhlosion. If it is your turn, after this phase, there is an additional combat phase.
+6/6
+
+[b]Tyrogue[/b] 1R
+Creature — Pokémon Baby Fighter  (c)
+Baby Evolution Hitmonlee, Hitmonchan or Hitmontop (At the beginning of your precombat main phase, if this creature is a Baby, you may put a Hitmonlee, Hitmonchan or Hitmontop card from your hand over this creature. It becomes an evolved creature and gains all abilities under it)
+	Focus Energy — Whenever Tyrogue attacks, look at the top three cards of your library, you may reveal a fighter from among them and add it to your hand. Put the rest on the bottom of your library in any order. If you do not reveal a card this way, put a +1/+1 counter on Tyrogue.
+1/1
+
+[b]Bayleef[/b] 2GG
+Creature — Pokémon Plant  (u)
+Evolution Chikorita 1G (If you cast this spell for its Evolution cost, put it over target creature with Chikorita in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Vigilance
+Whenever Bayleef becomes evolved or attacks, you gain 2 life.
+Whenever you gain life, put a +1/+1 counter on another target Pokémon you control.
+3/4
+
+[b]Bellossom[/b] 4GG
+Creature — Pokémon Plant  (r)
+Evolution Gloom 1GG (If you cast this spell for its Evolution cost, put it over target creature with Gloom in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Bellossom becomes evolved, it becomes sunny. If it is already sunny, put a +1/+1 counter on each plant you control instead.
+Chlorophyll — As long as it is sunny, untap all plants and forests you control during each other player’s untap step.
+4/5
+
+[b]Chikorita[/b] 1G
+Creature — Pokémon Plant  (c)
+Overgrow — Whenever you cast a green spell, you gain 2 life.
+[i]It loves to bask in the sunlight. It uses the leaf on its head to seek out warm places.[/i]
+2/2
+
+[b]Donphan[/b] 3GG
+Creature — Pokémon Elephant  (r)
+Evolution Phanpy 1G (If you cast this spell for its Evolution cost, put it over target creature with Phanpy in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Trample, Sturdy (This creature enters with a shield counter on it.)
+Whenever Donphan becomes evolved, put a shield counter on it.
+Rollout — Whenever Donphan attacks, put a +1/+1 counter on it. Then if Donphan has five or more +1/+1 counters on it, it deals damage equal to its power to up to one target creature an opponent controls and remove all +1/+1 counters from it at end of combat.
+4/5
+
+[b]Forretress[/b] 3GG
+Artifact Creature — Pokémon Insect  (u)
+Evolution Pineco GG (If you cast this spell for its Evolution cost, put it over target creature with Pineco in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Defender, Sturdy (This creature enters with a shield counter on it.)
+Whenever Forretress becomes evolved, target opponent creates a spikes token. (It’s an artifact with “Whenever a creature enters under your control, Spikes deals 1 damage to that creature.”)
+Rapid Spin — T: Destroy target Spikes token, put a +1/+1 counter on each creature you control.
+3/6
+
+[b]Gligar[/b] 2G
+Creature — Pokémon Scorpion  (u)
+Flying
+Sand Veil — As long as a sandstorm rages, Gligar has hexproof and is unblockable.
+Whenever Gligar deals combat damage to a player, put a -1/-1 counter on up to one creature that player controls.
+2/2
+
+[b]Hoppip[/b] G
+Creature — Pokémon Plant  (c)
+Whenever Hoppip attacks, it gains flying until end of turn. If it already has flying create a Hoppip token instead.
+1/1
+
+[b]Jumpluff[/b] 3GG
+Creature — Pokémon Plant  (r)
+Evolution Skiploom 2G (If you cast this spell for its Evolution cost, put it over target creature with Skiploom in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+Whenever a plant enters under your control, put a seed counter on up to one target creature you don’t control.
+Whenever a creature with a seed counter on it dies, create a Hoppip token.
+4/5
+
+[b]Ledian[/b] 2GG
+Creature — Pokémon Insect  (u)
+Evolution Ledyba GG (If you cast this spell for its Evolution cost, put it over target creature with Ledyba in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+When Ledian becomes evolved, create a copy of a card under Ledian.
+As long as you control three or more insect’s, insects you control have vigilance.
+2/4
+
+[b]Ledyba[/b] G
+Creature — Pokémon Insect  (c)
+Flying
+Swarm — Whenever one or more Insects enter the battlefield under your control, put a +1/+1 counter on another target creature you control. This ability triggers once per turn.
+1/2
+
+[b]Mega Scizor[/b] 5GGG
+Mega Artifact Creature — Pokémon Insect  (m)
+Mega Evolution Scizor 3GG (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Scizor in it’s name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Mega Scizor becomes evolved, it gains +3/+3, indestructible and trample until end of turn.
+Iron Crusher — Whenever Mega Scizor deals combat damage to a player, destroy target noncreature artifact or enchantment that player controls.
+7/7
+
+[b]Mega Steelix[/b] 5GGG
+Mega Artifact Creature — Pokémon Snake  (m)
+Mega Evolution Steelix 3GG (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Steelix in it’s name you own. It becomes an evolved creature and gains all abilities under it.)
+Sturdy, Dig (This creature enters with a shield counter on it. At the beginning of your end step, if this creature has attacked this turn, it phases out.)
+Sand Force — Other creatures you control gain +2/+2 and have “At the beginning of combat on your turn, put a shield counter on this creature.”
+as long as a sandstorm rages.
+Whenever Mega Steelix becomes evolved, put a shield counter on each creature you control.
+7/11
+
+[b]Meganium[/b] 3GGG
+Creature — Pokémon Plant  (r)
+Evolution Bayleef 2GG (If you cast this spell for its Evolution cost, put it over target creature with Bayleef in its name you own. It becomes an evolved creature and gains all abilities under it.)
+At the beginning of your end step, you may return target Pokémon with mana value X or less from your graveyard to your hand, where X is equal to the amount of life you gained this turn. If it is a plant, return it to the battlefield instead.
+2G: Meganium gains +1/+1 and lifelink until end of turn.
+5/6
+
+[b]Phanpy[/b] 1G
+Creature — Pokémon Elephant  (c)
+Whenever Phanpy attacks, you may look at the top three cards of your library. You may reveal a land card from among them and put it into your hand and the rest on the bottom of your library in any order.
+Phanpy gets +2/+2 as long a land has entered the battlefield under your control this turn.
+2/2
+
+[b]Pineco[/b] 1G
+Creature — Pokémon Insect  (c)
+Defender, Sturdy (This creature enters with a shield counter on it.)
+When Pineco enters, you may search your library for a Forest card, reveal it, put it into your hand, then shuffle.
+Spikes — When Pineco dies, target opponent creates a Spikes token. (It’s an artifact with “Whenever a creature enters under your control, Spikes deals 1 damage to that creature.”)
+1/3
+
+[b]Scizor[/b] 4GG
+Artifact Creature — Pokémon Insect  (r)
+Evolution Scyther GG (If you cast this spell for its Evolution cost, put it over target creature with Scyther in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Metal Claw — Whenever Scizor attacks, you may have it fight target creature defending player controls. If that creature dies this turn, put a +1/+1 counter on Scizor. (Each deals damage equal to its power to the other.)
+5/5
+
+[b]Skiploom[/b] 2G
+Creature — Pokémon Plant  (u)
+Evolution Hoppip G (If you cast this spell for its Evolution cost, put it over target creature with Hoppip in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying
+Whenever Skiploom attacks, put a seed counter on up to one target creature you don’t control.
+2/3
+
+[b]Steelix[/b] 4GG
+Artifact Creature — Pokémon Snake  (r)
+Evolution Onix GW (If you cast this spell for its Evolution cost, put it over target creature with Onix in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Sturdy, Dig (This creature enters with a shield counter on it. At the beginning of your end step, if this creature has attacked this turn, it phases out.)
+Iron Defense — At the beginning of your upkeep, put a shield counter on Steelix.
+Whenever Steelix attacks, you may remove a shield counter from it. When you do, Steelix deals damage equal to its toughness to target creature defending player controls.
+4/8
+
+[b]Sunflora[/b] 3GG
+Creature — Pokémon Plant  (r)
+Evolution Sunkern 1GG (If you cast this spell for its Evolution cost, put it over target creature with Sunkern in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Sunflora becomes evolved, it becomes sunny.
+Solar Power — As long as it is sunny, if you tap a permanent for mana, it produces twice as much of that mana instead.
+3GG: Put a +1/+1 counter on each plant you control and you gain life equal to the number of counters placed this way.
+3/4
+
+[b]Sunkern[/b] G
+Creature — Pokémon Plant  (c)
+At the beginning of your upkeep, if it is sunny, put as +1/+1 counter on Sunkern.
+T: Add G.
+0/1
+
+[b]Yanma[/b] 3G
+Creature — Pokémon Insect  (u)
+Flying, haste
+Speed Boost — Whenever Yanma untaps, put a speed counter on it.
+Whenever Yanma attacks, it gets +1/+1 for each speed counter on it.
+2/2
+
+[b]Ariados[/b] 2BG
+Creature — Pokémon Insect Spider  (u)
+Evolution Spinarak BG (If you cast this spell for its Evolution cost, put it over target creature with Spinarak in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Reach
+When Ariados becomes evolved, return target insect with mana value 3 or less from your graveyard to the battlefield.
+Spider-web — Whenever an opponent attacks you, choose target creature attacking you. Put a stun counter on that creature.
+4/4
+
+[b]Azumarill[/b] 2WU
+Creature — Pokémon Rabbit Fairy  (u)
+Evolution Marill WU (If you cast this spell for its Evolution cost, put it over target creature with Marill in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf
+Huge Power — Whenever Azumarill attacks, draw a card then if you have more cards in your hand than the defending opponent , put a +1/+1 counter on Azumarill.
+4/4
+
+[b]Celebi[/b] 2GU
+Legendary Creature — Pokémon  (m)
+Flying
+Traverse Time — Whenever a creature you control dies, you may remove it from the game with two time counters on it. If it doesn’t have suspend, it gains suspend.(At the beginning of your upkeep, remove a time counter. When the last is removed, you may play it without paying its mana cost.)
+Whenever you cast a creature spell from exile and whenever a creature enters from exile, gain 2 life and draw a card.
+4/4
+
+[b]Chinchou[/b] UR
+Creature — Pokémon Fish  (c)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Whenever you cast a blue or red spell, put a charge counter on Chinchou.
+Remove two charge counters from Chinchou: Add R or U.
+1/3
+
+[b]Corsola[/b] 2WU
+Creature — Pokémon Coral  (r)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Endure — As long as Corsola is untapped, if a source would deal damage to you or another creature you control, prevent 1 of that damage.
+1/4
+
+[b]Galarian Slowking[/b] 3UB
+Creature — Pokémon Salamander Crab  (r)
+Evolution Galarian Slowpoke UB (If you cast this spell for its Evolution cost, put it over target creature with Galarian Slowpoke in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Whenever Galarian Slowking becomes evolved or attacks, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.
+Eerie Spell — Whenever you cast a spell from your graveyard, target opponent loses 2 life and you gain 2 life.
+4/5
+
+[b]Girafarig[/b] 2WU
+Creature — Pokémon Beast  (u)
+Vigilance
+Twin Beam — Whenever you cast your second spell each turn, choose one —
+• Draw a card.
+• Girafarig gets +2/+1 until end of the turn.
+3/3
+
+[b]Heracross[/b] 2RG
+Creature — Pokémon Insect  (r)
+Horn Attack — Whenever Heracross attacks, you may exert it. When you do, Heracross fights target creature defending player controls. (An exerted creature won’t untap during your next untap step.)
+G, Sacrifice a food: Put a +1/+1 counter on Heracross and untap it.
+5/3
+
+[b]Hisuian Sneasel[/b] 1BR
+Creature — Pokémon Weasel  (u)
+Beat Up — Whenever Hisuian Sneasel attacks, it gets +1/+1 for each other attacking creature.
+Whenever Hisuian Sneasel deals combat damage to a player, put a -1/-1 counter on up to one target creature.
+3/2
+
+[b]Hisuian Typhlosion[/b] 2BBRR
+Creature — Pokémon Badger Spirit  (r)
+Evolution Quilava 2BR (If you cast this spell for its Evolution cost, put it over target creature with Quilava in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Menace
+Whenever you cast your first spell from exile each turn, each opponent loses 2 life and you gain 2 life.
+At the beginning of your end step, you may put a creature card from your exile into your graveyard. If you do, return another target Pokémon card with lesser mana value from your graveyard to your hand.
+6/6
+
+[b]Houndoom[/b] 3BR
+Creature — Pokémon Dog  (r)
+Evolution Houndour BR (If you cast this spell for its Evolution cost, put it over target creature with Houndour in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Houndoom becomes evolved, each player discards a card then return a Pokémon card with mana value five or less from your graveyard to the battlefield.
+Inferno — Whenever an opponent discards one or more cards, Houndoom deals 2 damage to that player. This ability triggers only once each turn.
+5/4
+
+[b]Houndour[/b] 1BR
+Creature — Pokémon Dog  (u)
+Coordinated Pack — Whenever Houndour and at least two other creatures attack, Houndour deals 1 damage to each opponent. If you attacked with at least four other creatures, each opponent discards a card as well.
+3/2
+
+[b]Kingdra[/b] 3UUR
+Creature — Pokémon Fish Dragon  (r)
+Evolution Seadra UR (If you cast this spell for its Evolution cost, put it over target creature with Seadra in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Twister — Whenever Kingdra enters or becomes evolved, Kingdra deals 2 damage to each creature your opponents control. Draw a card for each card under Kingdra.
+5/6
+
+[b]Lanturn[/b] 2UUR
+Creature — Pokémon Fish  (r)
+Evolution Chinchou UR (If you cast this spell for its Evolution cost, put it over target creature with Chinchou in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Whenever Lanturn becomes evolved, double the number of charge counters on it.
+At the beginning of each end step, if you removed one or more charge counters from a permanent you control this turn, draw a card.
+4/5
+
+[b]Larvitar[/b] GW
+Creature — Pokémon Dinosaur  (u)
+Mountain Munch — Whenever Larvitar enters or becomes evolved, mill three cards, then put a land card from your graveyard into your hand. If an opponent controls more lands than you, you may put it onto the battlefield tapped instead.
+3/2
+
+[b]Magcargo[/b] 2RRW
+Creature — Pokémon Slug  (r)
+Evolution Slugma 1RW (If you cast this spell for its Evolution cost, put it over target creature with Slugma in its name you own. It becomes an evolved creature and gains all abilities under it.)
+At the beginning of your upkeep, if a player controls more lands than you, you may search your library for a Mountain card, put it onto the battlefield tapped, then shuffle.
+Lava Plume — Whenever Magcargo becomes evolved, it deals 3 damage to each creature your opponents control.
+3/5
+
+[b]Marill[/b] WU
+Creature — Pokémon Mouse Fairy  (c)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Whenever Marill becomes the target of a spell or ability an opponent controls, you gain 2 life and you may pay W/U, if you do return Marill to its owner’s hand.
+2/2
+
+[b]Mega Feraligatr[/b] 4UURR
+Mega Creature — Pokémon Crocodile  Dragon  (m)
+Mega Evolution Feraligatr 3UR (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Feraligatr in it’s name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Dragonize — As long as there are one or more cards under Mega Feraligatr, other creatures you control get +1/+1 and are Dragons in addition to their other types.
+Whenever Mega Feraligatr attacks, draw a card for each dragon you control.
+7/7
+
+[b]Mega Heracross[/b] 5RGG
+Mega Creature — Pokémon Insect  (m)
+Mega Evolution Heracross 3RG) (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Heracross in it’s name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Mega Heracross becomes evolved, it gains double strike and trample until end of turn. 
+Pin Missile — Whenever Mega Heracross attacks, it deals 2 damage to each creature defending player controls.
+7/7
+
+[b]Mega Houndoom[/b] 5BBR
+Mega Creature — Pokémon Dog  (m)
+Mega Evolution Houndoom 3BR (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Houndoom in it’s name you own. It becomes an evolved creature and gains all abilities under it.)
+Menace
+Whenever Mega Houndoom becomes evolved, it becomes sunny. Mega Houndoom deals 1 damage to each creature opponents control.
+Solar Power — As long as it is sunny, if a red source you control would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 2 instead.
+7/7
+
+[b]Mega Meganium[/b] 4GGWW
+Mega Creature — Pokémon Plant Fairy  (m)
+Mega Evolution Meganium 3GW (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Meganium in it’s name you own. It becomes an evolved creature and gains all abilities under it.)
+Mega Sol — Abilities trigger as if it was sunny.
+Whenever another Pokémon you control enters, you gain life equal to that creature’s power.
+6/8
+
+[b]Mega Tyranitar[/b] 5WBG
+Mega Creature — Pokémon Dinosaur  (m)
+Mega Evolution Tyranitar 2WBG (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Tyranitar in it’s name you own. It becomes an evolved creature and gains all abilities under it.)
+Mega Tyranitar attacks each turn if able.
+Whenever one or more permanents are put into an opponent’s graveyard from the battlefield, put a +1/+1 counter on Mega Tyranitar. This ability triggers only once each turn.
+Stomping Tantrum — Whenever Mega Tyranitar becomes evolved or attacks, each player sacrifices a permanent. 
+9/9
+
+[b]Paldean Wooper[/b] BG
+Creature — Pokémon Salamander  (c)
+Poison Point — Whenever Paldean Wooper enters or becomes evolved, put a -1/-1 counter on target creature you don’t control.
+Exile a land card from your graveyard: Paldean Wooper gains wither until end of turn. (This deals damage to creatures in the form of -1/-1 counters.)
+2/3
+
+[b]Piloswine[/b] 3GU
+Snow Creature — Pokémon Pig  (c)
+Evolution Swinub GU (If you cast this spell for its Evolution cost, put it over target creature with Swinub in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Whenever Piloswine becomes evolved, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle.
+Ice Fang — As long as it’s snowing, Piloswine gets +2/+2 and has trample.
+4/4
+
+[b]Pupitar[/b] 2GWW
+Creature — Pokémon Dinosaur   (r)
+Evolution Larvitar 1GW (If you cast this spell for its Evolution cost, put it over target creature with Larvitar in its name you own. It becomes an evolved creature and gains all abilities under it.)
+As long as a sandstorm rages, Pupitar has vigilance.
+Skull Bash — Whenever Pupitar attacks, you may pay 1GW. If you do, put a shield counter onto Pupitar.
+4/6
+
+[b]Quagsire[/b] 3GU
+Creature — Pokémon Salamander  (u)
+Evolution Wooper GU (If you cast this spell for its Evolution cost, put it over target creature with Wooper in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Damp — Quagsire has ward 2 as long as you control three or more islands. (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays 2.)
+Whenever a land enters under your control, put a +1/+1 counter on Quagsire.
+4/4
+
+[b]Qwilfish[/b] 1UB
+Creature — Pokémon Fish  (u)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Toxic Spikes — Whenever a creature attacks you, if it is raining, that creature’s controller pays 2 life or creates a Spikes token. (It’s an artifact with “Whenever a creature enters under your control, Spikes deals 1 damage to that creature.”)
+2/3
+
+[b]Shuckle[/b] 1GW
+Creature — Pokémon Insect Fungus  (r)
+Sturdy (This creature enters with a shield counter on it.)
+At the beginning of your upkeep, you may sacrifice a food. If you do, create a colorless artifact food token called Berry Juice with “T, Sacrifice this token: Put a +1/+1 counter on target creature you control. You gain 4 life.”
+0/6
+
+[b]Sneasel[/b] 1UB
+Snow Creature — Pokémon Weasel  (u)
+As long as Sneasel is attacking with one or more other creatures, it can’t be blocked.
+Thief — Whenever Sneasel deals combat damage to a player, exile the top card of that player’s library. You may play that card for as long as it remains exiled.
+3/2
+
+[b]Spinarak[/b] BG
+Creature — Pokémon Insect Spider  (c)
+Reach
+Swarm — Whenever one or more Insects enter the battlefield under your control, put a -1/-1 counter on target creature you don’t control. This ability triggers once per turn.
+2/2
+
+[b]Swinub[/b] 1GU
+Snow Creature — Pokémon Pig  (c)
+Dig (At the beginning of your end step, if this creature has attacked this turn, it phases out.)
+Whenever Swinub attacks, look at the top card of your library. If it’s a land card, you may put it onto the battlefield tapped. Otherwise, you may put it into your graveyard.
+	Icy Wind — Whenever a snow land enters the battlefield under your control, it starts to snow.
+2/2
+
+[b]Tyranitar[/b] 3WWBB
+Creature — Pokémon Dinosaur   (r)
+Evolution Pupitar 1WBG (If you cast this spell for its Evolution cost, put it over target creature with Pupitar in its name you own. It becomes an evolved creature and gains all abilities under it.)
+Menace
+Sand Stream — Whenever enters or becomes evolved, a sandstorm rages.
+Whenever Tyranitar attacks, each player mills three cards. then you may destroy a permanent with mana value equal to or less than the number of lands milled this way.
+7/7
+
+[b]Wooper[/b] GU
+Creature — Pokémon Salamander  (c)
+Surf (This creature can’t be blocked except by creatures with surf or flying.)
+Whenever Wooper enters or becomes evolved, look at the top three cards of your library. You may reveal a land card from among them and put it into your hand. If the revealed card is an Island, put it onto the battlefield tapped instead. Put the rest on the bottom of your library in a random order.
+2/3
+
+[b]Mega Skarmory[/b] 8
+Mega Artifact Creature — Pokémon Bird  (m)
+Mega Evolution Skarmory 5 (You may cast this card for its Mega Evolution cost if you do not control a Mega Creature. If you cast this spell for its Mega Evolution cost, put it over target non mega creature with Skarmory in it’s name you own. It becomes an evolved creature and gains all abilities under it.)
+Flying, first strike
+Whenever Mega Skarmory becomes evolved, destroy target nonland permanent.
+Air Slash  — Whenever Mega Skarmory attacks, you may have Mega Skarmory deal 4 damage to target creature defending player controls.
+6/8
+
+[b]Skarmory[/b] 5
+Artifact Creature — Pokémon Bird  (r)
+Flying
+Sturdy (This creature enters with a shield counter on it.)
+Steel Wing— Whenever Skarmory deals combat damage to a player, put a shield counter on it.
+3/5
+
